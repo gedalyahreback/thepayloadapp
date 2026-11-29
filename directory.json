@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 6,
+  "revision": 7,
   "companies": [
     {
       "id": "d-fend",
@@ -6584,6 +6584,68 @@
           "https://duns100.co.il/en/rating/Gradings/Unmanned_%26_Autonomous_Systems/2026"
         ]
       ]
+    },
+    {
+      "id": "skudo",
+      "name": "Skudo OÜ",
+      "country": "EE",
+      "origin": "Estonia · 2019",
+      "ownership": "Private",
+      "summary": "Hardware-based cybersecurity and secure communications for UAVs, space and embedded systems.",
+      "website": "https://www.skudo.tech/",
+      "employees": "2–10 · LinkedIn",
+      "sources": [
+        [
+          "Official website",
+          "https://www.skudo.tech/"
+        ],
+        [
+          "Estonian defense directory",
+          "https://estonia.ee/defence/companies/skudo"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://ee.linkedin.com/company/skudotech"
+        ]
+      ],
+      "category": "UAS Cybersecurity",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Public product relevance verified; funding and ownership enrichment pending where unknown."
+    },
+    {
+      "id": "metalware",
+      "name": "Metalware",
+      "country": "",
+      "origin": "Country pending verification",
+      "ownership": "Unknown",
+      "summary": "Embedded firmware security and reliability testing platform with explicit drone industry applications.",
+      "website": "https://www.metalware.com/",
+      "employees": null,
+      "sources": [
+        [
+          "Official website",
+          "https://www.metalware.com/"
+        ],
+        [
+          "Product website",
+          "https://product.metalware.com/"
+        ]
+      ],
+      "category": "UAS Cybersecurity",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Public product relevance verified; funding and ownership enrichment pending where unknown."
     }
   ]
 }
