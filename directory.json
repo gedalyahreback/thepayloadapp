@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 5,
+  "revision": 6,
   "companies": [
     {
       "id": "d-fend",
@@ -5732,6 +5732,856 @@
         [
           "LinkedIn company profile",
           "https://www.linkedin.com/company/nex-aero/"
+        ]
+      ]
+    },
+    {
+      "id": "uvision-air",
+      "name": "UVision Air",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned aerial systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://duns100.co.il/en/rating/Gradings/Unmanned_%26_Autonomous_Systems/2026"
+        ]
+      ]
+    },
+    {
+      "id": "air-vev",
+      "name": "AIR VEV",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Electric aviation platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://duns100.co.il/en/rating/Gradings/Unmanned_%26_Autonomous_Systems/2026"
+        ]
+      ]
+    },
+    {
+      "id": "aero-sentinel",
+      "name": "Aero Sentinel",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned aerial platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://duns100.co.il/en/rating/Gradings/Unmanned_%26_Autonomous_Systems/2026"
+        ]
+      ]
+    },
+    {
+      "id": "percepto",
+      "name": "Percepto",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Industrial aerial inspection",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://www.israelrobotics.org/en/companies/"
+        ]
+      ]
+    },
+    {
+      "id": "neuronic-systems",
+      "name": "Neuronic Systems",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Autonomous systems engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://www.israelrobotics.org/en/companies/"
+        ]
+      ]
+    },
+    {
+      "id": "lahakx",
+      "name": "LahakX",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Agricultural aerial systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://www.israelrobotics.org/en/companies/"
+        ]
+      ]
+    },
+    {
+      "id": "tevel-aerobotics",
+      "name": "TEVEL Aerobotics",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Flying agricultural robots",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://www.israelrobotics.org/en/companies/"
+        ]
+      ]
+    },
+    {
+      "id": "beefree-agro",
+      "name": "BeeFree Agro",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Agricultural aerial robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://www.israelrobotics.org/en/companies/"
+        ]
+      ]
+    },
+    {
+      "id": "agridrones-solutions",
+      "name": "AgriDrones Solutions",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Agricultural drone services",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://www.israelrobotics.org/en/companies/"
+        ]
+      ]
+    },
+    {
+      "id": "taranis",
+      "name": "Taranis",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Aerial agricultural intelligence",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://www.israelrobotics.org/en/companies/"
+        ]
+      ]
+    },
+    {
+      "id": "state16",
+      "name": "STATE16",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Autonomous systems validation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://www.israelrobotics.org/en/companies/"
+        ]
+      ]
+    },
+    {
+      "id": "rgo-robotics",
+      "name": "RGo Robotics",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Robotics navigation software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://www.israelrobotics.org/en/companies/"
+        ]
+      ]
+    },
+    {
+      "id": "hailo",
+      "name": "Hailo",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Edge AI processors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://www.israelrobotics.org/en/companies/"
+        ]
+      ]
+    },
+    {
+      "id": "trieye",
+      "name": "TriEye",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Imaging sensors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://www.israelrobotics.org/en/companies/"
+        ]
+      ]
+    },
+    {
+      "id": "capow",
+      "name": "CaPow",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Wireless power for mobile robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://www.israelrobotics.org/en/companies/"
+        ]
+      ]
+    },
+    {
+      "id": "netline-communications-technologies",
+      "name": "Netline Communications Technologies",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Electronic systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "magos-systems",
+      "name": "Magos Systems",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Radar systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "skylock",
+      "name": "Skylock",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "vorpal",
+      "name": "Vorpal",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "RF sensing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "r2-wireless",
+      "name": "R2 Wireless",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "RF sensing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "ortech",
+      "name": "ORTECH",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Protective systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "amboya",
+      "name": "Amboya",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Systems integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "arbe-robotics",
+      "name": "Arbe Robotics",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Radar sensing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "mc-tech",
+      "name": "MC TECH",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Electronic systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "phantom-technologies",
+      "name": "Phantom Technologies",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "innoviz-technologies",
+      "name": "Innoviz Technologies",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "LiDAR sensing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "cogniteam",
+      "name": "Cogniteam",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Robotics software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "givon-defense",
+      "name": "Givon Defense",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Defense technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "aeronous-solutions",
+      "name": "AeroNous Solutions",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Systems integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "skapion",
+      "name": "Skapion",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "esh-tech-systems",
+      "name": "Esh-Tech Systems",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Defense technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "apolloshield",
+      "name": "ApolloShield",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://cuas.minipax.tech/en/countries/il"
+        ]
+      ]
+    },
+    {
+      "id": "orbit-communications-systems",
+      "name": "Orbit Communications Systems",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Aerospace communications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://duns100.co.il/en/rating/Gradings/Unmanned_%26_Autonomous_Systems/2026"
+        ]
+      ]
+    },
+    {
+      "id": "nextvision-stabilized-systems",
+      "name": "NextVision Stabilized Systems",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Imaging payloads",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "sources": [
+        [
+          "Industry directory",
+          "https://duns100.co.il/en/rating/Gradings/Unmanned_%26_Autonomous_Systems/2026"
         ]
       ]
     }
