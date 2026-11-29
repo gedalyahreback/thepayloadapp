@@ -6,18 +6,24 @@ let seed = JSON.parse(document.querySelector("#seed").textContent);
 const storageKey = "payload-defense-tracker-v1";
 const $ = id => document.getElementById(id);
 const names = new Intl.DisplayNames(["en"], {type:"region"});
+let investmentRounds = [];
 const categories = ["Drones", "Counter-Drones", "Ground Robotics", "Airspace Management",
   "Navigation & Communications", "Command & Control", "Weapons & Fire Control",
   "Satellite Platforms & Payloads", "Launch & Space Logistics",
   "Satellite Connectivity & Ground Systems", "Earth Observation & Space Intelligence"];
-for (const picker of [$("category"), $("form").elements.namedItem("category")]) {
+function syncCategories(values) {
+  for (const category of values) if (!categories.includes(category)) categories.push(category);
+  for (const picker of [$("category"), $("form").elements.namedItem("category")]) {
   for (const category of categories) {
+    if (Array.from(picker.options).some(o => o.value === category)) continue;
     const option = document.createElement("option");
     option.value = category;
     option.textContent = category;
     picker.append(option);
   }
 }
+}
+syncCategories(seed.map(c => c.category));
 // ISO 3166-1 alpha-2 country and territory codes.
 const countryCodes = [
   "AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI",
@@ -157,6 +163,12 @@ function activateMap(companies) {
   $("map-office").addEventListener("change",loadMap);
 }
 const stat = (label, value) => `<div class="tile"><dt>${html(label)}</dt><dd>${value}</dd></div>`;
+function renderInvestmentHistory(c) {
+  const rounds = investmentRounds.filter(r => r.investeeId === c.id || r.investors.some(i => i.companyId === c.id)).sort((a,b) => b.date.localeCompare(a.date));
+  if (!rounds.length) return "";
+  const link = id => { const company = companies().find(x => x.id === id); return company ? '<a href="#'+encodeURIComponent(id)+'">'+html(company.name)+'</a>' : html(id); };
+  return '<section aria-label="Investment history"><h2 class="section-label">Investment History</h2>'+rounds.map(r => '<div class="tile"><strong>'+link(r.investeeId)+'</strong> · '+html(r.roundType)+' · '+html(r.date)+'<p>'+html(r.amount === null ? "Amount undisclosed" : r.currency+" "+r.amount.toLocaleString())+' · '+html(r.status)+'</p><p>'+r.investors.map(i => link(i.companyId)+" ("+html(i.role)+")").join(", ")+'</p>'+r.sources.filter(s=>safeUrl(s[1])).map(s=>'<a href="'+html(safeUrl(s[1]))+'" target="_blank" rel="noopener noreferrer">'+html(s[0])+'</a>').join(" · ")+'</div>').join("")+'</section>';
+}
 function renderProfile(c) {
   const site = safeUrl(c.website);
   const initials = c.name.split(/[\s-]+/).slice(0,2).map(part => part[0]).join("").toUpperCase();
@@ -202,6 +214,7 @@ function renderProfile(c) {
         `).join("") : '<li class="tag office-tag">Headquarters unverified</li>'}
       </ul>${mapPanel([c])}</section>
     ${relationshipPanel}
+    ${renderInvestmentHistory(c)}
     <section aria-label="Products and services">
       <div class="product-actions"><h2 class="section-label">Products &amp; Services</h2>
         <button type="button" data-add-product="${html(c.id)}">+ Add Offering</button>
@@ -765,20 +778,27 @@ const directoryCacheKey = "payload-directory-cache-v1";
 const directoryFeed = "https://raw.githubusercontent.com/gedalyahreback/thepayloadapp/main/directory.json";
 let directoryRevision = 1, directoryChecked = "", directoryBusy = false;
 function validDirectory(feed) {
-  if (!feed || feed.schemaVersion !== 1 || !Number.isSafeInteger(feed.revision) || feed.revision < 1 ||
+  if (!feed || ![1,2].includes(feed.schemaVersion) || !Number.isSafeInteger(feed.revision) || feed.revision < 1 ||
       !Array.isArray(feed.companies) || !feed.companies.length || feed.companies.length > 20000) return false;
   const ids = new Set();
   const strings = a => Array.isArray(a) && a.every(v => typeof v === "string");
   const tuples = (a,min,max) => Array.isArray(a) && a.every(v => strings(v) && v.length >= min && v.length <= max);
-  return feed.companies.every(c => {
+  const validCompanies = feed.companies.every(c => {
     if (!c || typeof c.id !== "string" || !/^[a-zA-Z0-9_-]+$/.test(c.id) || ids.has(c.id) ||
-        typeof c.name !== "string" || !c.name.trim() || !countryCodes.includes(c.country) ||
-        !categories.includes(c.category) ||
+        typeof c.name !== "string" || !c.name.trim() || (c.country !== "" && !countryCodes.includes(c.country)) ||
+        typeof c.category !== "string" || !c.category.trim() ||
         !["origin","summary","ownership","website","coverage"].every(k => typeof c[k] === "string") ||
         !["funding","employees"].every(k => c[k] === null || typeof c[k] === "string") ||
         !["investors","founders","customers"].every(k => strings(c[k])) ||
         !tuples(c.offices,3,4) || !tuples(c.products,4,5) || !tuples(c.sources,2,2)) return false;
     ids.add(c.id); return true;
+  });
+  if (!validCompanies) return false;
+  if (feed.schemaVersion === 1 && feed.investmentRounds === undefined) return true;
+  const roundIds = new Set();
+  return Array.isArray(feed.investmentRounds) && feed.investmentRounds.every(r => {
+    if (!r || typeof r.id !== "string" || roundIds.has(r.id) || !ids.has(r.investeeId) || !Array.isArray(r.investors) || !r.investors.length || !r.investors.every(i => i && ids.has(i.companyId) && typeof i.role === "string") || !["date","roundType","currency","status"].every(k => typeof r[k] === "string") || !(r.amount === null || Number.isFinite(r.amount) && r.amount >= 0) || !tuples(r.sources,2,2)) return false;
+    roundIds.add(r.id); return true;
   });
 }
 function directoryStatus(message) {
@@ -787,6 +807,8 @@ function directoryStatus(message) {
 }
 function applyDirectory(feed) {
   seed = feed.companies;
+  investmentRounds = feed.investmentRounds || [];
+  syncCategories(seed.map(c => c.category));
   directoryRevision = feed.revision;
   renderDirectory();
   if (!$("product-catalog").hidden) {
