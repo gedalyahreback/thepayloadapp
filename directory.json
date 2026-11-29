@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 4,
+  "revision": 5,
   "companies": [
     {
       "id": "d-fend",
@@ -5355,6 +5355,383 @@
         [
           "Company information",
           "https://www.germandrones.com/de/"
+        ]
+      ]
+    },
+    {
+      "id": "wingcopter",
+      "name": "Wingcopter",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Develops and manufactures electric VTOL fixed-wing drones for delivery and logistics.",
+      "website": "https://wingcopter.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 German industry directory research",
+      "sources": [
+        [
+          "Official company website",
+          "https://wingcopter.com/"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://www.linkedin.com/company/wingcopter/"
+        ]
+      ]
+    },
+    {
+      "id": "droniq",
+      "name": "Droniq GmbH",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Airspace Management",
+      "ownership": "Private",
+      "summary": "Provides drone operations services, unmanned traffic management and drone detection solutions.",
+      "website": "https://www.droniq.de/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 German industry directory research",
+      "sources": [
+        [
+          "Official company website",
+          "https://www.droniq.de/"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://www.linkedin.com/company/droniq/"
+        ]
+      ]
+    },
+    {
+      "id": "flynex",
+      "name": "FlyNex GmbH",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Airspace Management",
+      "ownership": "Private",
+      "summary": "Develops cloud software for planning, managing and analyzing professional drone missions and geospatial data.",
+      "website": "https://www.flynex.io/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 German industry directory research",
+      "sources": [
+        [
+          "Official company website",
+          "https://www.flynex.io/"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://www.linkedin.com/company/flynex-gmbh"
+        ]
+      ]
+    },
+    {
+      "id": "acentiss",
+      "name": "ACENTISS GmbH",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Provides aerospace systems engineering, aircraft development and certification services, including unmanned aviation projects.",
+      "website": "https://www.acentiss.de/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 German industry directory research",
+      "sources": [
+        [
+          "Official company website",
+          "https://www.acentiss.de/"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://www.linkedin.com/company/acentiss"
+        ]
+      ]
+    },
+    {
+      "id": "starcopter",
+      "name": "starcopter",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Develops commercial multicopter aircraft for professional unmanned aerial applications.",
+      "website": "https://www.starcopter.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 German industry directory research",
+      "sources": [
+        [
+          "Official company website",
+          "https://www.starcopter.com/"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://www.linkedin.com/company/starcopter"
+        ]
+      ]
+    },
+    {
+      "id": "airial-uas",
+      "name": "Airial UAS",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Develops uncrewed aircraft systems and integrated drone solutions for industrial inspection and mapping.",
+      "website": "https://airialuas.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 German industry directory research",
+      "sources": [
+        [
+          "Official company website",
+          "https://airialuas.com/"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://www.linkedin.com/company/airialuas/"
+        ]
+      ]
+    },
+    {
+      "id": "skycharge",
+      "name": "Skycharge",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Develops automatic drone charging systems and infrastructure for autonomous unmanned aircraft operations.",
+      "website": "https://www.skycharge.de/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 German industry directory research",
+      "sources": [
+        [
+          "Official company website",
+          "https://www.skycharge.de/"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://www.linkedin.com/company/skycharge"
+        ]
+      ]
+    },
+    {
+      "id": "alphalink-engineering",
+      "name": "AlphaLink Engineering GmbH",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Provides aerospace engineering and technology development, including drone and aircraft systems.",
+      "website": "https://www.alphalink-engineering.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 German industry directory research",
+      "sources": [
+        [
+          "Official company website",
+          "https://www.alphalink-engineering.com/"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://www.linkedin.com/company/alphalink-engineering"
+        ]
+      ]
+    },
+    {
+      "id": "evologics",
+      "name": "EvoLogics GmbH",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Ground Robotics",
+      "ownership": "Private",
+      "summary": "Develops underwater acoustic communications, autonomous underwater vehicles and maritime robotic systems.",
+      "website": "https://www.evologics.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 German industry directory research",
+      "sources": [
+        [
+          "Official company website",
+          "https://www.evologics.com/"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://www.linkedin.com/company/evologics-gmbh"
+        ]
+      ]
+    },
+    {
+      "id": "globe-uav",
+      "name": "Globe UAV GmbH",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Develops cellular-connected drone systems for beyond-visual-line-of-sight operations and institutional customers.",
+      "website": "https://www.g-uav.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 German industry directory research",
+      "sources": [
+        [
+          "Official company website",
+          "https://www.g-uav.com/"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://www.linkedin.com/company/globe-uav-gmbh"
+        ]
+      ]
+    },
+    {
+      "id": "hanseatic-aviation-solutions",
+      "name": "Hanseatic Aviation Solutions GmbH",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Designs and manufactures unmanned aerial systems and integrates airborne sensors for professional applications.",
+      "website": "https://www.hanseatic-avs.de/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 German industry directory research",
+      "sources": [
+        [
+          "Official company website",
+          "https://www.hanseatic-avs.de/"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://www.linkedin.com/company/hanseatic-aviation-solutions-gmbh"
+        ]
+      ]
+    },
+    {
+      "id": "skyseed",
+      "name": "Skyseed GmbH",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Uses drones and ecological analysis for reforestation and seed distribution services.",
+      "website": "https://www.skyseed.eco/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 German industry directory research",
+      "sources": [
+        [
+          "Official company website",
+          "https://www.skyseed.eco/"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://www.linkedin.com/company/skyseed"
+        ]
+      ]
+    },
+    {
+      "id": "nex-aero",
+      "name": "NEX Aero",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Develops autonomous cargo aircraft for logistics in remote and infrastructure-constrained environments.",
+      "website": "https://www.nex.aero/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 German industry directory research",
+      "sources": [
+        [
+          "Official company website",
+          "https://www.nex.aero/"
+        ],
+        [
+          "LinkedIn company profile",
+          "https://www.linkedin.com/company/nex-aero/"
         ]
       ]
     }
