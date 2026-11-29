@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 7,
+  "revision": 8,
   "companies": [
     {
       "id": "d-fend",
@@ -6646,6 +6646,306 @@
       "founders": [],
       "customers": [],
       "coverage": "Public product relevance verified; funding and ownership enrichment pending where unknown."
+    },
+    {
+      "id": "iqua-robotics",
+      "name": "IQUA Robotics",
+      "country": "ES",
+      "origin": "ES",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Underwater survey and inspection robotics",
+      "website": "https://iquarobotics.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Official offering verified; corporate details pending",
+      "sources": [
+        [
+          "Official website",
+          "https://iquarobotics.com/about-us/"
+        ]
+      ]
+    },
+    {
+      "id": "blueye-robotics",
+      "name": "Blueye Robotics",
+      "country": "NO",
+      "origin": "NO",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Underwater inspection robotics",
+      "website": "https://www.blueyerobotics.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Official offering verified; corporate details pending",
+      "sources": [
+        [
+          "Official website",
+          "https://www.blueyerobotics.com/"
+        ]
+      ]
+    },
+    {
+      "id": "sea-machines-robotics",
+      "name": "Sea Machines Robotics",
+      "country": "US",
+      "origin": "US",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Commercial vessel autonomy",
+      "website": "https://sea-machines.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Official offering verified; corporate details pending",
+      "sources": [
+        [
+          "Official website",
+          "https://sea-machines.com/about-us/"
+        ]
+      ]
+    },
+    {
+      "id": "greensea-iq",
+      "name": "Greensea IQ",
+      "country": "US",
+      "origin": "US",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Ocean robotics software",
+      "website": "https://greenseaiq.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Official offering verified; corporate details pending",
+      "sources": [
+        [
+          "Official website",
+          "https://greenseaiq.com/our-technology/"
+        ]
+      ]
+    },
+    {
+      "id": "orca-ai",
+      "name": "Orca AI",
+      "country": "IL",
+      "origin": "IL",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Maritime navigation safety software",
+      "website": "https://www.orca-ai.io/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Official offering verified; corporate details pending",
+      "sources": [
+        [
+          "Official website",
+          "https://www.orca-ai.io/faqs/"
+        ]
+      ]
+    },
+    {
+      "id": "saildrone",
+      "name": "Saildrone",
+      "country": "US",
+      "origin": "US",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Ocean observation services",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Fraunhofer market study corroboration; official website and corporate details pending",
+      "sources": [
+        [
+          "Fraunhofer VerifAI market study",
+          "https://www.cml.fraunhofer.de/content/dam/cml/en/documents/Studien/Koch%2CStach%2CConstapel%2CBurmeister%20%282024%29%20VerifAI_EN.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "seadronix",
+      "name": "Seadronix",
+      "country": "KR",
+      "origin": "KR",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Maritime navigation assistance",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Fraunhofer market study corroboration; official website and corporate details pending",
+      "sources": [
+        [
+          "Fraunhofer VerifAI market study",
+          "https://www.cml.fraunhofer.de/content/dam/cml/en/documents/Studien/Koch%2CStach%2CConstapel%2CBurmeister%20%282024%29%20VerifAI_EN.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "avikus",
+      "name": "Avikus",
+      "country": "KR",
+      "origin": "KR",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Maritime autonomy software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Fraunhofer market study corroboration; official website and corporate details pending",
+      "sources": [
+        [
+          "Fraunhofer VerifAI market study",
+          "https://www.cml.fraunhofer.de/content/dam/cml/en/documents/Studien/Koch%2CStach%2CConstapel%2CBurmeister%20%282024%29%20VerifAI_EN.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "captain-ai",
+      "name": "Captain AI",
+      "country": "NL",
+      "origin": "NL",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Maritime navigation software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Fraunhofer market study corroboration; official website and corporate details pending",
+      "sources": [
+        [
+          "Fraunhofer VerifAI market study",
+          "https://www.cml.fraunhofer.de/content/dam/cml/en/documents/Studien/Koch%2CStach%2CConstapel%2CBurmeister%20%282024%29%20VerifAI_EN.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "roboat",
+      "name": "Roboat",
+      "country": "NL",
+      "origin": "NL",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Autonomous boats",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Fraunhofer market study corroboration; official website and corporate details pending",
+      "sources": [
+        [
+          "Fraunhofer VerifAI market study",
+          "https://www.cml.fraunhofer.de/content/dam/cml/en/documents/Studien/Koch%2CStach%2CConstapel%2CBurmeister%20%282024%29%20VerifAI_EN.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "seafar",
+      "name": "Seafar",
+      "country": "BE",
+      "origin": "BE",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Remote vessel operations",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Fraunhofer market study corroboration; official website and corporate details pending",
+      "sources": [
+        [
+          "Fraunhofer VerifAI market study",
+          "https://www.cml.fraunhofer.de/content/dam/cml/en/documents/Studien/Koch%2CStach%2CConstapel%2CBurmeister%20%282024%29%20VerifAI_EN.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "marineai",
+      "name": "MarineAI",
+      "country": "GB",
+      "origin": "GB",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Maritime autonomy software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Fraunhofer market study corroboration; official website and corporate details pending",
+      "sources": [
+        [
+          "Fraunhofer VerifAI market study",
+          "https://www.cml.fraunhofer.de/content/dam/cml/en/documents/Studien/Koch%2CStach%2CConstapel%2CBurmeister%20%282024%29%20VerifAI_EN.pdf"
+        ]
+      ]
     }
   ]
 }
