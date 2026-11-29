@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 8,
+  "revision": 9,
   "companies": [
     {
       "id": "d-fend",
@@ -6944,6 +6944,2106 @@
         [
           "Fraunhofer VerifAI market study",
           "https://www.cml.fraunhofer.de/content/dam/cml/en/documents/Studien/Koch%2CStach%2CConstapel%2CBurmeister%20%282024%29%20VerifAI_EN.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "aes-aerospace-embedded-solutions",
+      "name": "AES Aerospace Embedded Solutions",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "aee-aircraft-electronic-engineering",
+      "name": "AEE Aircraft Electronic Engineering",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "becker-avionics",
+      "name": "Becker Avionics",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "hensoldt",
+      "name": "HENSOLDT",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "diehl-aerospace",
+      "name": "Diehl Aerospace",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "hat-tec",
+      "name": "HAT.tec",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "cotesa",
+      "name": "Cotesa",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "heggemann",
+      "name": "HEGGEMANN",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "aerodata",
+      "name": "Aerodata",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "iabg",
+      "name": "IABG",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "hhla-sky",
+      "name": "HHLA Sky",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "att-umweltsimulation",
+      "name": "ATT Umweltsimulation",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "ilfa",
+      "name": "ILFA",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "e-i-s-electronics",
+      "name": "E.I.S. Electronics",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.bdli.de/mitgliederverzeichnis/export"
+        ]
+      ]
+    },
+    {
+      "id": "aeraxa-aerospace-technology",
+      "name": "Aeraxa Aerospace Technology",
+      "country": "TW",
+      "origin": "TW",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.taia.org.tw/en/product.asp"
+        ]
+      ]
+    },
+    {
+      "id": "aerospace-industrial-development-corporation",
+      "name": "Aerospace Industrial Development Corporation",
+      "country": "TW",
+      "origin": "TW",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.taia.org.tw/en/product.asp"
+        ]
+      ]
+    },
+    {
+      "id": "advanced-connection-technology",
+      "name": "Advanced Connection Technology",
+      "country": "TW",
+      "origin": "TW",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.taia.org.tw/en/product.asp"
+        ]
+      ]
+    },
+    {
+      "id": "ami-industries",
+      "name": "AMI Industries",
+      "country": "TW",
+      "origin": "TW",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.taia.org.tw/en/product.asp"
+        ]
+      ]
+    },
+    {
+      "id": "aero-win-technology",
+      "name": "Aero Win Technology",
+      "country": "TW",
+      "origin": "TW",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.taia.org.tw/en/product.asp"
+        ]
+      ]
+    },
+    {
+      "id": "air-asia-company",
+      "name": "Air Asia Company",
+      "country": "TW",
+      "origin": "TW",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.taia.org.tw/en/product.asp"
+        ]
+      ]
+    },
+    {
+      "id": "alljack-technologies",
+      "name": "ALLJACK Technologies",
+      "country": "TW",
+      "origin": "TW",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.taia.org.tw/en/product.asp"
+        ]
+      ]
+    },
+    {
+      "id": "adat-technology",
+      "name": "ADAT Technology",
+      "country": "TW",
+      "origin": "TW",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.taia.org.tw/en/product.asp"
+        ]
+      ]
+    },
+    {
+      "id": "adronic-instrument-manufacture",
+      "name": "Adronic Instrument Manufacture",
+      "country": "TW",
+      "origin": "TW",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry association discovery candidate; defense and UAV relevance pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.taia.org.tw/en/product.asp"
+        ]
+      ]
+    },
+    {
+      "id": "incubit-ventures",
+      "name": "Incubit Ventures",
+      "country": "IL",
+      "origin": "IL",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "ohb-venture-capital",
+      "name": "OHB Venture Capital",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "indraventures",
+      "name": "Indraventures",
+      "country": "ES",
+      "origin": "ES",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "strategic-development-fund",
+      "name": "Strategic Development Fund",
+      "country": "AE",
+      "origin": "AE",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "saab-ventures",
+      "name": "Saab Ventures",
+      "country": "SE",
+      "origin": "SE",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "lockheed-martin-ventures",
+      "name": "Lockheed Martin Ventures",
+      "country": "US",
+      "origin": "US",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "rtx-ventures",
+      "name": "RTX Ventures",
+      "country": "US",
+      "origin": "US",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "aei-horizonx",
+      "name": "AEI HorizonX",
+      "country": "US",
+      "origin": "US",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "airbus-ventures",
+      "name": "Airbus Ventures",
+      "country": "US",
+      "origin": "US",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "l3harris-strategic-investments",
+      "name": "L3Harris Strategic Investments",
+      "country": "US",
+      "origin": "US",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "leidos-strategic-investments",
+      "name": "Leidos Strategic Investments",
+      "country": "US",
+      "origin": "US",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "booz-allen-ventures",
+      "name": "Booz Allen Ventures",
+      "country": "US",
+      "origin": "US",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "mda-launchpad-ventures",
+      "name": "MDA LaunchPad Ventures",
+      "country": "CA",
+      "origin": "CA",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "bae-systems-launchpad",
+      "name": "BAE Systems Launchpad",
+      "country": "GB",
+      "origin": "GB",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "c16-ventures",
+      "name": "C16 Ventures",
+      "country": "GB",
+      "origin": "GB",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "st-engineering-ventures",
+      "name": "ST Engineering Ventures",
+      "country": "SG",
+      "origin": "SG",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "safran-corporate-ventures",
+      "name": "Safran Corporate Ventures",
+      "country": "FR",
+      "origin": "FR",
+      "category": "Corporate Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.corporateventurecapital.com/industries/aerospace-and-defense/"
+        ]
+      ]
+    },
+    {
+      "id": "dtcp-defence",
+      "name": "DTCP Defence",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "project-a",
+      "name": "Project A",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "join-capital",
+      "name": "JOIN Capital",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "verne-capital",
+      "name": "Verne Capital",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "marondo",
+      "name": "Marondo",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "gungnir-capital",
+      "name": "Gungnir Capital",
+      "country": "SE",
+      "origin": "SE",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "prima-materia",
+      "name": "Prima Materia",
+      "country": "SE",
+      "origin": "SE",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "double-tap-investments",
+      "name": "Double Tap Investments",
+      "country": "",
+      "origin": "",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "final-frontier",
+      "name": "Final Frontier",
+      "country": "",
+      "origin": "",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "voima-ventures",
+      "name": "Voima Ventures",
+      "country": "FI",
+      "origin": "FI",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "maki-vc",
+      "name": "Maki.vc",
+      "country": "FI",
+      "origin": "FI",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "tesi",
+      "name": "Tesi",
+      "country": "FI",
+      "origin": "FI",
+      "category": "Public Investment Institutions",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "expeditions-fund",
+      "name": "Expeditions Fund",
+      "country": "PL",
+      "origin": "PL",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "scalewolf",
+      "name": "ScaleWolf",
+      "country": "LT",
+      "origin": "LT",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "bsv-ventures",
+      "name": "BSV Ventures",
+      "country": "LT",
+      "origin": "LT",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "smartcap",
+      "name": "SmartCap",
+      "country": "EE",
+      "origin": "EE",
+      "category": "Public Investment Institutions",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "keen-venture-partners",
+      "name": "Keen Venture Partners",
+      "country": "NL",
+      "origin": "NL",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "forward-one",
+      "name": "FORWARD.one",
+      "country": "NL",
+      "origin": "NL",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "presto-ventures",
+      "name": "Presto Ventures",
+      "country": "CZ",
+      "origin": "CZ",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "hyperion-fund",
+      "name": "Hyperion Fund",
+      "country": "ES",
+      "origin": "ES",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "kibo-ventures",
+      "name": "Kibo Ventures",
+      "country": "ES",
+      "origin": "ES",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "md-one-ventures",
+      "name": "MD One Ventures",
+      "country": "GB",
+      "origin": "GB",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "helantic",
+      "name": "Helantic",
+      "country": "",
+      "origin": "",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "felsen-ventures",
+      "name": "Felsen Ventures",
+      "country": "",
+      "origin": "",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "8vc",
+      "name": "8VC",
+      "country": "US",
+      "origin": "US",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "founders-fund",
+      "name": "Founders Fund",
+      "country": "US",
+      "origin": "US",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "lux-capital",
+      "name": "Lux Capital",
+      "country": "US",
+      "origin": "US",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "shield-capital",
+      "name": "Shield Capital",
+      "country": "US",
+      "origin": "US",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "in-q-tel",
+      "name": "In-Q-Tel",
+      "country": "US",
+      "origin": "US",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "dcvc",
+      "name": "DCVC",
+      "country": "US",
+      "origin": "US",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "decisive-point",
+      "name": "Decisive Point",
+      "country": "US",
+      "origin": "US",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "general-catalyst",
+      "name": "General Catalyst",
+      "country": "US",
+      "origin": "US",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "bessemer-venture-partners",
+      "name": "Bessemer Venture Partners",
+      "country": "US",
+      "origin": "US",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "costanoa-ventures",
+      "name": "Costanoa Ventures",
+      "country": "US",
+      "origin": "US",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://defense-valley.news/investors/"
+        ]
+      ]
+    },
+    {
+      "id": "nato-innovation-fund",
+      "name": "NATO Innovation Fund",
+      "country": "",
+      "origin": "",
+      "category": "Public Investment Institutions",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.nif.fund/"
+        ]
+      ]
+    },
+    {
+      "id": "european-investment-fund",
+      "name": "European Investment Fund",
+      "country": "",
+      "origin": "",
+      "category": "Public Investment Institutions",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.nif.fund/"
+        ]
+      ]
+    },
+    {
+      "id": "european-innovation-council-fund",
+      "name": "European Innovation Council Fund",
+      "country": "",
+      "origin": "",
+      "category": "Public Investment Institutions",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.nif.fund/"
+        ]
+      ]
+    },
+    {
+      "id": "bayern-kapital",
+      "name": "Bayern Kapital",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Public Investment Institutions",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.nif.fund/"
+        ]
+      ]
+    },
+    {
+      "id": "high-tech-gr-nderfonds",
+      "name": "High-Tech Gründerfonds",
+      "country": "DE",
+      "origin": "DE",
+      "category": "Public Investment Institutions",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.nif.fund/"
+        ]
+      ]
+    },
+    {
+      "id": "eifo",
+      "name": "EIFO",
+      "country": "DK",
+      "origin": "DK",
+      "category": "Public Investment Institutions",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.nif.fund/"
+        ]
+      ]
+    },
+    {
+      "id": "cdti-innvierte",
+      "name": "CDTI Innvierte",
+      "country": "ES",
+      "origin": "ES",
+      "category": "Public Investment Institutions",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.nif.fund/"
+        ]
+      ]
+    },
+    {
+      "id": "invest-nl",
+      "name": "Invest-NL",
+      "country": "NL",
+      "origin": "NL",
+      "category": "Public Investment Institutions",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.nif.fund/"
+        ]
+      ]
+    },
+    {
+      "id": "national-security-strategic-investment-fund",
+      "name": "National Security Strategic Investment Fund",
+      "country": "GB",
+      "origin": "GB",
+      "category": "Public Investment Institutions",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.nif.fund/"
+        ]
+      ]
+    },
+    {
+      "id": "scottish-enterprise",
+      "name": "Scottish Enterprise",
+      "country": "GB",
+      "origin": "GB",
+      "category": "Public Investment Institutions",
+      "ownership": "Unknown",
+      "summary": "Investment ecosystem discovery candidate; qualifying portfolio investments and organizational status pending individual verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate; not independently verified. Discovery resource is a research lead, not proof of individual membership or investment.",
+      "sources": [
+        [
+          "Discovery research resource",
+          "https://www.nif.fund/"
         ]
       ]
     }
