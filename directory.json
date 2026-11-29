@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
+  "revision": 4,
   "companies": [
     {
       "id": "d-fend",
@@ -5297,6 +5297,64 @@
         [
           "Industry activity",
           "https://delian.ai/mission"
+        ]
+      ]
+    },
+    {
+      "id": "guardian-dynamics",
+      "name": "Guardian Dynamics",
+      "country": "NL",
+      "origin": "Netherlands · Ukrainian roots · 2025",
+      "category": "Counter-Drones",
+      "ownership": "Private",
+      "summary": "Dutch-Ukrainian defense technology company focused on air defense.",
+      "website": "https://guardiandynamics.eu/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 public company profile",
+      "sources": [
+        [
+          "Official website",
+          "https://guardiandynamics.eu/"
+        ],
+        [
+          "Company information",
+          "https://www.linkedin.com/company/guardian-dynamics/"
+        ]
+      ]
+    },
+    {
+      "id": "germandrones",
+      "name": "Germandrones",
+      "country": "DE",
+      "origin": "Germany · 2016",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Develops professional unmanned aircraft and software for mapping, inspection and emergency response.",
+      "website": "https://www.germandrones.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 public company profile",
+      "sources": [
+        [
+          "Official website",
+          "https://www.germandrones.com/"
+        ],
+        [
+          "Company information",
+          "https://www.germandrones.com/de/"
         ]
       ]
     }
