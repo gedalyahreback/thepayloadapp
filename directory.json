@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 3,
   "companies": [
     {
       "id": "d-fend",
@@ -5036,6 +5036,267 @@
         [
           "SBU official website",
           "https://ssu.gov.ua/"
+        ]
+      ]
+    },
+    {
+      "id": "controp-precision-technologies",
+      "name": "CONTROP Precision Technologies",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Develops electro-optical and infrared imaging systems, including stabilized airborne sensor payloads for unmanned aircraft.",
+      "website": "https://www.controp.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 verified public company profile",
+      "sources": [
+        [
+          "Company website",
+          "https://www.controp.com/about/"
+        ],
+        [
+          "Industry activity",
+          "https://www.controp.com/domains/airborne/"
+        ]
+      ]
+    },
+    {
+      "id": "dronix-engineering",
+      "name": "Dronix Engineering",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Designs and manufactures multirotor unmanned aircraft and custom drone platforms for industrial, civil and defense customers.",
+      "website": "https://dronix.co.il/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 verified public company profile",
+      "sources": [
+        [
+          "Company website",
+          "https://dronix.co.il/about/"
+        ],
+        [
+          "Industry activity",
+          "https://dronix.co.il/contact/"
+        ]
+      ]
+    },
+    {
+      "id": "heven-aerotech",
+      "name": "Heven AeroTech",
+      "country": "IL",
+      "origin": "Israel · operations in United States",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Develops hydrogen-powered unmanned aircraft for surveillance, logistics, inspection and public safety applications.",
+      "website": "https://hevenaerotech.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 verified public company profile",
+      "sources": [
+        [
+          "Company website",
+          "https://hevenaerotech.com/company/"
+        ],
+        [
+          "Industry activity",
+          "https://hevenaerotech.com/"
+        ]
+      ]
+    },
+    {
+      "id": "strix-drones",
+      "name": "Strix Drones",
+      "country": "IL",
+      "origin": "Israel · US manufacturing presence",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Develops automated drone docking stations for remote inspection, security and autonomous drone operations.",
+      "website": "https://www.strixdrones.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 verified public company profile",
+      "sources": [
+        [
+          "Company website",
+          "https://www.strixdrones.com/products/"
+        ],
+        [
+          "Industry activity",
+          "https://www.strixdrones.com/contact/"
+        ]
+      ]
+    },
+    {
+      "id": "gilat-satellite-networks",
+      "name": "Gilat Satellite Networks",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Public · Nasdaq: GILT",
+      "summary": "Provides satellite networking equipment and services, including connectivity solutions and electronically steered antennas for unmanned aerial platforms.",
+      "website": "https://www.gilat.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 verified public company profile",
+      "sources": [
+        [
+          "Company website",
+          "https://www.gilat.com/about-gilat/"
+        ],
+        [
+          "Industry activity",
+          "https://www.gilat.com/technologies/"
+        ]
+      ]
+    },
+    {
+      "id": "hisky",
+      "name": "HiSKY",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Private",
+      "summary": "Develops compact satellite terminals and managed communications networks for mobile industrial and defense platforms, including unmanned systems.",
+      "website": "https://hiskysat.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 verified public company profile",
+      "sources": [
+        [
+          "Company website",
+          "https://hiskysat.com/about/"
+        ],
+        [
+          "Industry activity",
+          "https://hiskysat.com/"
+        ]
+      ]
+    },
+    {
+      "id": "regulus-cyber",
+      "name": "Regulus",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Private",
+      "summary": "Develops counter-unmanned-aircraft systems and positioning-signal security technologies for defense and infrastructure protection.",
+      "website": "https://regulus.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 verified public company profile",
+      "sources": [
+        [
+          "Company website",
+          "https://regulus.com/about"
+        ],
+        [
+          "Industry activity",
+          "https://regulus.com/technology"
+        ]
+      ]
+    },
+    {
+      "id": "flytrex",
+      "name": "Flytrex",
+      "country": "IL",
+      "origin": "Israel · US operations",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Develops and operates autonomous drone delivery services, including commercial delivery infrastructure in the United States.",
+      "website": "https://www.flytrex.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 verified public company profile",
+      "sources": [
+        [
+          "Company website",
+          "https://www.flytrex.com/"
+        ],
+        [
+          "Industry activity",
+          "https://www.flytrex.com/newsroom/"
+        ]
+      ]
+    },
+    {
+      "id": "delian-alliance-industries",
+      "name": "Delian Alliance Industries",
+      "country": "GR",
+      "origin": "Greece · UK operations",
+      "category": "Drones",
+      "ownership": "Private",
+      "summary": "Develops autonomous sensing and security systems, including technologies supporting unmanned aircraft navigation and monitoring.",
+      "website": "https://delian.ai/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · November 2026 verified public company profile",
+      "sources": [
+        [
+          "Company website",
+          "https://delian.ai/"
+        ],
+        [
+          "Industry activity",
+          "https://delian.ai/mission"
         ]
       ]
     }
