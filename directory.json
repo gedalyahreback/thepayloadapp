@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 17,
+  "revision": 18,
   "companies": [
     {
       "id": "d-fend",
@@ -28689,6 +28689,2558 @@
         "Tier 2",
         "Portugal ecosystem"
       ]
+    },
+    {
+      "id": "draganfly",
+      "name": "Draganfly",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned aerial platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ara-robotics",
+      "name": "ARA Robotics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV manufacturing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "avss",
+      "name": "AVSS",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Aerial safety systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "volatus-aerospace",
+      "name": "Volatus Aerospace",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV integration and services",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "objexis-ai",
+      "name": "Objexis AI",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Autonomous aerial systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "fpdynamics",
+      "name": "FPDynamics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV development",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "aeromao",
+      "name": "Aeromao",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Mapping UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "skygauge-robotics",
+      "name": "Skygauge Robotics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Industrial inspection drones",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "indro-robotics",
+      "name": "InDro Robotics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Aerial and ground robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "canadian-uavs",
+      "name": "Canadian UAVs",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned aviation services",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "aerium-analytics",
+      "name": "AERIUM Analytics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV technology and analytics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ribbit",
+      "name": "Ribbit",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Autonomous aircraft",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "arcanus-aerial-systems",
+      "name": "Arcanus Aerial Systems",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Aerospace integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "dronexperts",
+      "name": "DroneXperts",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV distribution and integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "altomaxx",
+      "name": "Altomaxx",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Drone services",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "exo-drone",
+      "name": "Exo Drone",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV services and training",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "agile-electromagnetics",
+      "name": "Agile Electromagnetics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "aim-robotics",
+      "name": "AIM Robotics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "anarmpower-skyscouter",
+      "name": "Anarmpower / Skyscouter",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "aurora-airspace",
+      "name": "Aurora Airspace",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "cross-north-dynamics",
+      "name": "Cross-North Dynamics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "echocoreai",
+      "name": "EchoCoreAI",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "intectual",
+      "name": "Intectual",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "north-vector-dynamics",
+      "name": "North Vector Dynamics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "rival-lab",
+      "name": "Rival Lab",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "skyfuse",
+      "name": "SkyFuse",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "strobeltek",
+      "name": "StrobelTEK",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "tensorone",
+      "name": "TensorOne",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "tron-motors",
+      "name": "Tron Motors",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ugsei",
+      "name": "Ugsei",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "vanguard-uvs-institute",
+      "name": "Vanguard UVS Institute",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "viclys-systems",
+      "name": "Viclys Systems",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "convergence-design-services",
+      "name": "Convergence Design Services",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "greypoint-industries",
+      "name": "Greypoint Industries",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "aerialx",
+      "name": "AerialX",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS trial discovery lead; exact offering pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "kraken-robotics",
+      "name": "Kraken Robotics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Underwater imaging and power systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "cellula-robotics",
+      "name": "Cellula Robotics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Autonomous underwater vehicles",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "deep-trekker",
+      "name": "Deep Trekker",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Underwater vehicles",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "open-ocean-robotics",
+      "name": "Open Ocean Robotics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Autonomous surface vessels",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "seamor-marine",
+      "name": "SEAMOR Marine",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Underwater robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "canpac-marine-services",
+      "name": "Canpac Marine Services",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Subsea robotic services",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "axys-technologies",
+      "name": "AXYS Technologies",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Oceanographic sensing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "m2ocean",
+      "name": "M2Ocean",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Marine surveying",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ociana",
+      "name": "OCIANA",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Maritime intelligence software; formerly GSTS",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "innovasea-marine-systems-canada",
+      "name": "Innovasea Marine Systems Canada",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Marine sensors and monitoring",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "micropilot",
+      "name": "MicroPilot",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "UAV autopilots",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "pegasus-aeronautics",
+      "name": "Pegasus Aeronautics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Hybrid-electric propulsion",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "tyto-robotics",
+      "name": "Tyto Robotics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Propulsion testing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "novatel",
+      "name": "NovAtel",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Navigation & Communications",
+      "ownership": "Subsidiary · Hexagon (verify current relationship)",
+      "summary": "Satellite and inertial navigation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending",
+        "Parent: Hexagon"
+      ]
+    },
+    {
+      "id": "shearwater-aerospace",
+      "name": "Shearwater Aerospace",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Flight autonomy software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "spexi",
+      "name": "Spexi",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Aerial geospatial data",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "infiniti-electro-optics",
+      "name": "Infiniti Electro-Optics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Multisensor imaging",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "communications-power-industries-canada",
+      "name": "Communications & Power Industries Canada",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "RF electronics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "apex-industries",
+      "name": "Apex Industries",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "alphacasting",
+      "name": "Alphacasting",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Precision castings",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "delastek",
+      "name": "Delastek",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace composites",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "canadensys-aerospace",
+      "name": "Canadensys Aerospace",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Robotics and space systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "beonyx",
+      "name": "Beonyx",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Unmanned ground vehicles",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "twenty20-insight",
+      "name": "Twenty20 Insight",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Robotics integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "clearpath-robotics",
+      "name": "Clearpath Robotics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Ground Robotics",
+      "ownership": "Subsidiary · Rockwell Automation (verify current relationship)",
+      "summary": "Autonomous ground platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending",
+        "Parent: Rockwell Automation"
+      ]
+    },
+    {
+      "id": "copperstone-technologies",
+      "name": "Copperstone Technologies",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Amphibious robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "cyberworks-robotics",
+      "name": "CyberWorks Robotics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Autonomous navigation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "avidbots",
+      "name": "Avidbots",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Mobile robots",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "kinova",
+      "name": "Kinova",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Robotic manipulation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "mecademic",
+      "name": "Mecademic",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Precision robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "sanctuary-ai",
+      "name": "Sanctuary AI",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "General-purpose robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "mda-space",
+      "name": "MDA Space",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite systems and space robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ghgsat",
+      "name": "GHGSat",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Satellite remote sensing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "kepler-communications",
+      "name": "Kepler Communications",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Satellite communications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "telesat",
+      "name": "Telesat",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Satellite connectivity",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "northstar-earth-space",
+      "name": "NorthStar Earth & Space",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Space situational awareness",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "earthdaily-analytics",
+      "name": "EarthDaily Analytics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Earth observation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "wyvern",
+      "name": "Wyvern",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Hyperspectral imagery",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "arctus",
+      "name": "Arctus",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Remote sensing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "c-core",
+      "name": "C-CORE",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Radar and satellite research",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Canadian discovery candidate · 2026-11-30. Legal identity, province, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/"
+        ],
+        [
+          "Industry research resource",
+          "https://truenorthmap.ca/"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
     }
   ],
   "marketResearchTiers": {
@@ -28702,7 +31254,8 @@
   "auditNotes": {
     "corporateRelationships": "Post-600 audit: distinguish independent companies, legal subsidiaries, local branches, operating brands, and research institutions; verify ultimate and intermediate parents, identify relevant sister companies, and decide with registry owner which entities deserve separate profiles versus office locations or aliases. Do not automatically merge or delete before review.",
     "nativeLanguageResearch": "Post-600 audit: research each market in its native languages, including government procurement and awards, trade press, industry associations, regional clusters, exhibitions, investment portfolios and company websites. Spain: Spanish plus Catalan and Basque where relevant. Verify individual legal identities, ownership, products and source evidence.",
-    "ecosystemResources": "Maintain a first-class research resource catalog for the site/app, grouped by country and resource type, including native-language directories, associations, procurement portals, exhibitions, exercise participant lists and investment portfolios. Backfill prior country scans and independently mine international REPMUS participants. Resource links do not constitute individual company verification. UI implementation pending."
+    "ecosystemResources": "Maintain a first-class research resource catalog for the site/app, grouped by country and resource type, including native-language directories, associations, procurement portals, exhibitions, exercise participant lists and investment portfolios. Backfill prior country scans and independently mine international REPMUS participants. Resource links do not constitute individual company verification. UI implementation pending.",
+    "sectorBalance": "Audit: distinguish core military/defense, security, dual-use, enabling suppliers, and primarily civilian adjacent technology; separately tag platform domains (air, maritime, ground, space) and business activity. Review defense relevance using evidence, not category alone. Establish a private editorial/coverage quota for defense and military records with registry owner; no numerical target set yet. Preserve adjacent civilian records rather than automatically remove them. Verify province tags for Canada; research English and French sources."
   },
   "ecosystemResources": [
     {
@@ -28831,6 +31384,78 @@
       "name": "C-UAS Index",
       "url": "https://cuas.minipax.tech/en/countries/es",
       "type": "Counter-UAS directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ca-avss-market-map",
+      "market": "CA",
+      "name": "AVSS Canadian Drone Market Map 2026",
+      "url": "https://avss.co/2026/08/canadian-drone-market-map-2026-by-avss/",
+      "type": "Industry map",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ca-true-north-map",
+      "market": "CA",
+      "name": "True North Map",
+      "url": "https://truenorthmap.ca/",
+      "type": "Defense and dual-use directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ca-arsenal-north",
+      "market": "CA",
+      "name": "Arsenal North",
+      "url": "https://arsenalnorth.ca/",
+      "type": "Defense directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ca-anvil-north",
+      "market": "CA",
+      "name": "Anvil North",
+      "url": "https://anvilnorth.ca/organizations/",
+      "type": "Supplier directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ca-aiac-fr",
+      "market": "CA",
+      "name": "AIAC — French-language member directory",
+      "url": "https://aiac.ca/fr/adhesion/repertoire-des-membres/",
+      "type": "Industry association",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ca-ced-quebec",
+      "market": "CA",
+      "name": "Centre d'excellence sur les drones",
+      "url": "https://www.cedquebec.ca/les-membres-du-ced",
+      "type": "Regional cluster",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ca-criaq",
+      "market": "CA",
+      "name": "CRIAQ",
+      "url": "https://www.criaq.aero/en/our-members/",
+      "type": "Research and industry association",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ca-acada",
+      "market": "CA",
+      "name": "Atlantic Canada Aerospace & Defence Association",
+      "url": "https://ac-ada.ca/members/",
+      "type": "Regional association",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ca-otcns",
+      "market": "CA",
+      "name": "Ocean Technology Council of Nova Scotia",
+      "url": "https://otcns.ca/members",
+      "type": "Regional association",
       "status": "Discovery resource; verify coverage and access during audit"
     }
   ]
