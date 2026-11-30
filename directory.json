@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 16,
+  "revision": 17,
   "companies": [
     {
       "id": "d-fend",
@@ -25792,6 +25792,2903 @@
         "Provisional",
         "Post-600 audit"
       ]
+    },
+    {
+      "id": "tekever",
+      "name": "TEKEVER",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for drones; specific product and defense relevance subject to audit.",
+      "website": "https://www.tekever.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company or organization website candidate",
+          "https://www.tekever.com/"
+        ],
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "beyond-vision",
+      "name": "Beyond Vision",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for drones; specific product and defense relevance subject to audit.",
+      "website": "https://www.beyond-vision.pt/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company or organization website candidate",
+          "https://www.beyond-vision.pt/"
+        ],
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "uavision",
+      "name": "UAVision",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for drones; specific product and defense relevance subject to audit.",
+      "website": "https://www.uavision.com/pt",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company or organization website candidate",
+          "https://www.uavision.com/pt"
+        ],
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "autonomous-defense-systems",
+      "name": "Autonomous Defense Systems",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for drones; specific product and defense relevance subject to audit.",
+      "website": "https://www.adsystems.pt/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company or organization website candidate",
+          "https://www.adsystems.pt/"
+        ],
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "zero-industries",
+      "name": "Zero Industries",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for drones; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "hpdrones",
+      "name": "HPDRONES",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for drones; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "leitek",
+      "name": "LEITEK",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for drones; specific product and defense relevance subject to audit.",
+      "website": "https://leitek.co/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company or organization website candidate",
+          "https://leitek.co/"
+        ],
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "connect-robotics",
+      "name": "Connect Robotics",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for drones; specific product and defense relevance subject to audit.",
+      "website": "https://connect-robotics.com/pt/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company or organization website candidate",
+          "https://connect-robotics.com/pt/"
+        ],
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "aeroprotechnik",
+      "name": "Aeroprotechnik",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for drones; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "swatter-company",
+      "name": "Swatter Company",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for counter-drones; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "oceanscan-mst",
+      "name": "OceanScan-MST",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for maritime unmanned systems; specific product and defense relevance subject to audit.",
+      "website": "https://www.oceanscan-mst.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company or organization website candidate",
+          "https://www.oceanscan-mst.com/"
+        ],
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "navictus",
+      "name": "Navictus",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for maritime unmanned systems; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "ad-mare-solutions",
+      "name": "Ad Mare Solutions",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for maritime unmanned systems; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "blueoasis",
+      "name": "blueOASIS",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for maritime unmanned systems; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "abyssal",
+      "name": "Abyssal",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for maritime unmanned systems; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "fullwave",
+      "name": "Fullwave",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for maritime unmanned systems; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "sea-ai",
+      "name": "SEA.AI",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for maritime unmanned systems; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "nautiradar",
+      "name": "Nautiradar",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for maritime unmanned systems; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "tecnoveritas",
+      "name": "TecnoVeritas",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for maritime unmanned systems; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "hidromod",
+      "name": "Hidromod",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for maritime unmanned systems; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "ocean-infinity-portugal",
+      "name": "Ocean Infinity Portugal",
+      "country": "PT",
+      "origin": "Unverified",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Reported corporate relationship: Ocean Infinity; verify legal structure",
+      "summary": "Portuguese ecosystem candidate for maritime unmanned systems; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "ocean-infinity"
+    },
+    {
+      "id": "eid",
+      "name": "EID",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for navigation & communications; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "edisoft",
+      "name": "EDISOFT",
+      "country": "PT",
+      "origin": "Unverified",
+      "category": "Navigation & Communications",
+      "ownership": "Reported corporate relationship: Thales (relationship to verify); verify legal structure",
+      "summary": "Portuguese ecosystem candidate for navigation & communications; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "critical-software",
+      "name": "Critical Software",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for navigation & communications; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "spin-works",
+      "name": "Spin.Works",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for navigation & communications; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "dxpatrol",
+      "name": "DXpatrol",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for navigation & communications; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "nos-security-technology",
+      "name": "NOS Security Technology",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for navigation & communications; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "wavecom",
+      "name": "Wavecom",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for navigation & communications; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "dstelecom",
+      "name": "DSTelecom",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for navigation & communications; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "inovaworks",
+      "name": "Inovaworks",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for command & control; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "ironfence",
+      "name": "IronFence",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for command & control; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "vantaris",
+      "name": "Vantaris",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for command & control; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "eliot",
+      "name": "Eliot",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for command & control; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "particle-summary",
+      "name": "Particle Summary",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for command & control; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "uforce-portugal",
+      "name": "UFORCE Portugal",
+      "country": "PT",
+      "origin": "Unverified",
+      "category": "Command & Control",
+      "ownership": "Reported corporate relationship: UFORCE; verify legal structure",
+      "summary": "Portuguese ecosystem candidate for command & control; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "uforce"
+    },
+    {
+      "id": "beyondcomposite",
+      "name": "BeyondComposite",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "optimal-group",
+      "name": "OPTIMAL Group",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "ogma",
+      "name": "OGMA",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "active-space-technologies",
+      "name": "Active Space Technologies",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "cablotec",
+      "name": "Cablotec",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "sintersa-portugal",
+      "name": "Sintersa Portugal",
+      "country": "PT",
+      "origin": "Unverified",
+      "category": "Industrial Suppliers",
+      "ownership": "Reported corporate relationship: Sintersa; verify legal structure",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "controlar",
+      "name": "Controlar",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "brestahl-engineering",
+      "name": "Brestahl Engineering",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "orion-technik",
+      "name": "Orion Technik",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "x3d-engineering",
+      "name": "X3D Engineering",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "infinite-foundry",
+      "name": "Infinite Foundry",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "aralab",
+      "name": "Aralab",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "atena",
+      "name": "ATENA",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "electrofer-coatings",
+      "name": "Electrofer Coatings",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "eea-aircraft-and-maintenance",
+      "name": "EEA Aircraft and Maintenance",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "omnidea",
+      "name": "Omnidea",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "evoleo-technologies",
+      "name": "EVOLEO Technologies",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "neadvance",
+      "name": "Neadvance",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industrial suppliers; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "geosat",
+      "name": "GEOSAT",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for earth observation & space intelligence; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "synopsis-planet",
+      "name": "Synopsis Planet",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for earth observation & space intelligence; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "neuraspace",
+      "name": "Neuraspace",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for earth observation & space intelligence; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "iic-technologies",
+      "name": "IIC Technologies",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for earth observation & space intelligence; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "thinkdigital",
+      "name": "ThinkDigital",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for earth observation & space intelligence; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "lusospace",
+      "name": "LusoSpace",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for satellite platforms & payloads; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "fhp-frezite-high-performance",
+      "name": "FHP – Frezite High Performance",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for satellite platforms & payloads; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "celestia-portugal",
+      "name": "Celestia Portugal",
+      "country": "PT",
+      "origin": "Unverified",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Reported corporate relationship: Celestia; verify legal structure",
+      "summary": "Portuguese ecosystem candidate for satellite platforms & payloads; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "deimos-engenharia",
+      "name": "Deimos Engenharia",
+      "country": "PT",
+      "origin": "Unverified",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Reported corporate relationship: Deimos; verify legal structure",
+      "summary": "Portuguese ecosystem candidate for satellite platforms & payloads; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "deimos"
+    },
+    {
+      "id": "open-cosmos-portugal",
+      "name": "Open Cosmos Portugal",
+      "country": "PT",
+      "origin": "Unverified",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Reported corporate relationship: Open Cosmos; verify legal structure",
+      "summary": "Portuguese ecosystem candidate for satellite platforms & payloads; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "d-orbit-portugal",
+      "name": "D-Orbit Portugal",
+      "country": "PT",
+      "origin": "Unverified",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Reported corporate relationship: D-Orbit; verify legal structure",
+      "summary": "Portuguese ecosystem candidate for satellite platforms & payloads; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "gmv-portugal",
+      "name": "GMV Portugal",
+      "country": "PT",
+      "origin": "Unverified",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Reported corporate relationship: GMV; verify legal structure",
+      "summary": "Portuguese ecosystem candidate for satellite platforms & payloads; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "gmv"
+    },
+    {
+      "id": "connected",
+      "name": "Connected",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for satellite connectivity & ground systems; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "inesc-tec",
+      "name": "INESC TEC",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for research institutions; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "ceiia",
+      "name": "CEiiA",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for research institutions; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "lsts-university-of-porto",
+      "name": "LSTS – University of Porto",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for research institutions; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "instituto-de-telecomunicacoes",
+      "name": "Instituto de Telecomunicações",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for research institutions; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "instituto-superior-tecnico",
+      "name": "Instituto Superior Técnico",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for research institutions; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "air-centre",
+      "name": "AIR Centre",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for research institutions; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "arditi",
+      "name": "ARDITI",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for research institutions; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "piep",
+      "name": "PIEP",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for research institutions; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "fibrenamics",
+      "name": "Fibrenamics",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for research institutions; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "colab-atlantic",
+      "name": "CoLAB +ATLANTIC",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for research institutions; specific product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "idd-portugal-defence",
+      "name": "idD Portugal Defence",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industry Associations",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industry associations; specific product and defense relevance subject to audit.",
+      "website": "https://www.iddportugal.pt/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company or organization website candidate",
+          "https://www.iddportugal.pt/"
+        ],
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "aed-cluster-portugal",
+      "name": "AED Cluster Portugal",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industry Associations",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industry associations; specific product and defense relevance subject to audit.",
+      "website": "https://www.aedportugal.pt/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company or organization website candidate",
+          "https://www.aedportugal.pt/"
+        ],
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
+    },
+    {
+      "id": "portugal-space",
+      "name": "Portugal Space",
+      "country": "PT",
+      "origin": "Portugal",
+      "category": "Industry Associations",
+      "ownership": "Unknown",
+      "summary": "Portuguese ecosystem candidate for industry associations; specific product and defense relevance subject to audit.",
+      "website": "https://ptspace.pt/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual identity, origin, ownership, website and relevance using Portuguese-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company or organization website candidate",
+          "https://ptspace.pt/"
+        ],
+        [
+          "Portuguese defense ecosystem discovery",
+          "https://smartdefence.pt/pt/entidades/"
+        ],
+        [
+          "AED Cluster Portugal",
+          "https://www.aedportugal.pt/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Portugal ecosystem"
+      ]
     }
   ],
   "marketResearchTiers": {
@@ -25799,10 +28696,142 @@
     "DK": 2,
     "EE": 2,
     "PL": 2,
-    "ES": 1
+    "ES": 1,
+    "PT": 2
   },
   "auditNotes": {
     "corporateRelationships": "Post-600 audit: distinguish independent companies, legal subsidiaries, local branches, operating brands, and research institutions; verify ultimate and intermediate parents, identify relevant sister companies, and decide with registry owner which entities deserve separate profiles versus office locations or aliases. Do not automatically merge or delete before review.",
-    "nativeLanguageResearch": "Post-600 audit: research each market in its native languages, including government procurement and awards, trade press, industry associations, regional clusters, exhibitions, investment portfolios and company websites. Spain: Spanish plus Catalan and Basque where relevant. Verify individual legal identities, ownership, products and source evidence."
-  }
+    "nativeLanguageResearch": "Post-600 audit: research each market in its native languages, including government procurement and awards, trade press, industry associations, regional clusters, exhibitions, investment portfolios and company websites. Spain: Spanish plus Catalan and Basque where relevant. Verify individual legal identities, ownership, products and source evidence.",
+    "ecosystemResources": "Maintain a first-class research resource catalog for the site/app, grouped by country and resource type, including native-language directories, associations, procurement portals, exhibitions, exercise participant lists and investment portfolios. Backfill prior country scans and independently mine international REPMUS participants. Resource links do not constitute individual company verification. UI implementation pending."
+  },
+  "ecosystemResources": [
+    {
+      "id": "pt-aed-cluster-portugal",
+      "market": "PT",
+      "name": "AED Cluster Portugal",
+      "url": "https://www.aedportugal.pt/",
+      "type": "Industry association",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "pt-idd-portugal-defence",
+      "market": "PT",
+      "name": "idD Portugal Defence",
+      "url": "https://www.iddportugal.pt/",
+      "type": "Government industrial development",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "pt-smart-defence",
+      "market": "PT",
+      "name": "Smart Defence",
+      "url": "https://smartdefence.pt/pt/entidades/",
+      "type": "Defense ecosystem directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "pt-diario-da-republica",
+      "market": "PT",
+      "name": "Diário da República",
+      "url": "https://diariodarepublica.pt/",
+      "type": "Official gazette",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "pt-repmus-2026-participant-reporting",
+      "market": "PT",
+      "name": "REPMUS 2026 participant reporting",
+      "url": "https://eco.sapo.pt/2026/09/02/tekever-critical-optimal-ha-25-empresas-nacionais-a-testar-sistemas-nao-tripulados-com-marinha/",
+      "type": "International exercise participant leads",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "pt-portugal-space-industry-directory",
+      "market": "PT",
+      "name": "Portugal Space industry directory",
+      "url": "https://ptspace.pt/pt/industria/",
+      "type": "Space directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "pt-hub-azul",
+      "market": "PT",
+      "name": "Hub Azul",
+      "url": "https://hubazul.pt/marketplace/",
+      "type": "Maritime marketplace",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "pt-compete-2030",
+      "market": "PT",
+      "name": "COMPETE 2030",
+      "url": "https://compete2030.gov.pt/",
+      "type": "Industrial funding",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "pt-portal-mais-transparencia",
+      "market": "PT",
+      "name": "Portal Mais Transparência",
+      "url": "https://transparencia.gov.pt/",
+      "type": "Public funding and procurement",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "es-tedae",
+      "market": "ES",
+      "name": "TEDAE",
+      "url": "https://tedae.org/defensa/",
+      "type": "Industry association",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "es-feindef",
+      "market": "ES",
+      "name": "FEINDEF",
+      "url": "https://feindef.com/",
+      "type": "Exhibition",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "es-galician-aerospace-consortium",
+      "market": "ES",
+      "name": "Galician Aerospace Consortium",
+      "url": "https://www.consorcioaeroespacial.com/en/members/",
+      "type": "Regional cluster",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "es-hisparob",
+      "market": "ES",
+      "name": "HispaRob",
+      "url": "https://www.hisparob.es/",
+      "type": "Robotics association",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "eu-european-network-of-defence-related-regions",
+      "market": "EU",
+      "name": "European Network of Defence-related Regions",
+      "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/european-network-defence-related-regions/endr-members_en",
+      "type": "Regional cluster directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "global-unmanned-systems-technology",
+      "market": "GLOBAL",
+      "name": "Unmanned Systems Technology",
+      "url": "https://www.unmannedsystemstechnology.com/",
+      "type": "Supplier directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "global-c-uas-index",
+      "market": "GLOBAL",
+      "name": "C-UAS Index",
+      "url": "https://cuas.minipax.tech/en/countries/es",
+      "type": "Counter-UAS directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    }
+  ]
 }
