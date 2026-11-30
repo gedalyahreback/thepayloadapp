@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 18,
+  "revision": 19,
   "companies": [
     {
       "id": "d-fend",
@@ -31456,6 +31456,94 @@
       "name": "Ocean Technology Council of Nova Scotia",
       "url": "https://otcns.ca/members",
       "type": "Regional association",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "it-aiad",
+      "market": "IT",
+      "name": "AIAD",
+      "url": "https://aiad.it/",
+      "type": "Industry association",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "it-italian-nato-drone-industry-day",
+      "market": "IT",
+      "name": "Italian NATO Drone Industry Day",
+      "url": "https://rappnato.esteri.it/it/news/dalla_rappresentanza/2025/11/italy-industry-day-dedicato-al-settore-dei-droni-e-dei-sistemi-anti-drone-10-novembre-2025/",
+      "type": "Government event participant list",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "it-dronitaly-2026",
+      "market": "IT",
+      "name": "Dronitaly 2026",
+      "url": "https://www.dronitaly.it/en/Previous-Editions/2026/Exhibitor-Catalog-2026",
+      "type": "Exhibition directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "it-enac-uas-register",
+      "market": "IT",
+      "name": "ENAC UAS register",
+      "url": "https://moduliweb.enac.gov.it/applicazioni/SAPR/APR_Lista_Unificata.asp",
+      "type": "Civil aviation register",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "it-ctna",
+      "market": "IT",
+      "name": "CTNA",
+      "url": "https://www.ctna.it/associati/",
+      "type": "National aerospace cluster",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "it-italian-space-industry",
+      "market": "IT",
+      "name": "Italian Space Industry",
+      "url": "https://italianspaceindustry.it/explore/",
+      "type": "Official space industry directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "it-seafuture",
+      "market": "IT",
+      "name": "SEAFUTURE",
+      "url": "https://seafuture.it/visitors/",
+      "type": "Naval exhibition",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "it-galaxia",
+      "market": "IT",
+      "name": "Galaxia",
+      "url": "https://www.galaxia.vc/it/",
+      "type": "Investment portfolio",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "it-c-uas-index-italy",
+      "market": "IT",
+      "name": "C-UAS Index Italy",
+      "url": "https://cuas.minipax.tech/en/countries/it",
+      "type": "Counter-UAS directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "it-defencejobs-italy",
+      "market": "IT",
+      "name": "DefenceJobs Italy",
+      "url": "https://www.defencejobs.org/it/companies/country/italy",
+      "type": "Secondary industry directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "it-opportunitaly",
+      "market": "IT",
+      "name": "OpportunItaly",
+      "url": "https://opportunitaly.gov.it/it/explore-the-sectors/aerospazio-e-sicurezza",
+      "type": "Government regional industry resource",
       "status": "Discovery resource; verify coverage and access during audit"
     }
   ]
