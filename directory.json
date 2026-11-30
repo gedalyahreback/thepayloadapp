@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 14,
+  "revision": 15,
   "companies": [
     {
       "id": "d-fend",
@@ -18633,15 +18633,2441 @@
         "Provisional",
         "Post-600 audit"
       ]
+    },
+    {
+      "id": "alpha-unmanned-systems",
+      "name": "Alpha Unmanned Systems",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "https://alphaunmannedsystems.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://alphaunmannedsystems.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "aertec",
+      "name": "AERTEC",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "https://aertecsolutions.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://aertecsolutions.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "scr-sistemas-de-control-remoto",
+      "name": "SCR – Sistemas de Control Remoto",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "wake-engineering",
+      "name": "Wake Engineering",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "aurea-avionics",
+      "name": "Aurea Avionics",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "https://aureaavionics.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://aureaavionics.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "sdle",
+      "name": "SDLE",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "marine-instruments",
+      "name": "Marine Instruments",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "arquimea",
+      "name": "ARQUIMEA",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "https://www.arquimea.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://www.arquimea.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "armmo-defense-technologies",
+      "name": "ARMMO Defense Technologies",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "singular-aircraft",
+      "name": "Singular Aircraft",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "dronetools",
+      "name": "DroneTools",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "quaternium",
+      "name": "Quaternium",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "https://www.quaternium.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://www.quaternium.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "skydweller-aero",
+      "name": "Skydweller Aero",
+      "country": "ES",
+      "origin": "Unverified",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "https://skydweller.aero/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://skydweller.aero/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "valyra-aerospace",
+      "name": "Valyra Aerospace",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "rohu-innovations",
+      "name": "ROHU Innovations",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "wolf-avionic-group",
+      "name": "Wolf Avionic Group",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "umiles",
+      "name": "UMILES",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "advanced-radar-technologies",
+      "name": "Advanced Radar Technologies",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for counter-drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "trc",
+      "name": "TRC",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for counter-drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "adevex",
+      "name": "ADEVEX",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for counter-drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "aicox-soluciones",
+      "name": "Aicox Soluciones",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for counter-drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "das-photonics",
+      "name": "DAS Photonics",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for counter-drones; exact relevance subject to audit.",
+      "website": "https://www.dasphotonics.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://www.dasphotonics.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "red-team-shield",
+      "name": "Red Team Shield",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for counter-drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "micromag",
+      "name": "Micromag",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for counter-drones; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "uav-navigation",
+      "name": "UAV Navigation",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for navigation & communications; exact relevance subject to audit.",
+      "website": "https://www.uavnavigation.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://www.uavnavigation.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "embention",
+      "name": "Embention",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for navigation & communications; exact relevance subject to audit.",
+      "website": "https://www.embention.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://www.embention.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "gmv",
+      "name": "GMV",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for navigation & communications; exact relevance subject to audit.",
+      "website": "https://www.gmv.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://www.gmv.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "centum-research-technology",
+      "name": "CENTUM Research & Technology",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for navigation & communications; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "abionica-solutions",
+      "name": "Abionica Solutions",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for navigation & communications; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "tecnobit",
+      "name": "Tecnobit",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for navigation & communications; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "wavenet",
+      "name": "Wavenet",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for navigation & communications; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "clue-technologies",
+      "name": "Clue Technologies",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for navigation & communications; exact relevance subject to audit.",
+      "website": "https://clue.aero/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://clue.aero/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "stelion-systems",
+      "name": "Stelion Systems",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for navigation & communications; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "deimos",
+      "name": "Deimos",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for navigation & communications; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "excem",
+      "name": "Excem",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for navigation & communications; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "itg-drone-solutions",
+      "name": "ITG Drone Solutions",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Airspace Management",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for airspace management; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "instalaza",
+      "name": "Instalaza",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "aragon-photonics",
+      "name": "Aragón Photonics",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "fyla",
+      "name": "FYLA",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "https://www.fyla.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://www.fyla.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "aernnova",
+      "name": "Aernnova",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "https://www.aernnova.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://www.aernnova.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "itp-aero",
+      "name": "ITP Aero",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "https://www.itpaero.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://www.itpaero.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "airtificial",
+      "name": "Airtificial",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "https://www.airtificial.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://www.airtificial.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "aytana",
+      "name": "Aytana",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "axter-aerospace",
+      "name": "Axter Aerospace",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "grupo-amper",
+      "name": "Grupo Amper",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "https://www.grupoamper.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://www.grupoamper.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "epicom",
+      "name": "Epicom",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "inster",
+      "name": "Inster",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "integrasys",
+      "name": "Integrasys",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "mades",
+      "name": "MADES",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "grabysur",
+      "name": "Grabysur",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "dhv-technology",
+      "name": "DHV Technology",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "https://dhvtechnology.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://dhvtechnology.com/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "cipherbit",
+      "name": "Cipherbit",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "grupo-alava",
+      "name": "Grupo Álava",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "piedrafita-systems",
+      "name": "Piedrafita Systems",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "alter-technology",
+      "name": "Alter Technology",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "anzen-aerospace-engineering",
+      "name": "Anzen Aerospace Engineering",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "aerys",
+      "name": "Aerys",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for industrial suppliers; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "navantia",
+      "name": "Navantia",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for maritime unmanned systems; exact relevance subject to audit.",
+      "website": "https://www.navantia.es/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://www.navantia.es/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "utek",
+      "name": "UTEK",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for maritime unmanned systems; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "saes",
+      "name": "SAES",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for maritime unmanned systems; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "sateliot",
+      "name": "Sateliot",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for satellite connectivity & ground systems; exact relevance subject to audit.",
+      "website": "https://sateliot.space/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://sateliot.space/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "robotnik-automation",
+      "name": "Robotnik Automation",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for ground robotics; exact relevance subject to audit.",
+      "website": "https://robotnik.eu/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://robotnik.eu/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "alisys",
+      "name": "Alisys",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for ground robotics; exact relevance subject to audit.",
+      "website": "https://alisys.net/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Company website candidate (verify)",
+          "https://alisys.net/"
+        ],
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "zelenza",
+      "name": "Zelenza",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for ground robotics; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "uas-work",
+      "name": "UAS Work",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Spanish ecosystem candidate for ground robotics; exact relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and unmanned systems relevance in post-600 native-language audit. Ecosystem links are discovery leads, not proof of membership.",
+      "sources": [
+        [
+          "Spanish defense industry discovery resource",
+          "https://tedae.org/defensa/"
+        ],
+        [
+          "Spanish defense exhibition discovery resource",
+          "https://feindef.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Spain ecosystem"
+      ]
     }
   ],
   "marketResearchTiers": {
     "CY": 1.5,
     "DK": 2,
     "EE": 2,
-    "PL": 2
+    "PL": 2,
+    "ES": 1
   },
   "auditNotes": {
-    "corporateRelationships": "Post-600 audit: distinguish independent companies, legal subsidiaries, local branches, operating brands, and research institutions; verify ultimate and intermediate parents, identify relevant sister companies, and decide with registry owner which entities deserve separate profiles versus office locations or aliases. Do not automatically merge or delete before review."
+    "corporateRelationships": "Post-600 audit: distinguish independent companies, legal subsidiaries, local branches, operating brands, and research institutions; verify ultimate and intermediate parents, identify relevant sister companies, and decide with registry owner which entities deserve separate profiles versus office locations or aliases. Do not automatically merge or delete before review.",
+    "nativeLanguageResearch": "Post-600 audit: research each market in its native languages, including government procurement and awards, trade press, industry associations, regional clusters, exhibitions, investment portfolios and company websites. Spain: Spanish plus Catalan and Basque where relevant. Verify individual legal identities, ownership, products and source evidence."
   }
 }
