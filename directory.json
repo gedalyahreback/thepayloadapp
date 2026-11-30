@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 10,
+  "revision": 11,
   "companies": [
     {
       "id": "d-fend",
@@ -9829,6 +9829,1719 @@
         "Investor",
         "Cyprus ecosystem",
         "Tier 1.5"
+      ]
+    },
+    {
+      "id": "frost-unmanned",
+      "name": "Frost Unmanned",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Military UAVs and USVs. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "airolit",
+      "name": "Airolit",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Secure industrial and military UAVs. Details require primary-source verification.",
+      "website": "https://airolit.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://airolit.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "ums-skeldar",
+      "name": "UMS Skeldar",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Rotary-wing UAVs. Details require primary-source verification.",
+      "website": "https://umsskeldar.aero/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://umsskeldar.aero/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "skygaard-defense-solutions",
+      "name": "Skygaard Defense Solutions",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Counter-UAS platforms. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "sweden-dynamics",
+      "name": "Sweden Dynamics",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Tactical drones. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "skjald-industries",
+      "name": "Skjald Industries",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Research lead: Underwater defense systems. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "swarmtech",
+      "name": "Swarmtech",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Research lead: Swarm coordination and resilient communications. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "valkyr-defense-systems",
+      "name": "Valkyr Defense Systems",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Counter-drone technology. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "nautrik",
+      "name": "Nautrik",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Research lead: Autonomous maritime platforms. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "aegisx",
+      "name": "AegisX",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Drone detection. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "acc-innovation",
+      "name": "ACC Innovation",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Heavy-lift drones. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "saab",
+      "name": "Saab",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Aerospace and counter-UAS systems. Details require primary-source verification.",
+      "website": "https://www.saab.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://www.saab.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "mantavia",
+      "name": "Mantavia",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Research lead: Unmanned maritime platforms. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "dolprop-industries",
+      "name": "Dolprop Industries",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Maritime propulsion. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "adamantq",
+      "name": "AdamantQ",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Research lead: Quantum navigation sensors. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "apr-technologies",
+      "name": "APR Technologies",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Power management. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "kasi-technologies",
+      "name": "Kasi Technologies",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Platform power systems. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "mygg-aerospace",
+      "name": "Mygg Aerospace",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Research lead: GPS-independent navigation. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "synclair-vision",
+      "name": "Synclair Vision",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: UAV cameras. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "ocean-modules",
+      "name": "Ocean Modules",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Research lead: Underwater robotics. Details require primary-source verification.",
+      "website": "https://ocean-modules.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://ocean-modules.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "uas-europe",
+      "name": "UAS Europe",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: UAV avionics. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "everdrone",
+      "name": "Everdrone",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Emergency-response drones. Details require primary-source verification.",
+      "website": "https://everdrone.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://everdrone.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "unibap",
+      "name": "Unibap",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Edge computing. Details require primary-source verification.",
+      "website": "https://unibap.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://unibap.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "i-conic-vision",
+      "name": "I-CONIC Vision",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Computer vision. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "nordic-drone-motors",
+      "name": "Nordic Drone Motors",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: UAV motors. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "simplex-motion",
+      "name": "Simplex Motion",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Electric motors. Details require primary-source verification.",
+      "website": "https://simplexmotion.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://simplexmotion.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "eira-systems",
+      "name": "Eira Systems",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Research lead: Ground vehicle autonomy. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "emmel",
+      "name": "Emmel",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Research lead: Autonomous ground platforms. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "monava",
+      "name": "Monava",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Acoustic threat detection. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "buvi-scandinavia",
+      "name": "Buvi Scandinavia",
+      "country": "SE",
+      "origin": "Sweden",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Research lead: Naval robotics. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "six-robotics",
+      "name": "SIX Robotics",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Drone swarm autonomy. Details require primary-source verification.",
+      "website": "https://sixrobotics.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://sixrobotics.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "rift-dynamics",
+      "name": "Rift Dynamics",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Tactical UAVs. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "robot-aviation",
+      "name": "Robot Aviation",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Fixed-wing UAVs. Details require primary-source verification.",
+      "website": "https://robotaviation.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://robotaviation.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "griff-aviation",
+      "name": "Griff Aviation",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Heavy-lift UAVs. Details require primary-source verification.",
+      "website": "https://griffaviation.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://griffaviation.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "teledyne-flir-uas-norway",
+      "name": "Teledyne FLIR UAS Norway",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Drones",
+      "ownership": "Business unit or subsidiary · Teledyne Technologies (relationship to verify)",
+      "summary": "Research lead: Black Hornet nano-UAVs. Details require primary-source verification.",
+      "website": "https://www.flir.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://www.flir.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending",
+        "Parent: Teledyne Technologies"
+      ]
+    },
+    {
+      "id": "halodyne",
+      "name": "Halodyne",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Autonomous counter-UAS. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "squarehead-technology",
+      "name": "Squarehead Technology",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Acoustic drone detection. Details require primary-source verification.",
+      "website": "https://www.sqhead.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://www.sqhead.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "tekdir",
+      "name": "Tekdir",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Passive sensing. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "ocelli",
+      "name": "Ocelli",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Airspace Management",
+      "ownership": "Unknown",
+      "summary": "Research lead: Airspace surveillance. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "hide-industry",
+      "name": "HiDE Industry",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Arctic and maritime UAVs. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "maritime-robotics",
+      "name": "Maritime Robotics",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Research lead: Unmanned surface vessels. Details require primary-source verification.",
+      "website": "https://www.maritimerobotics.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://www.maritimerobotics.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "kongsberg-discovery",
+      "name": "Kongsberg Discovery",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Business unit or subsidiary · Kongsberg Gruppen (relationship to verify)",
+      "summary": "Research lead: Underwater vehicles. Details require primary-source verification.",
+      "website": "https://www.kongsberg.com/discovery/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://www.kongsberg.com/discovery/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending",
+        "Parent: Kongsberg Gruppen"
+      ]
+    },
+    {
+      "id": "kongsberg-defence-aerospace",
+      "name": "Kongsberg Defence & Aerospace",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Command & Control",
+      "ownership": "Business unit or subsidiary · Kongsberg Gruppen (relationship to verify)",
+      "summary": "Research lead: Defense systems integration. Details require primary-source verification.",
+      "website": "https://www.kongsberg.com/kda/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://www.kongsberg.com/kda/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending",
+        "Parent: Kongsberg Gruppen"
+      ]
+    },
+    {
+      "id": "eelume",
+      "name": "Eelume",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Research lead: Underwater robotics. Details require primary-source verification.",
+      "website": "https://eelume.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://eelume.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "ubiq-aerospace",
+      "name": "Ubiq Aerospace",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: UAV icing protection. Details require primary-source verification.",
+      "website": "https://ubiq.aero/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://ubiq.aero/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "radionor-communications",
+      "name": "Radionor Communications",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Research lead: Tactical communications. Details require primary-source verification.",
+      "website": "https://radionor.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://radionor.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "alva-industries",
+      "name": "Alva Industries",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Electric propulsion. Details require primary-source verification.",
+      "website": "https://alvaindustries.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://alvaindustries.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "antisink-systems",
+      "name": "Antisink Systems",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Maritime UAV recovery. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "kitron",
+      "name": "Kitron",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Electronics manufacturing. Details require primary-source verification.",
+      "website": "https://kitron.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://kitron.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "nammo",
+      "name": "Nammo",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Aerospace components. Details require primary-source verification.",
+      "website": "https://www.nammo.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://www.nammo.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "scoutdi",
+      "name": "ScoutDI",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research lead: Inspection drones. Details require primary-source verification.",
+      "website": "https://www.scoutdi.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://www.scoutdi.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "norwegian-special-mission",
+      "name": "Norwegian Special Mission",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Airborne sensing. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "argus-remote-systems",
+      "name": "Argus Remote Systems",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Research lead: Underwater ROVs. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "scanmatic",
+      "name": "Scanmatic",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Maritime sensors. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "teleplan-globe",
+      "name": "Teleplan Globe",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Research lead: Command-and-control software. Details require primary-source verification.",
+      "website": "https://teleplanglobe.no/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://teleplanglobe.no/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "sentisystems",
+      "name": "SentiSystems",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Sensor integration. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "water-linked",
+      "name": "Water Linked",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Research lead: Underwater positioning. Details require primary-source verification.",
+      "website": "https://waterlinked.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://waterlinked.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "zeabuz",
+      "name": "Zeabuz",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Research lead: Autonomous maritime navigation. Details require primary-source verification.",
+      "website": "https://zeabuz.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://zeabuz.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "nortek",
+      "name": "Nortek",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Research lead: Underwater navigation instrumentation. Details require primary-source verification.",
+      "website": "https://www.nortekgroup.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://www.nortekgroup.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "norbit",
+      "name": "NORBIT",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Research lead: Sonar and maritime sensors. Details require primary-source verification.",
+      "website": "https://norbit.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [
+        [
+          "Candidate company website (verification pending)",
+          "https://norbit.com/"
+        ]
+      ],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "norse-navigation",
+      "name": "Norse Navigation",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Research lead: Navigation technology. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "skarv-technologies",
+      "name": "Skarv Technologies",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Research lead: Underwater robotics. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
+      ]
+    },
+    {
+      "id": "oceanaccess",
+      "name": "OceanAccess",
+      "country": "NO",
+      "origin": "Norway",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Research lead: Subsea monitoring. Details require primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Nordic Tier 2 discovery wave · 2026-11-30. Preliminary candidate; not independently verified.",
+      "sources": [],
+      "tags": [
+        "Tier 2",
+        "Research candidate",
+        "Verification pending"
       ]
     }
   ],
