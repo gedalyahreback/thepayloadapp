@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 11,
+  "revision": 12,
   "companies": [
     {
       "id": "d-fend",
@@ -11543,9 +11543,2497 @@
         "Research candidate",
         "Verification pending"
       ]
+    },
+    {
+      "id": "sky-watch",
+      "name": "Sky-Watch",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Military reconnaissance UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "mydefence",
+      "name": "MyDefence",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS and RF sensors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "nordic-wing",
+      "name": "Nordic Wing",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Fixed-wing ISR drones",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "uxv-technologies",
+      "name": "UXV Technologies",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Ground control systems and payloads",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "quadsat",
+      "name": "QuadSAT",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "RF sensing and electronic warfare applications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "robotto",
+      "name": "Robotto",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Autonomous navigation software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "oodaloop-technologies",
+      "name": "OODALOOP Technologies",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Autonomous aerial systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "sapient-perception",
+      "name": "Sapient Perception",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "AI-enabled UAV sensors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "godwit-systems",
+      "name": "Godwit Systems",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Autonomous cargo UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "hecto-drone",
+      "name": "Hecto Drone",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Hybrid-electric UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "abtrion",
+      "name": "Abtrion",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Military UAV platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "acodyne",
+      "name": "Acodyne",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned cargo aircraft",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "upteko",
+      "name": "UPTEKO",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Defense and industrial UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "danish-defence-aps",
+      "name": "Danish Defence ApS",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Integrated unmanned systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "umag-solutions",
+      "name": "UMag Solutions",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Airborne magnetic sensing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "weibel-scientific",
+      "name": "Weibel Scientific",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Radar and drone detection",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "terma",
+      "name": "Terma",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace and defense electronics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "blueshadow",
+      "name": "BlueShadow",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Maritime surveillance AI",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "nordhal-defence",
+      "name": "Nordhal Defence",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Underwater robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "glaucus",
+      "name": "Glaucus",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Defense maintenance and UAS support",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "space-inventor",
+      "name": "Space Inventor",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Small satellites",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "gomspace",
+      "name": "GomSpace",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "danish-aerospace-company",
+      "name": "Danish Aerospace Company",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace hardware",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "gatehouse-satcom",
+      "name": "Gatehouse Satcom",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Satellite communications software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "scandinavian-drone-solutions",
+      "name": "Scandinavian Drone Solutions",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV operations and testing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "alea-quantum-technologies",
+      "name": "Alea Quantum Technologies",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Secure communications technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "universal-robots",
+      "name": "Universal Robots",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Industrial robotics; direct defense relevance pending audit",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "mobile-industrial-robots",
+      "name": "Mobile Industrial Robots",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Autonomous mobile robotics; direct defense relevance pending audit",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "force-technology",
+      "name": "FORCE Technology",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Maritime sensors and systems testing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "danadynamics",
+      "name": "DanaDynamics",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Autonomous surface vessels and maritime navigation software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "tuco-marine-group",
+      "name": "Tuco Marine Group",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Vessel manufacturing and remote-controlled maritime platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defencetechdenmark.com/growth-companies/"
+        ],
+        [
+          "Industry research resource",
+          "https://uasdenmark.dk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "milrem-robotics",
+      "name": "Milrem Robotics",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Ground Robotics",
+      "ownership": "Subsidiary · EDGE Group (relationship to recheck in audit)",
+      "summary": "Military ground robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ],
+      "parentCompanyId": "edge"
+    },
+    {
+      "id": "threod-systems",
+      "name": "Threod Systems",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Military UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "krattworks",
+      "name": "KrattWorks",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Reconnaissance UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "lendurai",
+      "name": "Lendurai",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Autonomous aerial systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "marduk-technologies",
+      "name": "Marduk Technologies",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Optical counter-UAS detection",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "rantelon",
+      "name": "Rantelon",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "RF electronics and drone detection",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "ormia-systems",
+      "name": "Ormia Systems",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Acoustic drone detection",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "skypiercer-systems",
+      "name": "Skypiercer Systems",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "skyfortress-technologies",
+      "name": "SkyFortress Technologies",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Automated counter-UAS",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "hextech",
+      "name": "Hextech",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-drone technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "cata-strato",
+      "name": "Cata Strato",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "arx",
+      "name": "Arx",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Interceptor UAV research; identity and country pending audit",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "sonic-dynamics",
+      "name": "Sonic Dynamics",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned aircraft",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "skycorp-technologies",
+      "name": "SKYCORP Technologies",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Hydrogen-powered drones",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "eli-military-solutions",
+      "name": "ELI Military Solutions",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "UAV launching equipment",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "galttec",
+      "name": "GaltTec",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Fuel cells for UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "krakul",
+      "name": "Krakul",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Embedded electronics and autonomous systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "cafa-tech",
+      "name": "CAFA Tech",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Robotics and unmanned systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "mindchip",
+      "name": "MindChip",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Autonomous maritime navigation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "stickelback-robotics",
+      "name": "Stickelback Robotics",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Maritime unmanned systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "baltic-workboats",
+      "name": "Baltic Workboats",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Naval platforms and vessel autonomy",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "passer-systems",
+      "name": "Passer Systems",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "GNSS-independent navigation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "hevi-optronics",
+      "name": "HEVI Optronics",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electro-optical payloads",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "golbriak-space",
+      "name": "Golbriak Space",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Optical communications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "kappazeta",
+      "name": "KappaZeta",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Satellite intelligence",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "powerup-energy-technologies",
+      "name": "PowerUP Energy Technologies",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Portable fuel-cell systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "defsecintel-solutions",
+      "name": "DefSecIntel Solutions",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Surveillance and sensor integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "defendec-reconeyez",
+      "name": "Defendec / Reconeyez",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Remote surveillance systems; brand relationship pending audit",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "vegvisir",
+      "name": "Vegvisir",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Situational awareness",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "sensusq",
+      "name": "SensusQ",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Military intelligence software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "wayren",
+      "name": "Wayren",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Tactical communications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "telearmy",
+      "name": "Telearmy",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Defense communications technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "guardtime",
+      "name": "Guardtime",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "UAS Cybersecurity",
+      "ownership": "Unknown",
+      "summary": "Defense cybersecurity; UAS-specific relevance pending audit",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "cybexer-technologies",
+      "name": "CybExer Technologies",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "UAS Cybersecurity",
+      "ownership": "Unknown",
+      "summary": "Cyber defense; UAS-specific relevance pending audit",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "5-0-robotics",
+      "name": "5.0 Robotics",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Manufacturing automation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "milmech-systems",
+      "name": "Milmech Systems",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Defense engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "falconclaw",
+      "name": "Falconclaw",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Thermal imaging and electro-optics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "vig-sec-drone",
+      "name": "Vig-Sec Drone",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Airspace Management",
+      "ownership": "Unknown",
+      "summary": "Airspace coordination software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "towerhouse",
+      "name": "Towerhouse",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aviation simulation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "gscan",
+      "name": "GScan",
+      "country": "EE",
+      "origin": "Estonia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Advanced infrastructure imaging",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://defence.ee/cluster-and-members/"
+        ],
+        [
+          "Accelerator research resource",
+          "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
     }
   ],
   "marketResearchTiers": {
-    "CY": 1.5
+    "CY": 1.5,
+    "DK": 2,
+    "EE": 2
   }
 }
