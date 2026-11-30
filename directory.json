@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 19,
+  "revision": 20,
   "companies": [
     {
       "id": "d-fend",
@@ -31241,6 +31241,4494 @@
         "Post-600 audit",
         "Defense relevance pending"
       ]
+    },
+    {
+      "id": "leonardo",
+      "name": "Leonardo",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "https://www.leonardo.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.leonardo.com/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "sky-eye-systems",
+      "name": "Sky Eye Systems",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Reported relationship: OMA Foligno; verify legal structure",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "oma-foligno"
+    },
+    {
+      "id": "alpi-aviation",
+      "name": "Alpi Aviation",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "nimbus-uas",
+      "name": "Nimbus UAS",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "siralab-robotics",
+      "name": "Siralab Robotics",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "eurolink-systems",
+      "name": "Eurolink Systems",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "ids-ingegneria-dei-sistemi",
+      "name": "IDS Ingegneria dei Sistemi",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "fabbrica-italiana-droni",
+      "name": "Fabbrica Italiana Droni",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "auryn-aero",
+      "name": "AURYN Aero",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "flyingbasket",
+      "name": "FlyingBasket",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "https://flyingbasket.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://flyingbasket.com/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "italdron",
+      "name": "Italdron",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "bravex-aero",
+      "name": "BraveX Aero",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "drb-aero",
+      "name": "DRB Aero",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "dronus",
+      "name": "Dronus",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "ant-x",
+      "name": "ANT-X",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "stratobotic",
+      "name": "Stratobotic",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "topview",
+      "name": "TopView",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "soleon",
+      "name": "Soleon",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "dronebase",
+      "name": "DroneBase",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "adpm-drones",
+      "name": "ADPM Drones",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "oben",
+      "name": "Oben",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "digisky",
+      "name": "DigiSky",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "elt-group",
+      "name": "ELT Group",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for counter-drones; individual product and defense relevance subject to audit.",
+      "website": "https://www.eltgroup.net/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.eltgroup.net/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "cpm-elettronica",
+      "name": "CPM Elettronica",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for counter-drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "virtualabs",
+      "name": "VirtuaLabs",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for counter-drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "dronezone-enterprise-solutions",
+      "name": "DroneZone Enterprise Solutions",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for counter-drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "mbda-italia",
+      "name": "MBDA Italia",
+      "country": "IT",
+      "origin": "Unverified",
+      "category": "Counter-Drones",
+      "ownership": "Reported relationship: MBDA; verify legal structure",
+      "summary": "Italian ecosystem candidate for counter-drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "rheinmetall-italia",
+      "name": "Rheinmetall Italia",
+      "country": "IT",
+      "origin": "Unverified",
+      "category": "Counter-Drones",
+      "ownership": "Reported relationship: Rheinmetall; verify legal structure",
+      "summary": "Italian ecosystem candidate for counter-drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "rigel",
+      "name": "Rigel",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for counter-drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "eldes",
+      "name": "ELDES",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for counter-drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "metasensing",
+      "name": "MetaSensing",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for counter-drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "nurjana-technologies",
+      "name": "Nurjana Technologies",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for counter-drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "general-defence",
+      "name": "General Defence",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for counter-drones; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "fincantieri",
+      "name": "Fincantieri",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "https://www.fincantieri.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.fincantieri.com/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "fincantieri-nextech",
+      "name": "Fincantieri NexTech",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Reported relationship: Fincantieri; verify legal structure",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "fincantieri"
+    },
+    {
+      "id": "saipem",
+      "name": "Saipem",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "https://www.saipem.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.saipem.com/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "sonsub",
+      "name": "Sonsub",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Reported relationship: Saipem; verify legal structure",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "saipem"
+    },
+    {
+      "id": "graal-tech",
+      "name": "Graal Tech",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "https://www.graaltech.it/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.graaltech.it/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "mirai-robotics",
+      "name": "Mirai Robotics",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "wsense",
+      "name": "WSense",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "https://wsense.it/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://wsense.it/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "edgelab",
+      "name": "EdgeLab",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "mdm-team",
+      "name": "MDM Team",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "codevintec",
+      "name": "Codevintec",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "gaymarine",
+      "name": "Gaymarine",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "engosys",
+      "name": "EngoSys",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "drass",
+      "name": "Drass",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "intermarine",
+      "name": "Intermarine",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "subsea-fenix",
+      "name": "Subsea Fenix",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "laser-navigation",
+      "name": "Laser Navigation",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "sea-opportunities",
+      "name": "Sea Opportunities",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "gabri-elettroninformatica",
+      "name": "Gabri Elettroninformatica",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "sistematica",
+      "name": "Sistematica",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "3d-research",
+      "name": "3D Research",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "novacavi",
+      "name": "Novacavi",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "setel",
+      "name": "SETEL",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "keelcrab",
+      "name": "Keelcrab",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "rina",
+      "name": "RINA",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for maritime unmanned systems; individual product and defense relevance subject to audit.",
+      "website": "https://www.rina.org/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.rina.org/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "veco-robotics",
+      "name": "Veco Robotics",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for ground robotics; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "iveco-defence-vehicles",
+      "name": "Iveco Defence Vehicles",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Ground Robotics",
+      "ownership": "Reported relationship: Ownership review; verify legal structure",
+      "summary": "Italian ecosystem candidate for ground robotics; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "tekne",
+      "name": "Tekne",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for ground robotics; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "fluid-wire-robotics",
+      "name": "Fluid Wire Robotics",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for ground robotics; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "comau",
+      "name": "Comau",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for ground robotics; individual product and defense relevance subject to audit.",
+      "website": "https://www.comau.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.comau.com/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "dotx-automation",
+      "name": "DOTX Automation",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for ground robotics; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "civitanavi-systems",
+      "name": "Civitanavi Systems",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Reported relationship: Honeywell; verify legal structure",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "https://www.civitanavi.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.civitanavi.com/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "flysight-flyby",
+      "name": "FlySight / Flyby",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "aresys",
+      "name": "Aresys",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "eye4nir",
+      "name": "Eye4NIR",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "xplora-ai",
+      "name": "Xplora AI",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "apeiroon",
+      "name": "Apeiroon",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "atlas-engineering",
+      "name": "Atlas Engineering",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "italiana-ponti-radio",
+      "name": "Italiana Ponti Radio",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "evolunar",
+      "name": "Evolunar",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "suncubes",
+      "name": "SunCubes",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "oris",
+      "name": "ORiS",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "ingeniars",
+      "name": "IngeniArs",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "elesia",
+      "name": "Elesia",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "abet-high-tech-solutions",
+      "name": "ABET High Tech Solutions",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "gelco",
+      "name": "GELCO",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "ies-ingegneria-elettronica-sistemi",
+      "name": "IES – Ingegneria Elettronica Sistemi",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "mediasoft-group",
+      "name": "MediASoft Group",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "hyperaxes",
+      "name": "Hyperaxes",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "gryphen",
+      "name": "Gryphen",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "space-11",
+      "name": "Space 11",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "svp-industries",
+      "name": "SVP Industries",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "td-aether-ffr",
+      "name": "TD Aether-FFR",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "digitalplatforms",
+      "name": "DigitalPlatforms",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "UAS Cybersecurity",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for uas cybersecurity; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "gyala",
+      "name": "Gyala",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "UAS Cybersecurity",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for uas cybersecurity; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "deas-cyber",
+      "name": "DEAS Cyber+",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "UAS Cybersecurity",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for uas cybersecurity; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "avio-aero",
+      "name": "Avio Aero",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Reported relationship: GE Aerospace; verify legal structure",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "https://www.avioaero.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.avioaero.com/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "oma-foligno",
+      "name": "OMA Foligno",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "piaggio-aerospace",
+      "name": "Piaggio Aerospace",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Reported relationship: Baykar; verify legal structure",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "aerea",
+      "name": "Aerea",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "ase",
+      "name": "ASE",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "caracol",
+      "name": "Caracol",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "carbon-dream",
+      "name": "Carbon Dream",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "roboze",
+      "name": "Roboze",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "mecaer-aviation-group",
+      "name": "Mecaer Aviation Group",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "microtecnica",
+      "name": "Microtecnica",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Reported relationship: Ownership review; verify legal structure",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "secondo-mona",
+      "name": "Secondo Mona",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "forgital",
+      "name": "Forgital",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "arescosmo",
+      "name": "Arescosmo",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "lma",
+      "name": "LMA",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "pietro-rosa-tbm",
+      "name": "Pietro Rosa TBM",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "moog-italia",
+      "name": "Moog Italia",
+      "country": "IT",
+      "origin": "Unverified",
+      "category": "Industrial Suppliers",
+      "ownership": "Reported relationship: Moog; verify legal structure",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "logic",
+      "name": "Logic",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for industrial suppliers; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://aiad.it/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "e-geos",
+      "name": "e-GEOS",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Reported relationship: Telespazio; verify legal structure",
+      "summary": "Italian ecosystem candidate for earth observation & space intelligence; individual product and defense relevance subject to audit.",
+      "website": "https://www.e-geos.it/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.e-geos.it/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "telespazio"
+    },
+    {
+      "id": "planetek-italia",
+      "name": "Planetek Italia",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for earth observation & space intelligence; individual product and defense relevance subject to audit.",
+      "website": "https://www.planetek.it/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.planetek.it/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "latitudo-40",
+      "name": "Latitudo 40",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for earth observation & space intelligence; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "arca-dynamics",
+      "name": "ARCA Dynamics",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for earth observation & space intelligence; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "terradue",
+      "name": "Terradue",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for earth observation & space intelligence; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "argotec",
+      "name": "Argotec",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for satellite platforms & payloads; individual product and defense relevance subject to audit.",
+      "website": "https://www.argotecgroup.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.argotecgroup.com/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "sitael",
+      "name": "SITAEL",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for satellite platforms & payloads; individual product and defense relevance subject to audit.",
+      "website": "https://www.sitael.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.sitael.com/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "aiko",
+      "name": "AIKO",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for satellite platforms & payloads; individual product and defense relevance subject to audit.",
+      "website": "https://www.aikospace.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.aikospace.com/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "ohb-italia",
+      "name": "OHB Italia",
+      "country": "IT",
+      "origin": "Unverified",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Reported relationship: OHB; verify legal structure",
+      "summary": "Italian ecosystem candidate for satellite platforms & payloads; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "thales-alenia-space-italia",
+      "name": "Thales Alenia Space Italia",
+      "country": "IT",
+      "origin": "Unverified",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Reported relationship: Thales Alenia Space; verify legal structure",
+      "summary": "Italian ecosystem candidate for satellite platforms & payloads; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "tyvak-international",
+      "name": "Tyvak International",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Reported relationship: Terran Orbital (relationship review); verify legal structure",
+      "summary": "Italian ecosystem candidate for satellite platforms & payloads; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "npc-spacemind",
+      "name": "NPC Spacemind",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for satellite platforms & payloads; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "officina-stellare",
+      "name": "Officina Stellare",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for satellite platforms & payloads; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "t4i",
+      "name": "T4i",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for satellite platforms & payloads; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "kayser-italia",
+      "name": "Kayser Italia",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for satellite platforms & payloads; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "astradyne",
+      "name": "Astradyne",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for satellite platforms & payloads; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "telespazio",
+      "name": "Telespazio",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Reported relationship: Leonardo / Thales; verify legal structure",
+      "summary": "Italian ecosystem candidate for satellite connectivity & ground systems; individual product and defense relevance subject to audit.",
+      "website": "https://www.telespazio.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.telespazio.com/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem",
+        "Subsidiary / local entity review"
+      ]
+    },
+    {
+      "id": "apogeo-space",
+      "name": "Apogeo Space",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for satellite connectivity & ground systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "italspazio",
+      "name": "Italspazio",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for satellite connectivity & ground systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "gomedia-satcom",
+      "name": "Gomedia Satcom",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for satellite connectivity & ground systems; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "d-orbit",
+      "name": "D-Orbit",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Launch & Space Logistics",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for launch & space logistics; individual product and defense relevance subject to audit.",
+      "website": "https://www.dorbit.space/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.dorbit.space/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "avio",
+      "name": "Avio",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Launch & Space Logistics",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for launch & space logistics; individual product and defense relevance subject to audit.",
+      "website": "https://www.avio.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.avio.com/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "kurs-orbital",
+      "name": "Kurs Orbital",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Launch & Space Logistics",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for launch & space logistics; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://italianspaceindustry.it/explore/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "cdp-venture-capital",
+      "name": "CDP Venture Capital",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for venture capital; individual product and defense relevance subject to audit.",
+      "website": "https://www.cdpventurecapital.it/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.cdpventurecapital.it/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://www.galaxia.vc/it/"
+        ]
+      ],
+      "tags": [
+        "Investor",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "galaxia",
+      "name": "Galaxia",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for venture capital; individual product and defense relevance subject to audit.",
+      "website": "https://www.galaxia.vc/it/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Company website candidate",
+          "https://www.galaxia.vc/it/"
+        ],
+        [
+          "Italian ecosystem discovery resource",
+          "https://www.galaxia.vc/it/"
+        ]
+      ],
+      "tags": [
+        "Investor",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "obloo-ventures",
+      "name": "Obloo Ventures",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for venture capital; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://www.galaxia.vc/it/"
+        ]
+      ],
+      "tags": [
+        "Investor",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "nvm-ventures",
+      "name": "NVM Ventures",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for venture capital; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://www.galaxia.vc/it/"
+        ]
+      ],
+      "tags": [
+        "Investor",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "primo-capital",
+      "name": "Primo Capital",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for venture capital; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://www.galaxia.vc/it/"
+        ]
+      ],
+      "tags": [
+        "Investor",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "eureka-venture-sgr",
+      "name": "Eureka! Venture SGR",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for venture capital; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://www.galaxia.vc/it/"
+        ]
+      ],
+      "tags": [
+        "Investor",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "vento",
+      "name": "Vento",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for venture capital; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://www.galaxia.vc/it/"
+        ]
+      ],
+      "tags": [
+        "Investor",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "excellis-ventures",
+      "name": "Excellis Ventures",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for venture capital; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://www.galaxia.vc/it/"
+        ]
+      ],
+      "tags": [
+        "Investor",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
+    },
+    {
+      "id": "pariter-partners",
+      "name": "Pariter Partners",
+      "country": "IT",
+      "origin": "Italy",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Italian ecosystem candidate for venture capital; individual product and defense relevance subject to audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "sources": [
+        [
+          "Italian ecosystem discovery resource",
+          "https://www.galaxia.vc/it/"
+        ]
+      ],
+      "tags": [
+        "Investor",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 1",
+        "Italy ecosystem"
+      ]
     }
   ],
   "marketResearchTiers": {
@@ -31249,7 +35737,8 @@
     "EE": 2,
     "PL": 2,
     "ES": 1,
-    "PT": 2
+    "PT": 2,
+    "IT": 1
   },
   "auditNotes": {
     "corporateRelationships": "Post-600 audit: distinguish independent companies, legal subsidiaries, local branches, operating brands, and research institutions; verify ultimate and intermediate parents, identify relevant sister companies, and decide with registry owner which entities deserve separate profiles versus office locations or aliases. Do not automatically merge or delete before review.",
