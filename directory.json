@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 22,
+  "revision": 23,
   "companies": [
     {
       "id": "d-fend",
@@ -41711,6 +41711,2420 @@
         "Post-600 audit",
         "Defense relevance pending"
       ]
+    },
+    {
+      "id": "ar-s3d-argentina",
+      "name": "S3D Argentina",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-aerodyca",
+      "name": "Aerodyca",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV manufacturing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-drones-argentina",
+      "name": "Drones Argentina",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Multirotor aircraft",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-vantac",
+      "name": "VANTAC",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-ager-fly",
+      "name": "Ager Fly",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Agricultural UAV development",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-fadea",
+      "name": "FAdeA",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace manufacturing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-invap",
+      "name": "INVAP",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Radar and satellite systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-uav-argentina",
+      "name": "UAV Argentina",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned aviation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-uav-latam-argentina",
+      "name": "UAV Latam Argentina",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Drone services",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-lumadron",
+      "name": "Lumadron",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Commercial drone technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-ar-robotics-american-robotics",
+      "name": "AR Robotics / American Robotics",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Autonomous ground vehicles",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-mirich-seguridad-electronica",
+      "name": "Mirich Seguridad Electrónica",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronic security",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-nostromo-defensa",
+      "name": "Nostromo Defensa",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Historical UAV development",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-aerodreams",
+      "name": "AeroDreams",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Drones",
+      "ownership": "Reported parent: Parmax (verify)",
+      "summary": "Historical UAV development",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-parmax",
+      "name": "Parmax",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Defense manufacturing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-fixview",
+      "name": "FixView",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electro-optical sensors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-redimec",
+      "name": "Redimec",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Avionics and electronics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-tedimec",
+      "name": "Tedimec",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-cicare",
+      "name": "Cicaré",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Rotary-wing aviation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-marinelli-technology",
+      "name": "Marinelli Technology",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Unmanned systems development",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-seroelectric",
+      "name": "Seroelectric",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electric mobility",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-faniot",
+      "name": "FANIoT",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Embedded electronics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-citedef",
+      "name": "CITEDEF",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Defense research",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-contraut",
+      "name": "ContrAUT",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Industrial automation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-inmeba",
+      "name": "INMEBA",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Industrial supplier",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-pla-ka",
+      "name": "Pla-Ka",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Manufacturing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-mecanica-14",
+      "name": "Mecánica 14",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Precision manufacturing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-prodismo",
+      "name": "Prodismo",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Industrial engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-roca-systems",
+      "name": "Roca Systems",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Technology candidate",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-st-group",
+      "name": "ST Group",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Systems integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-automation-systems",
+      "name": "Automation Systems",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Industrial automation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-exo",
+      "name": "EXO",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Computing and electronics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-interlink-solutions",
+      "name": "Interlink Solutions",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Technology integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-tecnous",
+      "name": "Tecnous",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Technology candidate",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-marsupial",
+      "name": "Marsupial",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Technology candidate",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-mariscope-argentina",
+      "name": "Mariscope Argentina",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Underwater robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-pancora-robotica-submarina",
+      "name": "Pancora Robótica Submarina",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Underwater robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-everthron-marine-systems",
+      "name": "Everthron Marine Systems",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Naval navigation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-tandanor",
+      "name": "TANDANOR",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Naval engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-impsa",
+      "name": "IMPSA",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Heavy industrial engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-satellogic",
+      "name": "Satellogic",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Earth observation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-innova-space",
+      "name": "Innova Space",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Small satellites",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-veng",
+      "name": "VENG",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Space engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-arsat",
+      "name": "ARSAT",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Satellite communications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-ascentio-technologies",
+      "name": "Ascentio Technologies",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Space systems engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-dta",
+      "name": "DTA",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Space technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-arsultra",
+      "name": "Arsultra",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite industry",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-orbith",
+      "name": "Orbith",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Satellite connectivity",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-latamsat",
+      "name": "LatamSat",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Satellite communications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-globalsat-argentina",
+      "name": "Globalsat Argentina",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Satellite services",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-servicios-satelitales",
+      "name": "Servicios Satelitales",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Satellite communications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-tlon-space",
+      "name": "TLON Space",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Launch & Space Logistics",
+      "ownership": "Unknown",
+      "summary": "Space launch",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-sogi",
+      "name": "SOGi",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Space engineering and robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-sol-ar",
+      "name": "Sol.Ar",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Space technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-ceatsa",
+      "name": "CEATSA",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Aerospace testing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-a-y-d-aviacion",
+      "name": "A y D Aviación",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-aviodinamica",
+      "name": "Aviodinámica",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-division-turbos",
+      "name": "División Turbos",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aircraft propulsion",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-grupo-adami",
+      "name": "Grupo ADAMI",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace industry",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-mba",
+      "name": "MBA",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aviation technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-seabury-solutions",
+      "name": "Seabury Solutions",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aviation software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-aeropac",
+      "name": "Aeropac",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-camet-robotica",
+      "name": "Camet Robótica",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-deepagro",
+      "name": "DeepAgro",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Agricultural automation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-gbot",
+      "name": "GBOT",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Agricultural robots",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-plantium",
+      "name": "Plantium",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Agricultural autonomy",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-metalfor",
+      "name": "Metalfor",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Agricultural machinery",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-lumi-agro",
+      "name": "Lumi Agro",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Agricultural robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-tesacom",
+      "name": "Tesacom",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Satellite communications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-volartec",
+      "name": "Volartec",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aviation technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
+    },
+    {
+      "id": "ar-acronex",
+      "name": "Acronex",
+      "country": "AR",
+      "origin": "Argentina",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Agricultural technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional Argentina discovery candidate · 2026-11-30. Legal identity, ownership, operating status, individual sources and defense relevance subject to audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.argentina.gob.ar/defensa/industria-para-la-defensa"
+        ],
+        [
+          "Industry research resource",
+          "https://www.carae.org.ar/socios"
+        ]
+      ],
+      "tags": [
+        "Provisional",
+        "Post-600 audit",
+        "Defense relevance pending"
+      ]
     }
   ],
   "marketResearchTiers": {
@@ -42153,6 +44567,70 @@
       "name": "Radar Agtech",
       "url": "https://radaragtech.com.br/",
       "type": "Startup directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ar-defense-ministry",
+      "market": "AR",
+      "name": "Ministerio de Defensa — Industria para la Defensa",
+      "url": "https://www.argentina.gob.ar/defensa/industria-para-la-defensa",
+      "type": "Government directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ar-carae",
+      "market": "AR",
+      "name": "CArAE member directory",
+      "url": "https://www.carae.org.ar/socios",
+      "type": "Industry association",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ar-mendoza",
+      "market": "AR",
+      "name": "Clúster Aeroespacial Mendoza",
+      "url": "https://clusteraeroespacialmza.com/",
+      "type": "Regional cluster",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ar-cima",
+      "market": "AR",
+      "name": "CIMA Patagonia",
+      "url": "https://cimapatagonia.org/",
+      "type": "Regional association",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ar-pucara",
+      "market": "AR",
+      "name": "Pucará Defensa",
+      "url": "https://www.pucara.org/",
+      "type": "Trade press",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ar-anac",
+      "market": "AR",
+      "name": "ANAC",
+      "url": "https://www.argentina.gob.ar/anac",
+      "type": "Regulator",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ar-spaceatlas",
+      "market": "AR",
+      "name": "Space Atlas Argentina",
+      "url": "https://spaceatlas.space/directory/country/argentina",
+      "type": "Industry directory",
+      "status": "Discovery resource; verify coverage and access during audit"
+    },
+    {
+      "id": "ar-cepal",
+      "market": "AR",
+      "name": "CEPAL Agricultura Digital",
+      "url": "https://agriculturadigital.cepal.org/",
+      "type": "Research resource",
       "status": "Discovery resource; verify coverage and access during audit"
     }
   ]
