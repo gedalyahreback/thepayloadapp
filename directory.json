@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 15,
+  "revision": 16,
   "companies": [
     {
       "id": "d-fend",
@@ -21056,6 +21056,4741 @@
         "Post-600 audit",
         "Tier 1",
         "Spain ecosystem"
+      ]
+    },
+    {
+      "id": "bae-systems",
+      "name": "BAE Systems",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Aerospace and unmanned systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "malloy-aeronautics",
+      "name": "Malloy Aeronautics",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Subsidiary or business unit · BAE Systems (verify current relationship)",
+      "summary": "Heavy-lift UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Parent: BAE Systems"
+      ]
+    },
+    {
+      "id": "evolve-dynamics",
+      "name": "Evolve Dynamics",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Tactical UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "callen-lenz",
+      "name": "Callen-Lenz",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned aircraft",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "iss-aerospace",
+      "name": "ISS Aerospace",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "tekever-uk",
+      "name": "Tekever UK",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Subsidiary or business unit · TEKEVER (verify current relationship)",
+      "summary": "Long-endurance UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Parent: TEKEVER"
+      ]
+    },
+    {
+      "id": "uavtek",
+      "name": "UAVTEK",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Small UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "sky-drones-technologies",
+      "name": "Sky-Drones Technologies",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV avionics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "animal-dynamics",
+      "name": "Animal Dynamics",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Autonomous aerial systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "modini",
+      "name": "Modini",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAS",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "skycutter",
+      "name": "Skycutter",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned aircraft",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "trypillian",
+      "name": "Trypillian",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Drone development",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "edinburgh-drone-company",
+      "name": "Edinburgh Drone Company",
+      "country": "GB",
+      "origin": "Scotland, United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV development",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Scotland",
+        "Constituent nation pending verification"
+      ]
+    },
+    {
+      "id": "aero-solutions",
+      "name": "Aero Solutions",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Aerospace engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "flylogix",
+      "name": "Flylogix",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned aviation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "windracers",
+      "name": "Windracers",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Cargo aircraft",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "autonomous-devices",
+      "name": "Autonomous Devices",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "blue-bear-systems-research",
+      "name": "Blue Bear Systems Research",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Subsidiary or business unit · Saab (verify current relationship)",
+      "summary": "Autonomous aircraft",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Parent: Saab"
+      ]
+    },
+    {
+      "id": "intrepid-minds",
+      "name": "Intrepid Minds",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned systems engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "clogworks-technologies",
+      "name": "Clogworks Technologies",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Multirotor UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "aetha",
+      "name": "Aetha",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "herotech8",
+      "name": "HeroTech8",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Drone docking",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "skyports-drone-services",
+      "name": "Skyports Drone Services",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Drone logistics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "drone-major",
+      "name": "Drone Major",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned systems consultancy",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "flare-bright",
+      "name": "Flare Bright",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Navigation technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "blighter-surveillance-systems",
+      "name": "Blighter Surveillance Systems",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Surveillance radar",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "cambridge-aerospace",
+      "name": "Cambridge Aerospace",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Air defense systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "cambridge-pixel",
+      "name": "Cambridge Pixel",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Radar processing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "chess-dynamics",
+      "name": "Chess Dynamics",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Optical surveillance",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "cohort",
+      "name": "Cohort",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Defense electronics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "drone-defence",
+      "name": "Drone Defence",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Airspace security",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "basilisk-dynamics",
+      "name": "Basilisk Dynamics",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "instro-precision",
+      "name": "Instro Precision",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Electro-optical systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "livelink-aerospace",
+      "name": "LiveLink Aerospace",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "RF detection",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "msi-defence-systems",
+      "name": "MSI-Defence Systems",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Naval and air defense",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "openworks-engineering",
+      "name": "OpenWorks Engineering",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Optical tracking",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "steelrock-technologies",
+      "name": "SteelRock Technologies",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Electronic systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "kirintec",
+      "name": "Kirintec",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Electronic countermeasures",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "dronbrix",
+      "name": "DronBrix",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "drone-band",
+      "name": "Drone Band",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-drone systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "gibson-robotics",
+      "name": "Gibson Robotics",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Autonomous systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "chemring",
+      "name": "Chemring",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Sensors and countermeasures",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "roke",
+      "name": "Roke",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Electronic systems and autonomy",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "plextek",
+      "name": "Plextek",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Radar and sensing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "teledyne-e2v",
+      "name": "Teledyne e2v",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Subsidiary or business unit · Teledyne Technologies (verify current relationship)",
+      "summary": "RF and imaging",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Parent: Teledyne Technologies"
+      ]
+    },
+    {
+      "id": "leonardo-uk",
+      "name": "Leonardo UK",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Subsidiary or business unit · Leonardo (verify current relationship)",
+      "summary": "Radar and electronics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Parent: Leonardo"
+      ]
+    },
+    {
+      "id": "thales-uk",
+      "name": "Thales UK",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Subsidiary or business unit · Thales (verify current relationship)",
+      "summary": "Surveillance electronics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Parent: Thales"
+      ]
+    },
+    {
+      "id": "qinetiq",
+      "name": "QinetiQ",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Autonomous systems research",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "marlborough-communications",
+      "name": "Marlborough Communications",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Communications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "heimdall-industries",
+      "name": "Heimdall Industries",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-drone technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "kraken-technology-group",
+      "name": "Kraken Technology Group",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Unmanned surface vessels",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "online-oceans",
+      "name": "Online Oceans",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Autonomous vessels",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "honuworx",
+      "name": "HonuWorx",
+      "country": "GB",
+      "origin": "Scotland, United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Subsea robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Scotland",
+        "Constituent nation pending verification"
+      ]
+    },
+    {
+      "id": "autonaut",
+      "name": "AutoNaut",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Uncrewed vessels",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "hydrosurv",
+      "name": "HydroSurv",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Survey vessels",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "sea-kit-international",
+      "name": "SEA-KIT International",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Autonomous maritime platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "asv-global-l3harris-uk",
+      "name": "ASV Global / L3Harris UK",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Subsidiary or business unit · L3Harris (verify current relationship)",
+      "summary": "Autonomous surface vessels",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Parent: L3Harris"
+      ]
+    },
+    {
+      "id": "ocean-infinity",
+      "name": "Ocean Infinity",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Robotic maritime operations",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "saab-seaeye",
+      "name": "Saab Seaeye",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Subsidiary or business unit · Saab (verify current relationship)",
+      "summary": "Underwater robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Parent: Saab"
+      ]
+    },
+    {
+      "id": "forcys",
+      "name": "Forcys",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Maritime integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "dynautics",
+      "name": "Dynautics",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Marine autonomy",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "sonardyne-international",
+      "name": "Sonardyne International",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Underwater navigation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "subsea-7",
+      "name": "Subsea 7",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Subsea engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "beam-rovco-vaarst",
+      "name": "Beam / Rovco / Vaarst",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Marine robotics and AI",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "rad-propulsion",
+      "name": "RAD Propulsion",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Electric propulsion",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "msubs",
+      "name": "MSubs",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Underwater vehicles",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "oceantools",
+      "name": "OceanTools",
+      "country": "GB",
+      "origin": "Scotland, United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Subsea electronics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Scotland",
+        "Constituent nation pending verification"
+      ]
+    },
+    {
+      "id": "blueprint-subsea",
+      "name": "Blueprint Subsea",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Underwater sensors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "impact-subsea",
+      "name": "Impact Subsea",
+      "country": "GB",
+      "origin": "Scotland, United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Underwater instrumentation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Scotland",
+        "Constituent nation pending verification"
+      ]
+    },
+    {
+      "id": "greenjets",
+      "name": "Greenjets",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electric propulsion",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "rotron-aerospace",
+      "name": "Rotron Aerospace",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace engines",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "rcv-engines",
+      "name": "RCV Engines",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "UAV propulsion",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "uav-engines",
+      "name": "UAV Engines",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Rotary engines",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "denchi",
+      "name": "Denchi",
+      "country": "GB",
+      "origin": "Scotland, United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Batteries",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Scotland",
+        "Constituent nation pending verification"
+      ]
+    },
+    {
+      "id": "intelligent-energy",
+      "name": "Intelligent Energy",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Fuel cells",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "flyber",
+      "name": "Flyber",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Composite propellers",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "steatite",
+      "name": "Steatite",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Rugged electronics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "review-display-systems",
+      "name": "Review Display Systems",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Embedded computing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "silicon-sensing",
+      "name": "Silicon Sensing",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Inertial sensors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "oxford-technical-solutions",
+      "name": "Oxford Technical Solutions",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Navigation systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "aquark-technologies",
+      "name": "Aquark Technologies",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Quantum sensing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "bartington-instruments",
+      "name": "Bartington Instruments",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Magnetic sensors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "ft-technologies",
+      "name": "FT Technologies",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Wind sensors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "sentronics",
+      "name": "Sentronics",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Flow sensors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "reventec",
+      "name": "Reventec",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronic sensors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "vb-antennas",
+      "name": "VB Antennas",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Antennas",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "crfs",
+      "name": "CRFS",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "RF monitoring",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "slipstream-engineering-design",
+      "name": "Slipstream Engineering Design",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "RF engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "inex-microtechnology",
+      "name": "Inex Microtechnology",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Semiconductors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "icomat",
+      "name": "iCOMAT",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Composite manufacturing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "uplift360",
+      "name": "Uplift360",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Recycled composites",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "gkn-aerospace",
+      "name": "GKN Aerospace",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace structures",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "rolls-royce",
+      "name": "Rolls-Royce",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace propulsion",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "avoptics",
+      "name": "AVoptics",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Optical components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "arondite",
+      "name": "Arondite",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Fleet management",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "mutable-tactics",
+      "name": "Mutable Tactics",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Autonomy software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "vizgard",
+      "name": "Vizgard",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Edge visual AI",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "oxford-dynamics",
+      "name": "Oxford Dynamics",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Autonomous systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "archangel-autonomy",
+      "name": "Archangel Autonomy",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Computer vision",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "grayscale-ai",
+      "name": "Grayscale AI",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Neuromorphic computing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "seeing-systems",
+      "name": "Seeing Systems",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned aircraft",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "rowden",
+      "name": "Rowden",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Edge computing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "jet-connectivity",
+      "name": "JET Connectivity",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Communications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "hadean",
+      "name": "Hadean",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Simulation software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "skyral",
+      "name": "Skyral",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Digital twins",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "neuron-innovations",
+      "name": "Neuron Innovations",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Communications infrastructure",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "atlas-innovative-technologies",
+      "name": "Atlas Innovative Technologies",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Communications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "beechat-network-systems",
+      "name": "Beechat Network Systems",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Mesh networking",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "anzen-technology-systems",
+      "name": "Anzen Technology Systems",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Secure computing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "ethicronics",
+      "name": "Ethicronics",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Hardware integrity",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "secqai",
+      "name": "SECQAI",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Secure semiconductors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "arcani-systems",
+      "name": "Arcani Systems",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Acoustic sensing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "marble-aerospace",
+      "name": "Marble Aerospace",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned aircraft",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "dronetector",
+      "name": "DroneTector",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Drone detection",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "zelim",
+      "name": "Zelim",
+      "country": "GB",
+      "origin": "Scotland, United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Maritime computer vision",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Scotland",
+        "Constituent nation pending verification"
+      ]
+    },
+    {
+      "id": "subsea-craft",
+      "name": "SubSea Craft",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Maritime platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "aalto",
+      "name": "AALTO",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Drones",
+      "ownership": "Subsidiary or business unit · Airbus (verify current relationship)",
+      "summary": "High-altitude platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Parent: Airbus"
+      ]
+    },
+    {
+      "id": "satvu",
+      "name": "SatVu",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Thermal satellite imagery",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "alba-orbital",
+      "name": "Alba Orbital",
+      "country": "GB",
+      "origin": "Scotland, United Kingdom",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Small satellites",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Scotland",
+        "Constituent nation pending verification"
+      ]
+    },
+    {
+      "id": "metahelios",
+      "name": "Metahelios",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Multispectral imaging",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "spaceflux",
+      "name": "Spaceflux",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Space situational awareness",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "shield-space",
+      "name": "Shield Space",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite autonomy",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "atheras-analytics",
+      "name": "Atheras Analytics",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Satellite network resilience",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "spectra-defence",
+      "name": "Spectra Defence",
+      "country": "GB",
+      "origin": "United Kingdom",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Space imaging",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional UK discovery candidate · 2026-11-30. Legal identity, constituent nation, ownership, operating status and relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.adsgroup.org.uk/"
+        ],
+        [
+          "Industry research resource",
+          "https://www.unmannedsystemstechnology.com/"
+        ],
+        [
+          "Legal identity verification resource",
+          "https://find-and-update.company-information.service.gov.uk/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit"
       ]
     }
   ],
