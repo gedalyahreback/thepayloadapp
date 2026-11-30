@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 9,
+  "revision": 10,
   "companies": [
     {
       "id": "d-fend",
@@ -9046,6 +9046,793 @@
           "https://www.nif.fund/"
         ]
       ]
+    },
+    {
+      "id": "swarmly",
+      "name": "Swarmly",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned aircraft developer.",
+      "website": "https://www.swarmly.eu/",
+      "logo": "",
+      "offices": [
+        [
+          "Cyprus location",
+          "CY",
+          "Limassol, Cyprus"
+        ]
+      ],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://chiefscientist.gov.cy/speech-addressing-the-emerging-defence-ecosystem-in-cyprus/"
+        ],
+        [
+          "Additional source",
+          "https://www.cyprus-mail.com/2024/06/28/cypriot-smes-take-part-in-major-defence-expo-in-paris"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "nautonomy",
+      "name": "Nautonomy",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Autonomy company focused on maritime and defence applications.",
+      "website": "https://www.nautonomy.blue/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://www.nautonomy.blue/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "cyric",
+      "name": "CyRIC",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Research and innovation company developing unmanned air and ground systems.",
+      "website": "https://www.cyric.eu/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://www.cyric.eu/service-page/research-innovation/"
+        ],
+        [
+          "Additional source",
+          "https://chiefscientist.gov.cy/speech-addressing-the-emerging-defence-ecosystem-in-cyprus/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "cellock",
+      "name": "Cellock",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Software and hardware developer with autonomous drone projects.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://chiefscientist.gov.cy/speech-addressing-the-emerging-defence-ecosystem-in-cyprus/"
+        ],
+        [
+          "Additional source",
+          "https://www.cyprus-mail.com/2024/06/28/cypriot-smes-take-part-in-major-defence-expo-in-paris"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "additess",
+      "name": "ADDITESS",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Security and defence technology research and development; specific offerings require further verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://www.cyprus-mail.com/2024/06/28/cypriot-smes-take-part-in-major-defence-expo-in-paris"
+        ],
+        [
+          "Additional source",
+          "https://defenceredefined.com.cy/defea-2023-drones-electronic-warfare-systems-ugvs-security-systems-and-much-more-at-the-cyprus-booth/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "signalgenerix",
+      "name": "SignalGeneriX",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Digital signal processing and RF electronics developer.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://chiefscientist.gov.cy/speech-addressing-the-emerging-defence-ecosystem-in-cyprus/"
+        ],
+        [
+          "Additional source",
+          "https://www.cyprus-mail.com/2024/06/28/cypriot-smes-take-part-in-major-defence-expo-in-paris"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "ecliptic-defence-space",
+      "name": "Ecliptic Defence & Space",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Cypriot defence and space technology company; individual capabilities pending further verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://www.gov.cy/amyna/episkepseis-tou-ypourgou-amynas-se-etaireies-amyntikis-viomichanias/"
+        ],
+        [
+          "Additional source",
+          "https://cydsic.eu/our-members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "cyprus-subsea",
+      "name": "Cyprus Subsea Consulting & Services",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Underwater glider and autonomous marine platform services, sensor integration and support.",
+      "website": "https://cyprus-subsea.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://cyprus-subsea.com/services/operation-maintenance-customization/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "amadema",
+      "name": "AmaDema",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Advanced composite materials for aerospace and defence applications.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://chiefscientist.gov.cy/speech-addressing-the-emerging-defence-ecosystem-in-cyprus/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "ianus-technologies",
+      "name": "IANUS Technologies",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Cypriot technology company participating in defence research activities; precise offerings pending verification.",
+      "website": "https://ianus-technologies.com/",
+      "logo": "",
+      "offices": [
+        [
+          "Cyprus location",
+          "CY",
+          "Larnaca, Cyprus"
+        ]
+      ],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://ianus-technologies.com/contact/"
+        ],
+        [
+          "Additional source",
+          "https://www.youtube.com/watch?v=YMLmBWtKnkw"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "ebos-technologies",
+      "name": "eBOS Technologies",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Technology company active in the national defence ecosystem; specific defence offerings pending verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://www.gov.cy/amyna/episkepseis-tou-ypourgou-amynas-se-etaireies-amyntikis-viomichanias/"
+        ],
+        [
+          "Additional source",
+          "https://cydsic.eu/our-members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "hellas-sat",
+      "name": "Hellas Sat Consortium",
+      "country": "CY",
+      "origin": "Cyprus / Greece",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Subsidiary · Arabsat Group",
+      "summary": "Satellite connectivity and teleport operations in Greece and Cyprus; part of Arabsat Group.",
+      "website": "https://www.hellas-sat.net/",
+      "logo": "",
+      "offices": [
+        [
+          "Cyprus location",
+          "CY",
+          "Kofinou, Larnaca, Cyprus"
+        ]
+      ],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://www.hellas-sat.net/about/"
+        ],
+        [
+          "Additional source",
+          "https://www.hellas-sat.net/contact/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "ceranext",
+      "name": "Ceranext",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Defence and space cluster member; specific materials capabilities pending verification.",
+      "website": "https://ceranext.com/",
+      "logo": "",
+      "offices": [
+        [
+          "Cyprus location",
+          "CY",
+          "Nicosia, Cyprus"
+        ]
+      ],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://cydsic.eu/our-members/"
+        ],
+        [
+          "Additional source",
+          "https://ceranext.com/contact/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "algolysis",
+      "name": "Algolysis",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Algorithmic research, distributed systems and sensor networks; direct defence relevance pending verification.",
+      "website": "https://www.algolysis.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://www.algolysis.com/about-us/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "encorp",
+      "name": "Encorp",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Specialized vehicle engineering company participating in the defence industry.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://www.cyprus-mail.com/2024/06/28/cypriot-smes-take-part-in-major-defence-expo-in-paris"
+        ],
+        [
+          "Additional source",
+          "https://defenceredefined.com.cy/defea-2023-drones-electronic-warfare-systems-ugvs-security-systems-and-much-more-at-the-cyprus-booth/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "cydsic",
+      "name": "Cyprus Defence and Space Industry Cluster",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Industry Associations",
+      "ownership": "Unknown",
+      "summary": "National cluster for defence, security, aerospace and dual-use organizations.",
+      "website": "https://cydsic.eu/",
+      "logo": "",
+      "offices": [
+        [
+          "Cyprus location",
+          "CY",
+          "Nicosia, Cyprus"
+        ]
+      ],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://cydsic.eu/about-us/"
+        ],
+        [
+          "Additional source",
+          "https://cydsic.eu/our-members/"
+        ]
+      ],
+      "tags": [
+        "Industry association",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "carie",
+      "name": "CARIE",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Industry Associations",
+      "ownership": "Unknown",
+      "summary": "Cyprus Association of Research and Innovation Enterprises; supports industrial research and defence ecosystem collaboration.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://www.cyprus-mail.com/2024/06/28/cypriot-smes-take-part-in-major-defence-expo-in-paris"
+        ],
+        [
+          "Additional source",
+          "https://cydsic.eu/our-members/"
+        ]
+      ],
+      "tags": [
+        "Industry association",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "cmmi",
+      "name": "Cyprus Marine and Maritime Institute",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Marine and maritime research institute with marine robotics research.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://maritime-forum.ec.europa.eu/node/7152_en"
+        ],
+        [
+          "Additional source",
+          "https://cri.gov.cy/en/research-infrastructures-database/engineering-and-energy/marine-maritime-engineering-facilities/gr/mitrwo-ereynitikwn-ypodomwn/engineering-and-energy/marine-maritime-engineering-facilities/cmmi-cyprus-marine-and-maritime-institute"
+        ]
+      ],
+      "tags": [
+        "Research institution",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "cyens",
+      "name": "CYENS Centre of Excellence",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Research ecosystem organization; robotics and AI relevance requires further primary-source verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://dco.org/wp-content/uploads/2024/08/Cyprus-Guide.pdf"
+        ]
+      ],
+      "tags": [
+        "Research institution",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "cyprus-institute",
+      "name": "The Cyprus Institute",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Research institute with an unmanned systems research laboratory and environmental observation projects.",
+      "website": "https://www.cyi.ac.cy/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://www.cyi.ac.cy/index.php/research/research-infrastructures.html"
+        ],
+        [
+          "Additional source",
+          "https://www.cyi.ac.cy/index.php/project-overview.html"
+        ]
+      ],
+      "tags": [
+        "Research institution",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "eratosthenes",
+      "name": "ERATOSTHENES Centre of Excellence",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Earth observation and remote sensing research ecosystem.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://www.gov.cy/media/sites/13/2024/04/%CE%A3%CF%84%CF%81%CE%B1%CF%84%CE%B7%CE%B3%CE%B9%CE%BA%CE%AE-%CE%88%CE%BE%CF%85%CF%80%CE%BD%CE%B7%CF%82-%CE%95%CE%BE%CE%B5%CE%B9%CE%B4%CE%AF%CE%BA%CE%B5%CF%85%CF%83%CE%B7%CF%82-2023-2030.pdf"
+        ]
+      ],
+      "tags": [
+        "Research institution",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "33east",
+      "name": "33East",
+      "country": "CY",
+      "origin": "Cyprus",
+      "category": "Venture Capital",
+      "ownership": "Unknown",
+      "summary": "Cyprus-focused venture fund; qualifying defence and drone investments not yet verified.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://www.cyprus-mail.com/2026/10/31/inside-cyprus-growing-network-of-startup-investors"
+        ],
+        [
+          "Additional source",
+          "https://33east.beehiiv.com/p/33east-update-733f"
+        ]
+      ],
+      "tags": [
+        "Investor",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
+    },
+    {
+      "id": "innoport",
+      "name": "Innoport",
+      "country": "",
+      "origin": "Founding country unverified · Cyprus ecosystem",
+      "category": "Corporate Venture Capital",
+      "ownership": "Corporate VC · Schulte Group",
+      "summary": "Schulte Group venture capital arm investing in maritime and logistics technology; Cyprus ecosystem presence, founding country and qualifying investments require verification.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Cyprus Tier 1.5 research wave · 2026-11-30. Initial sourced profile; corporate relationships and further commercial details pending verification.",
+      "sources": [
+        [
+          "Public source",
+          "https://www.cyprus-mail.com/2026/10/31/inside-cyprus-growing-network-of-startup-investors"
+        ]
+      ],
+      "tags": [
+        "Investor",
+        "Cyprus ecosystem",
+        "Tier 1.5"
+      ]
     }
-  ]
+  ],
+  "marketResearchTiers": {
+    "CY": 1.5
+  }
 }
