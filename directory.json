@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 13,
+  "revision": 14,
   "companies": [
     {
       "id": "d-fend",
@@ -15814,11 +15814,2834 @@
         "Provisional",
         "Post-600 audit"
       ]
+    },
+    {
+      "id": "wb-group",
+      "name": "WB Group",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Defense group operating in unmanned systems, communications and command systems.",
+      "website": "https://www.wbgroup.pl/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Company or group website",
+          "https://www.wbgroup.pl/"
+        ],
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "wb-electronics",
+      "name": "WB Electronics",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Reported subsidiary or local operating entity · WB Group · legal structure to verify",
+      "summary": "Defense electronics and command systems.",
+      "website": "https://www.wbgroup.pl/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Company or group website",
+          "https://www.wbgroup.pl/"
+        ],
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ],
+        [
+          "Group companies",
+          "https://www.wbgroup.pl/nasze-spolki/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "wb-group"
+    },
+    {
+      "id": "flytronic",
+      "name": "Flytronic",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Reported subsidiary or local operating entity · WB Group · legal structure to verify",
+      "summary": "Military reconnaissance UAV development.",
+      "website": "https://www.wbgroup.pl/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Company or group website",
+          "https://www.wbgroup.pl/"
+        ],
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ],
+        [
+          "Group companies",
+          "https://www.wbgroup.pl/nasze-spolki/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "wb-group"
+    },
+    {
+      "id": "msp-inntech",
+      "name": "MSP InnTech",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV manufacturing, aviation engineering or drone infrastructure",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "flyfocus",
+      "name": "FlyFocus",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV manufacturing, aviation engineering or drone infrastructure",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "bzb-uas",
+      "name": "BZB UAS",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV manufacturing, aviation engineering or drone infrastructure",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "farada-group",
+      "name": "Farada Group",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV manufacturing, aviation engineering or drone infrastructure",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "dronehub",
+      "name": "Dronehub",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Autonomous drone docking infrastructure.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "spartaqs",
+      "name": "Spartaqs",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV manufacturing, aviation engineering or drone infrastructure",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "eurotech",
+      "name": "Eurotech",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV manufacturing, aviation engineering or drone infrastructure",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "orbotix-industries",
+      "name": "Orbotix Industries",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV manufacturing, aviation engineering or drone infrastructure",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "wzl-no-2",
+      "name": "WZL No. 2",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Reported subsidiary or local operating entity · Polska Grupa Zbrojeniowa · legal structure to verify",
+      "summary": "Military aviation engineering and UAVs.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "pgz"
+    },
+    {
+      "id": "under-ant",
+      "name": "Under Ant",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV manufacturing, aviation engineering or drone infrastructure",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "flytech-uav",
+      "name": "FlyTech UAV",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV manufacturing, aviation engineering or drone infrastructure",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "uavionics",
+      "name": "uAvionics",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV manufacturing, aviation engineering or drone infrastructure",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://pisb.pl/en/members/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "advanced-protection-systems",
+      "name": "Advanced Protection Systems",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS systems and radar.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "hertz-systems",
+      "name": "Hertz Systems",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS, radar or defense systems integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "ap-flyer",
+      "name": "AP-FLYER",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS, radar or defense systems integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "molfar-defence",
+      "name": "Molfar Defence",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Polish-Ukrainian drone detection radar startup; funding and domicile pending audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "terra-hexen-group",
+      "name": "Terra Hexen Group",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS, radar or defense systems integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "pit-radwar",
+      "name": "PIT-RADWAR",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Counter-Drones",
+      "ownership": "Reported subsidiary or local operating entity · Polska Grupa Zbrojeniowa · legal structure to verify",
+      "summary": "Military radar and air defense electronics.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "pgz"
+    },
+    {
+      "id": "adler-armory-group",
+      "name": "Adler Armory Group",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS, radar or defense systems integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "ares-shield",
+      "name": "ARES Shield",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS, radar or defense systems integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "revobeam",
+      "name": "REVOBEAM",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Communications, antennas or avionics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "is-wireless",
+      "name": "IS-Wireless",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Communications, antennas or avionics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "microamp-solutions",
+      "name": "Microamp Solutions",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Communications, antennas or avionics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "perf-drone-systems",
+      "name": "Perf Drone Systems",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Communications, antennas or avionics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "aerobits",
+      "name": "Aerobits",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Communications, antennas or avionics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "resquant",
+      "name": "ResQuant",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "UAS Cybersecurity",
+      "ownership": "Unknown",
+      "summary": "Cybersecurity or cryptography; UAS-specific relevance pending audit",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "vidoc-security-lab",
+      "name": "Vidoc Security Lab",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "UAS Cybersecurity",
+      "ownership": "Unknown",
+      "summary": "Cybersecurity or cryptography; UAS-specific relevance pending audit",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "vector-synergy",
+      "name": "Vector Synergy",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "UAS Cybersecurity",
+      "ownership": "Unknown",
+      "summary": "Cybersecurity or cryptography; UAS-specific relevance pending audit",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "quantum-quest",
+      "name": "Quantum Quest",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Autonomy or AI software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "bulletprove",
+      "name": "BulletProve",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "Autonomy or AI software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "droneradar",
+      "name": "DroneRadar",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Airspace Management",
+      "ownership": "Unknown",
+      "summary": "UAS airspace management",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "si-robotics",
+      "name": "SI Robotics",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Ground robotics or robotics research",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "arex",
+      "name": "AREX",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Ground Robotics",
+      "ownership": "Reported subsidiary or local operating entity · WB Group · legal structure to verify",
+      "summary": "Unmanned ground platforms and control systems.",
+      "website": "https://www.wbgroup.pl/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Company or group website",
+          "https://www.wbgroup.pl/"
+        ],
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ],
+        [
+          "Group companies",
+          "https://www.wbgroup.pl/nasze-spolki/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "wb-group"
+    },
+    {
+      "id": "fictionlab",
+      "name": "Fictionlab",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Ground robotics or robotics research",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "lukasiewicz-piap",
+      "name": "Łukasiewicz–PIAP",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Military and industrial robotics research institute.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Research institution",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "blue-armada-robotics",
+      "name": "Blue Armada Robotics",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Autonomous maritime inspection platforms.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "sr-robotics",
+      "name": "SR Robotics",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Autonomous and remotely operated underwater vehicles.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "radmor",
+      "name": "Radmor",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Reported subsidiary or local operating entity · WB Group · legal structure to verify",
+      "summary": "Military communications and maritime unmanned platforms.",
+      "website": "https://www.wbgroup.pl/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Company or group website",
+          "https://www.wbgroup.pl/"
+        ],
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ],
+        [
+          "Group companies",
+          "https://www.wbgroup.pl/nasze-spolki/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "wb-group"
+    },
+    {
+      "id": "piap-space",
+      "name": "PIAP Space",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite platforms, payloads, software or spacecraft components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "creotech-instruments",
+      "name": "Creotech Instruments",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite platforms, payloads, software or spacecraft components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "kp-labs",
+      "name": "KP Labs",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite platforms, payloads, software or spacecraft components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "scanway",
+      "name": "Scanway",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite platforms, payloads, software or spacecraft components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "satrev",
+      "name": "SatRev",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite platforms, payloads, software or spacecraft components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "eycore",
+      "name": "Eycore",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite platforms, payloads, software or spacecraft components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "astronika",
+      "name": "Astronika",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite platforms, payloads, software or spacecraft components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "liftero",
+      "name": "Liftero",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite platforms, payloads, software or spacecraft components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "progresja-space",
+      "name": "Progresja Space",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite platforms, payloads, software or spacecraft components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "n7-space",
+      "name": "N7 Space",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite platforms, payloads, software or spacecraft components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "spacive",
+      "name": "Spacive",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite platforms, payloads, software or spacecraft components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "extremo-technologies",
+      "name": "EXTREMO Technologies",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Unknown",
+      "summary": "Satellite platforms, payloads, software or spacecraft components",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "sener-polska",
+      "name": "SENER Polska",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Reported subsidiary or local operating entity · Sener · legal structure to verify",
+      "summary": "Polish operation of Spanish aerospace engineering group Sener; exact legal and ownership structure pending audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "sener-group"
+    },
+    {
+      "id": "arobs-polska",
+      "name": "AROBS Polska",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Platforms & Payloads",
+      "ownership": "Reported subsidiary or local operating entity · AROBS · legal structure to verify",
+      "summary": "Polish operation associated with Romanian AROBS group; exact legal and ownership structure pending audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "arobs-group"
+    },
+    {
+      "id": "mindmade",
+      "name": "MindMade",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Reported subsidiary or local operating entity · WB Group · legal structure to verify",
+      "summary": "Specialized communications.",
+      "website": "https://www.wbgroup.pl/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Company or group website",
+          "https://www.wbgroup.pl/"
+        ],
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ],
+        [
+          "Group companies",
+          "https://www.wbgroup.pl/nasze-spolki/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "wb-group"
+    },
+    {
+      "id": "polcam-systems",
+      "name": "PolCam Systems",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Radar and imaging electronics.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "3city-electronics",
+      "name": "3City Electronics",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics, advanced materials, components or engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "centrum-kompozytow",
+      "name": "Centrum Kompozytów",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics, advanced materials, components or engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "pn-standard",
+      "name": "PN Standard",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics, advanced materials, components or engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "teldat",
+      "name": "Teldat",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics, advanced materials, components or engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "radiotechnika-marketing",
+      "name": "Radiotechnika Marketing",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics, advanced materials, components or engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "vigo-photonics",
+      "name": "VIGO Photonics",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics, advanced materials, components or engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "chipcraft",
+      "name": "ChipCraft",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics, advanced materials, components or engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "semicon",
+      "name": "SemiCon",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics, advanced materials, components or engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "lubawa",
+      "name": "Lubawa",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics, advanced materials, components or engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "miranda",
+      "name": "Miranda",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Reported subsidiary or local operating entity · Lubawa Group · legal structure to verify",
+      "summary": "Advanced technical textiles.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "lubawa"
+    },
+    {
+      "id": "apator",
+      "name": "Apator",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics, advanced materials, components or engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "ponar-wadowice",
+      "name": "PONAR Wadowice",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics, advanced materials, components or engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "creotech-quantum",
+      "name": "Creotech Quantum",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Quantum technology; ownership and separation from Creotech Instruments pending audit.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem",
+        "Corporate relationship review"
+      ]
+    },
+    {
+      "id": "wiran",
+      "name": "Wiran",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics, advanced materials, components or engineering",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://polishdefenceindustry.gov.pl/en/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "thorium-space",
+      "name": "Thorium Space",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Satellite communications or ground systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "ts2-space",
+      "name": "TS2 Space",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Satellite communications or ground systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "itti",
+      "name": "ITTI",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Satellite Connectivity & Ground Systems",
+      "ownership": "Unknown",
+      "summary": "Satellite communications or ground systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "cloudferro",
+      "name": "CloudFerro",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Geospatial intelligence, satellite observation or space surveillance",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "sybilla-technologies",
+      "name": "Sybilla Technologies",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Geospatial intelligence, satellite observation or space surveillance",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "orbify",
+      "name": "Orbify",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Geospatial intelligence, satellite observation or space surveillance",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "blue-dot-solutions",
+      "name": "Blue Dot Solutions",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Geospatial intelligence, satellite observation or space surveillance",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "gispartner",
+      "name": "GISPartner",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Geospatial intelligence, satellite observation or space surveillance",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "spectator",
+      "name": "Spectator",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Unknown",
+      "summary": "Geospatial intelligence, satellite observation or space surveillance",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "iceye-polska",
+      "name": "ICEYE Polska",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Earth Observation & Space Intelligence",
+      "ownership": "Reported subsidiary or local operating entity · ICEYE · legal structure to verify",
+      "summary": "Polish operating entity of Finnish satellite intelligence company ICEYE.",
+      "website": "https://www.iceye.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Company or group website",
+          "https://www.iceye.com/"
+        ],
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem",
+        "Subsidiary / local entity review"
+      ],
+      "parentCompanyId": "iceye"
+    },
+    {
+      "id": "spaceforest",
+      "name": "SpaceForest",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Launch & Space Logistics",
+      "ownership": "Unknown",
+      "summary": "Launch or propulsion technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "jakusz-spacetech",
+      "name": "Jakusz SpaceTech",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Launch & Space Logistics",
+      "ownership": "Unknown",
+      "summary": "Launch or propulsion technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://space.biz.pl/firmy/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "pgz",
+      "name": "Polska Grupa Zbrojeniowa",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Polish defense industrial group.",
+      "website": "https://grupapgz.pl/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Group website",
+          "https://grupapgz.pl/"
+        ]
+      ],
+      "tags": [
+        "Corporate parent",
+        "Provisional",
+        "Post-600 audit",
+        "Tier 2",
+        "Poland ecosystem"
+      ]
+    },
+    {
+      "id": "sener-group",
+      "name": "Sener",
+      "country": "ES",
+      "origin": "Spain",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Engineering and technology group with aerospace operations.",
+      "website": "https://www.group.sener/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Group website",
+          "https://www.group.sener/"
+        ]
+      ],
+      "tags": [
+        "Corporate parent",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "arobs-group",
+      "name": "AROBS",
+      "country": "RO",
+      "origin": "Romania",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Technology group with embedded and aerospace software activities.",
+      "website": "https://arobs.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "sources": [
+        [
+          "Group website",
+          "https://arobs.com/"
+        ]
+      ],
+      "tags": [
+        "Corporate parent",
+        "Provisional",
+        "Post-600 audit"
+      ]
     }
   ],
   "marketResearchTiers": {
     "CY": 1.5,
     "DK": 2,
-    "EE": 2
+    "EE": 2,
+    "PL": 2
+  },
+  "auditNotes": {
+    "corporateRelationships": "Post-600 audit: distinguish independent companies, legal subsidiaries, local branches, operating brands, and research institutions; verify ultimate and intermediate parents, identify relevant sister companies, and decide with registry owner which entities deserve separate profiles versus office locations or aliases. Do not automatically merge or delete before review."
   }
 }
