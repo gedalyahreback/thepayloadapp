@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 12,
+  "revision": 13,
   "companies": [
     {
       "id": "d-fend",
@@ -14021,6 +14021,1791 @@
         [
           "Accelerator research resource",
           "https://www.tehnopol.ee/en/startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "origin-robotics",
+      "name": "Origin Robotics",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Autonomous UAVs and counter-drone interceptors",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "atlas-aerospace-atlas-uas",
+      "name": "Atlas Aerospace / Atlas UAS",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Reconnaissance UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "edge-autonomy-uav-factory",
+      "name": "Edge Autonomy / UAV Factory",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Long-endurance UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "sph-engineering",
+      "name": "SPH Engineering",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Command & Control",
+      "ownership": "Unknown",
+      "summary": "UAV mission planning and sensor integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "lat-security",
+      "name": "LAT Security",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "UAV components and counter-UAS",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "newt21",
+      "name": "NEWT21",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Unknown",
+      "summary": "Unmanned surface vessels",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "natrix",
+      "name": "Natrix",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Unmanned ground vehicles",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "radar-systems",
+      "name": "Radar Systems",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Radar technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "saf-tehnika",
+      "name": "SAF Tehnika",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Radio communications and RF instrumentation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "hansamatrix",
+      "name": "HansaMatrix",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics manufacturing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "spark-technologies",
+      "name": "Spark Technologies",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Defense technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "oruga",
+      "name": "Oruga",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Ground Robotics",
+      "ownership": "Unknown",
+      "summary": "Tracked mobility platforms",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "baltic-forces",
+      "name": "Baltic Forces",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Unmanned systems industrial cooperation",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "pro-drone",
+      "name": "Pro Drone",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "mn-tech",
+      "name": "MN Tech",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "dk-unity",
+      "name": "DK Unity",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "eraser",
+      "name": "ERASER",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Defense technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "grey-raven-technologies",
+      "name": "Grey Raven Technologies",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "beyron",
+      "name": "Beyron",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Unmanned systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "aero-victory-baltic",
+      "name": "Aero Victory Baltic",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Aerospace",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "raw-aerial-works",
+      "name": "RAW Aerial Works",
+      "country": "LV",
+      "origin": "Latvia",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Aerial systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://www.miltech.lv/en/biedri"
+        ],
+        [
+          "Industry research resource",
+          "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "granta-autonomy",
+      "name": "Granta Autonomy",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Reconnaissance UAVs",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "unmanned-defense-systems",
+      "name": "Unmanned Defense Systems",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAVs and swarm management",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "rsi-europe",
+      "name": "RSI Europe",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAVs and defense electronics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "monopulse",
+      "name": "Monopulse",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Reconnaissance drones",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "nt-service",
+      "name": "NT Service",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-UAS systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "broswarm",
+      "name": "BROSWARM",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Lightweight radar technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "adv-defense",
+      "name": "ADV Defense",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAS development and integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "baltic-viper",
+      "name": "Baltic Viper",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAVs and electronics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "ltmiltech",
+      "name": "LTMilTech",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAVs and integrated defense systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "pdkinematics",
+      "name": "PDKINEMATICS",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Autonomous guidance technology",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "thrust",
+      "name": "Thrust",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "UAV platforms and analytics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "dbox",
+      "name": "DBOX",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Drone docking stations",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "elarion",
+      "name": "Elarion",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "UAV avionics and communications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "tigbis",
+      "name": "Tigbis",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Electronic warfare and counter-UAS",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "nexdef",
+      "name": "NEXDEF",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Counter-Drones",
+      "ownership": "Unknown",
+      "summary": "Counter-drone systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "unmanned-dynamics",
+      "name": "Unmanned Dynamics",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Air and maritime unmanned systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "airvolve",
+      "name": "Airvolve",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "VTOL transport aircraft",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "aktyvus-photonics",
+      "name": "Aktyvus Photonics",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Optical systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "beesense-eu",
+      "name": "BEESENSE EU",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Multisensor surveillance",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "atri",
+      "name": "ATRI",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Thermal imaging",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "vilrida",
+      "name": "Vilrida",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Infrared optics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "vaizduote",
+      "name": "Vaizduote",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Sensors and robotics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "altechna",
+      "name": "Altechna",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Precision laser optics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "ekspla",
+      "name": "Ekspla",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Laser systems",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "astrolight",
+      "name": "Astrolight",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "Optical communications",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "cellular-expert",
+      "name": "Cellular Expert",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Navigation & Communications",
+      "ownership": "Unknown",
+      "summary": "RF modeling software",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "esemda",
+      "name": "ESEMDA",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Industrial Suppliers",
+      "ownership": "Unknown",
+      "summary": "Electronics manufacturing",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "loveta-dronai-lt",
+      "name": "Loveta / Dronai.lt",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Drones",
+      "ownership": "Unknown",
+      "summary": "Drone and counter-drone integration",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Tier 2",
+        "Provisional",
+        "Post-600 audit"
+      ]
+    },
+    {
+      "id": "bpti",
+      "name": "BPTI",
+      "country": "LT",
+      "origin": "Lithuania",
+      "category": "Research Institutions",
+      "ownership": "Unknown",
+      "summary": "Applied defense research and electronics",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "sources": [
+        [
+          "Ecosystem discovery resource",
+          "https://ldsia.lt/members/members-list"
+        ],
+        [
+          "Industry research resource",
+          "https://inovacijuagentura.lt/"
         ]
       ],
       "tags": [
