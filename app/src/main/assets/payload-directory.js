@@ -825,6 +825,7 @@ try {
 } catch {}
 directoryStatus("Directory ready");
 async function refreshDirectory() {
+  window.dispatchEvent(new Event("payload-data-refresh"));
   if (directoryBusy) return;
   if (navigator.onLine === false) {
     directoryStatus("Offline; using saved directory");
