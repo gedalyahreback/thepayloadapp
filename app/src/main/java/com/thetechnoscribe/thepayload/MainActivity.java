@@ -89,6 +89,16 @@ public final class MainActivity extends Activity {
                 .addPathHandler("/assets/", new WebViewAssetLoader.AssetsPathHandler(this))
                 .build();
 
+        tracker.setWebChromeClient(new android.webkit.WebChromeClient() {
+            @Override
+            public boolean onConsoleMessage(android.webkit.ConsoleMessage message) {
+                if (message.sourceId().startsWith("https://" + APP_HOST + "/assets/")
+                        && message.message().startsWith("[PayloadSync] ")) {
+                    android.util.Log.i("PayloadSync", message.message());
+                }
+                return true;
+            }
+        });
         tracker.setWebViewClient(new WebViewClient() {
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
@@ -264,7 +274,9 @@ public final class MainActivity extends Activity {
                 byte[] data = PublicFeedFetcher.fetch(request.getUrl().getPath().substring(6));
                 return new WebResourceResponse("application/json", "UTF-8", 200, "OK",
                         Collections.singletonMap("Cache-Control", "no-store"), new ByteArrayInputStream(data));
-            } catch (IOException ignored) {}
+            } catch (IOException error) {
+                android.util.Log.w("PayloadSync", "native feed failed: " + error.getClass().getSimpleName());
+            }
         }
         return new WebResourceResponse("text/plain", "UTF-8", 503, "Unavailable",
                 Collections.singletonMap("Cache-Control", "no-store"), new ByteArrayInputStream(new byte[0]));
