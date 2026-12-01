@@ -22,7 +22,11 @@ final class PublicFeedFetcher {
                 .url("https://raw.githubusercontent.com/gedalyahreback/thepayloadapp/main/" + feed + ".json?check=" + System.nanoTime())
                 .header("Cache-Control", "no-cache, no-store, max-age=0")
                 .header("Accept", "application/json").build();
+        android.util.Log.i("PayloadSync", "native request " + request.url());
         try (Response response = CLIENT.newCall(request).execute()) {
+            android.util.Log.i("PayloadSync", "native response " + feed + " HTTP " + response.code()
+                    + " age=" + response.header("Age") + " cache=" + response.header("X-Cache")
+                    + " etag=" + response.header("ETag"));
             if (!response.isSuccessful() || response.body() == null)
                 throw new IOException("HTTP " + response.code());
             if (response.body().contentLength() > limit) throw new IOException("Feed too large");
@@ -33,7 +37,14 @@ final class PublicFeedFetcher {
                     if (out.size() + n > limit) throw new IOException("Feed too large");
                     out.write(buffer, 0, n);
                 }
-                return out.toByteArray();
+                byte[] bytes = out.toByteArray();
+                try {
+                    int revision = new org.json.JSONObject(new String(bytes, java.nio.charset.StandardCharsets.UTF_8)).optInt("revision", -1);
+                    android.util.Log.i("PayloadSync", "native received " + feed + " revision=" + revision + " bytes=" + bytes.length);
+                } catch (org.json.JSONException e) {
+                    android.util.Log.w("PayloadSync", "native invalid JSON " + feed);
+                }
+                return bytes;
             }
         }
     }
