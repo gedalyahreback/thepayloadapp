@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 4,
+  "revision": 5,
   "stocks": [
     {
       "ticker": "NASDAQ:AVAV",
@@ -75,6 +75,12 @@
       "name": "Teledyne Technologies",
       "sector": "Sensors / Imaging / Unmanned systems",
       "companyId": "teledyne-technologies"
+    },
+    {
+      "ticker": "NYSE:LHX",
+      "name": "L3Harris Technologies",
+      "sector": "Defense electronics / Communications",
+      "companyId": "l3harris-technologies"
     }
   ]
 }
