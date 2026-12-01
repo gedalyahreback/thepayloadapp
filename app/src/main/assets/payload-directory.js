@@ -66,7 +66,7 @@ const html = value => String(value ?? "").replace(/[&<>"']/g, char => ({"&":"&am
 function safeUrl(value) {
   try {
     const url = new URL(value);
-    return /^(https?):$/.test(url.protocol) && !url.username && !url.password ? url.href : "";
+    return url.protocol === "https:" && !url.username && !url.password ? url.href : "";
   }
   catch { return ""; }
 }
@@ -790,7 +790,7 @@ function validDirectory(feed) {
         !["origin","summary","ownership","website","coverage"].every(k => typeof c[k] === "string") ||
         !["funding","employees"].every(k => c[k] === null || typeof c[k] === "string") ||
         !["investors","founders","customers"].every(k => strings(c[k])) ||
-        !tuples(c.offices,3,4) || !tuples(c.products,4,5) || !tuples(c.sources,2,2)) return false;
+        !tuples(c.offices,3,4) || !c.offices.every(o => o[1] === "" || countryCodes.includes(o[1])) || !tuples(c.products,4,5) || !tuples(c.sources,2,2)) return false;
     ids.add(c.id); return true;
   });
   if (!validCompanies) return false;
@@ -826,6 +826,10 @@ try {
 directoryStatus("Directory ready");
 async function refreshDirectory() {
   if (directoryBusy) return;
+  if (navigator.onLine === false) {
+    directoryStatus("Offline; using saved directory");
+    return;
+  }
   directoryBusy = true;
   $("directory-refresh").disabled = true;
   directoryStatus("Checking for updates");
@@ -842,7 +846,7 @@ async function refreshDirectory() {
     localStorage.setItem(directoryCacheKey, JSON.stringify({feed,checked}));
     if (feed.revision > directoryRevision) applyDirectory(feed);
     directoryChecked = checked;
-    directoryStatus("Directory up to date");
+    directoryStatus("Directory verified online");
   } catch {
     directoryStatus("Update unavailable; using saved directory");
   } finally {
