@@ -2,7 +2,7 @@
    not fabricated or stored in the company directory. The user may need an internet connection. */
 "use strict";
 (() => {
-  const WATCH = [
+  let WATCH = [
     {ticker:"NASDAQ:AVAV",name:"AeroVironment",sector:"Military UAVs"},
     {ticker:"NASDAQ:RCAT",name:"Red Cat Holdings",sector:"Military UAVs"},
     {ticker:"AMEX:UMAC",name:"Unusual Machines",sector:"Drone components"},
@@ -23,6 +23,43 @@
   try { const saved=JSON.parse(localStorage.getItem(watchlistKey)||"[]");
     if(Array.isArray(saved)) extras=saved.filter(x=>x&&cleanTicker(x.ticker)&&typeof x.name==="string").slice(0,50);
   } catch {}
+  const marketCacheKey = "payload-market-cache-v1";
+  let revision = 0, busy = false;
+  function validFeed(f) {
+    return f && f.schemaVersion === 1 && Number.isSafeInteger(f.revision) && f.revision > 0 &&
+      Array.isArray(f.stocks) && f.stocks.length > 0 && f.stocks.length <= 1000 &&
+      new Set(f.stocks.map(s => s?.ticker)).size === f.stocks.length &&
+      f.stocks.every(s => s && typeof s.ticker === "string" && cleanTicker(s.ticker) &&
+        typeof s.name === "string" && s.name.trim() && s.name.length <= 200 &&
+        typeof s.sector === "string" && s.sector.length <= 200 &&
+        (s.companyId === undefined || typeof s.companyId === "string" && /^[a-zA-Z0-9_-]+$/.test(s.companyId)));
+  }
+  function applyFeed(f) { WATCH = f.stocks; revision = f.revision; }
+  try { const f = JSON.parse(localStorage.getItem(marketCacheKey) || "null"); if(validFeed(f)) applyFeed(f); } catch {}
+  async function refreshMarkets() {
+    if (busy) return;
+    const status = byId("market-sync-status");
+    if (navigator.onLine === false) { status.textContent = "Offline; using saved markets · Revision " + revision; return; }
+    busy = true;
+    status.textContent = "Checking markets";
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 15000);
+    try {
+      const response = await fetch("https://raw.githubusercontent.com/gedalyahreback/thepayloadapp/main/markets.json", {cache:"no-store",credentials:"omit",signal:controller.signal});
+      if (!response.ok) throw new Error("Market feed unavailable");
+      const raw = await response.text();
+      if (raw.length > 1000000) throw new Error("Market feed too large");
+      const f = JSON.parse(raw);
+      if (!validFeed(f) || f.revision < revision) throw new Error("Invalid market feed");
+      if (f.revision > revision) {
+        localStorage.setItem(marketCacheKey, JSON.stringify(f));
+        applyFeed(f);
+        if (!section.hidden) renderMarket(selectedFromHash());
+      }
+      status.textContent = "Markets verified online · Revision " + revision;
+    } catch { status.textContent = "Market update unavailable; using saved markets · Revision " + revision; }
+    finally { clearTimeout(timeout); busy = false; }
+  }
   const allStocks = () => [...WATCH, ...extras.filter(x=>!WATCH.some(y=>y.ticker===x.ticker))];
   const marketUrl = ticker => "https://www.tradingview.com/symbols/" + encodeURIComponent(ticker.replace(":","-")) + "/";
   function widget(ticker) {
@@ -62,7 +99,7 @@
   section.id="market-panel";section.className="profile";section.hidden=true;
   section.innerHTML='<div class="hero"><div class="eyebrow">Market Intelligence / Listed Comparables</div>'+
     '<h1 tabindex="-1">Stocks & Markets</h1><p>Track listed UAV, counter-UAV, defense and cybersecurity companies. These are public-market comparables, not an assertion that every company is part of the directory.</p></div>'+
-    '<div class="market-layout"><div class="market-list"><h2 class="section-label">Watchlist</h2><div id="market-cards"></div>'+
+    '<div class="market-layout"><div class="market-list"><h2 class="section-label">Watchlist</h2><button type="button" id="market-refresh">Refresh Data</button><p id="market-sync-status" role="status" class="small"></p><div id="market-cards"></div>'+
     '<form id="market-add"><label for="market-add-ticker">Add a verified listed ticker (EXCHANGE:SYMBOL)</label>'+
     '<input class="control" id="market-add-ticker" placeholder="NASDAQ:AVAV" autocomplete="off" required>'+
     '<label for="market-add-name">Company name</label><input class="control" id="market-add-name" maxlength="100" required>'+
@@ -113,5 +150,9 @@
       '<a href="#markets/'+encodeURIComponent(equity.ticker)+'">View stock chart and watchlist →</a>';
     byId("profile").querySelector("article.profile-card").appendChild(block);
   };
+  byId("market-refresh").addEventListener("click", () => window.refreshPayloadDirectory());
+  window.addEventListener("payload-data-refresh", refreshMarkets);
+  byId("market-sync-status").textContent = "Markets ready · Revision " + revision;
+  refreshMarkets();
   if(location.hash.startsWith("#markets"))window.route();
 })();
