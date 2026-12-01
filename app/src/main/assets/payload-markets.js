@@ -121,10 +121,12 @@
     if(!market){section.hidden=true;link.removeAttribute("aria-current");return oldRoute();}
     byId("directory").hidden=true;
     for(const id of ["profile","comparison","product-catalog","product-comparison"])byId(id).hidden=true;
+    const enteringMarket = section.hidden;
     section.hidden=false;link.setAttribute("aria-current","page");
     byId("nav-companies").removeAttribute("aria-current");
     byId("nav-products").removeAttribute("aria-current");
-    renderMarket(selectedFromHash());section.querySelector("h1").focus();
+    renderMarket(selectedFromHash());
+    if (enteringMarket) section.querySelector("h1").focus({preventScroll:true});
   };
   // Existing hashchange handler is attached to the original router; run the wrapper after it.
   window.addEventListener("hashchange",()=>window.route());
