@@ -152,7 +152,10 @@
       '<a href="#markets/'+encodeURIComponent(equity.ticker)+'">View stock chart and watchlist →</a>';
     byId("profile").querySelector("article.profile-card").appendChild(block);
   };
-  byId("market-refresh").addEventListener("click", () => window.refreshPayloadDirectory());
+  byId("market-refresh").addEventListener("click", () => {
+    refreshMarkets();
+    if (typeof window.refreshPayloadDirectory === "function") window.refreshPayloadDirectory();
+  });
   window.addEventListener("payload-data-refresh", refreshMarkets);
   byId("market-sync-status").textContent = "Markets ready · Revision " + revision;
   refreshMarkets();
