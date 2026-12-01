@@ -41,24 +41,26 @@
     const status = byId("market-sync-status");
     if (navigator.onLine === false) { status.textContent = "Offline; using saved markets · Revision " + revision; return; }
     busy = true;
-    status.textContent = "Checking markets";
+    status.textContent = "Checking markets…";
+    byId("market-refresh").disabled = true;
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 15000);
     try {
-      const response = await fetch("https://raw.githubusercontent.com/gedalyahreback/thepayloadapp/main/markets.json", {cache:"no-store",credentials:"omit",signal:controller.signal});
-      if (!response.ok) throw new Error("Market feed unavailable");
+      const response = await fetch("https://raw.githubusercontent.com/gedalyahreback/thepayloadapp/main/markets.json" + "?check=" + Date.now(), {cache:"no-store",credentials:"omit",signal:controller.signal});
+      if (!response.ok) throw new Error("HTTP " + response.status);
       const raw = await response.text();
       if (raw.length > 1000000) throw new Error("Market feed too large");
       const f = JSON.parse(raw);
-      if (!validFeed(f) || f.revision < revision) throw new Error("Invalid market feed");
+      if (!validFeed(f) || f.revision < revision) throw new Error("Invalid or older market feed");
+      const updated = f.revision > revision;
       if (f.revision > revision) {
         localStorage.setItem(marketCacheKey, JSON.stringify(f));
         applyFeed(f);
         if (!section.hidden) renderMarket(selectedFromHash());
       }
-      status.textContent = "Markets verified online · Revision " + revision;
-    } catch { status.textContent = "Market update unavailable; using saved markets · Revision " + revision; }
-    finally { clearTimeout(timeout); busy = false; }
+      status.textContent = (updated ? "Markets updated" : "Markets checked; no newer revision") + " · Revision " + revision + " · " + new Date().toLocaleTimeString();
+    } catch (error) { status.textContent = "Market update unavailable (" + error.message + "); using saved markets · Revision " + revision; }
+    finally { clearTimeout(timeout); busy = false; byId("market-refresh").disabled = false; }
   }
   const allStocks = () => [...WATCH, ...extras.filter(x=>!WATCH.some(y=>y.ticker===x.ticker))];
   const marketUrl = ticker => "https://www.tradingview.com/symbols/" + encodeURIComponent(ticker.replace(":","-")) + "/";
