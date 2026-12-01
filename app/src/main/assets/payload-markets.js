@@ -37,6 +37,7 @@
   function applyFeed(f) { WATCH = f.stocks; revision = f.revision; }
   try { const f = JSON.parse(localStorage.getItem(marketCacheKey) || "null"); if(validFeed(f)) applyFeed(f); } catch {}
   async function refreshMarkets() {
+    console.info("[PayloadSync] markets invoked cached=" + revision + " busy=" + busy);
     if (busy) return;
     const status = byId("market-sync-status");
     if (navigator.onLine === false) { status.textContent = "Offline; using saved markets · Revision " + revision; return; }
@@ -48,18 +49,21 @@
     try {
       const response = await fetch((location.hostname === "appassets.androidplatform.net" ? "/data/markets" : "https://raw.githubusercontent.com/gedalyahreback/thepayloadapp/main/markets.json") + "?check=" + Date.now(), {cache:"no-store",credentials:"omit",signal:controller.signal,...(location.hostname === "appassets.androidplatform.net" ? {headers:{"X-Payload-Feed":"1"}} : {})});
       if (!response.ok) throw new Error("HTTP " + response.status);
+      console.info("[PayloadSync] markets JS HTTP " + response.status);
       const raw = await response.text();
       if (raw.length > 1000000) throw new Error("Market feed too large");
       const f = JSON.parse(raw);
+      console.info("[PayloadSync] markets JS received=" + f.revision + " cached=" + revision);
       if (!validFeed(f) || f.revision < revision) throw new Error("Invalid or older market feed");
       const updated = f.revision > revision;
       if (f.revision > revision) {
         localStorage.setItem(marketCacheKey, JSON.stringify(f));
         applyFeed(f);
+        console.info("[PayloadSync] markets applied=" + revision);
         if (!section.hidden) renderMarket(selectedFromHash());
       }
       status.textContent = (updated ? "Markets updated" : "Markets checked; no newer revision") + " · Revision " + revision + " · " + new Date().toLocaleTimeString();
-    } catch (error) { status.textContent = "Market update unavailable (" + error.message + "); using saved markets · Revision " + revision; }
+    } catch (error) { console.info("[PayloadSync] markets failed " + error.name); status.textContent = "Market update unavailable (" + error.message + "); using saved markets · Revision " + revision; }
     finally { clearTimeout(timeout); busy = false; byId("market-refresh").disabled = false; }
   }
   const allStocks = () => [...WATCH, ...extras.filter(x=>!WATCH.some(y=>y.ticker===x.ticker))];
@@ -153,6 +157,7 @@
     byId("profile").querySelector("article.profile-card").appendChild(block);
   };
   byId("market-refresh").addEventListener("click", () => {
+    console.info("[PayloadSync] market button clicked");
     refreshMarkets();
     if (typeof window.refreshPayloadDirectory === "function") window.refreshPayloadDirectory();
   });
