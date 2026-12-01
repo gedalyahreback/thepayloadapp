@@ -765,6 +765,7 @@ window.setPayloadAccount = state => {
   const hideSignIn = !state.configured || state.busy || Boolean(state.name);
   $("account-email").hidden = hideSignIn;
   $("sign-in").hidden = hideSignIn;
+  $("google-sign-in").hidden = hideSignIn;
   $("sign-out").hidden = !state.name;
   $("account-status").textContent = state.name ? "Signed in as " + state.name
     : state.message || (state.configured ? "" : "Account access requires setup");
