@@ -96,6 +96,9 @@ public final class MainActivity extends Activity {
                 if (isAppPath(url, IMPORT_PATH)) {
                     return importCompanyPage(request);
                 }
+                if (isAppPath(url, "/data/directory") || isAppPath(url, "/data/markets")) {
+                    return publicFeed(request);
+                }
                 return assets.shouldInterceptRequest(url);
             }
 
@@ -250,6 +253,21 @@ public final class MainActivity extends Activity {
     private static boolean isAppPath(Uri url, String path) {
         return "https".equals(url.getScheme()) && APP_HOST.equals(url.getEncodedAuthority())
                 && path.equals(url.getEncodedPath());
+    }
+
+    private static WebResourceResponse publicFeed(WebResourceRequest request) {
+        boolean allowed = !request.isForMainFrame() && "GET".equals(request.getMethod())
+                && request.getRequestHeaders().entrySet().stream().anyMatch(header ->
+                    "X-Payload-Feed".equalsIgnoreCase(header.getKey()) && "1".equals(header.getValue()));
+        if (allowed) {
+            try {
+                byte[] data = PublicFeedFetcher.fetch(request.getUrl().getPath().substring(6));
+                return new WebResourceResponse("application/json", "UTF-8", 200, "OK",
+                        Collections.singletonMap("Cache-Control", "no-store"), new ByteArrayInputStream(data));
+            } catch (IOException ignored) {}
+        }
+        return new WebResourceResponse("text/plain", "UTF-8", 503, "Unavailable",
+                Collections.singletonMap("Cache-Control", "no-store"), new ByteArrayInputStream(new byte[0]));
     }
 
     private static WebResourceResponse importCompanyPage(WebResourceRequest request) {
