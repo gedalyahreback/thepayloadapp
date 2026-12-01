@@ -31,6 +31,15 @@ Configure the Supabase project URL and publishable key below for both methods.
 3. Add `com.thetechnoscribe.thepayload://oauth/linkedin/*` to the Supabase Auth
    redirect allowlist. The final path segment is a random value for each
    sign-in attempt.
+### Google
+
+1. Create a **Web application** OAuth client in Google Auth Platform.
+2. Add the Supabase callback URL shown under Authentication → Sign In / Providers → Google as an authorized redirect URI.
+3. In Supabase, enable the Google provider and store the Google client ID and client secret there. Never put the client secret in the Android app or repository.
+4. Add `com.thetechnoscribe.thepayload://oauth/google/*` to the Supabase Auth redirect allowlist. Keep the Google consent screen in Testing mode while validating, and list each allowed account under Audience → Test users.
+
+The Android app opens Google sign-in in the system browser and returns through the app link. Supabase exchanges the authorization code using PKCE.
+
 ### Email
 
 1. In Supabase Authentication, enable email sign-in and allow new user signups.
