@@ -46,7 +46,7 @@
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 15000);
     try {
-      const response = await fetch("https://raw.githubusercontent.com/gedalyahreback/thepayloadapp/main/markets.json" + "?check=" + Date.now(), {cache:"no-store",credentials:"omit",signal:controller.signal});
+      const response = await fetch((location.hostname === "appassets.androidplatform.net" ? "/data/markets" : "https://raw.githubusercontent.com/gedalyahreback/thepayloadapp/main/markets.json") + "?check=" + Date.now(), {cache:"no-store",credentials:"omit",signal:controller.signal,...(location.hostname === "appassets.androidplatform.net" ? {headers:{"X-Payload-Feed":"1"}} : {})});
       if (!response.ok) throw new Error("HTTP " + response.status);
       const raw = await response.text();
       if (raw.length > 1000000) throw new Error("Market feed too large");
