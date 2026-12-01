@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 7,
+  "revision": 8,
   "stocks": [
     {
       "ticker": "NASDAQ:AVAV",
@@ -89,8 +89,8 @@
       "companyId": "bae-systems"
     },
     {
-      "ticker": "NYSE:RTX",
-      "name": "RTX",
+      "ticker": "NYSE:GD",
+      "name": "General Dynamics",
       "sector": "Defense prime / Aerospace"
     }
   ]
