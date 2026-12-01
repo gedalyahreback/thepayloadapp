@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 3,
   "stocks": [
     {
       "ticker": "NASDAQ:AVAV",
@@ -63,6 +63,12 @@
       "name": "Elbit Systems",
       "sector": "Defense electronics / UAVs",
       "companyId": "elbit"
+    },
+    {
+      "ticker": "NASDAQ:KTOS",
+      "name": "Kratos Defense & Security Solutions",
+      "sector": "Military UAVs / Defense systems",
+      "companyId": "kratos-defense"
     }
   ]
 }
