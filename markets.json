@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
+  "revision": 4,
   "stocks": [
     {
       "ticker": "NASDAQ:AVAV",
@@ -69,6 +69,12 @@
       "name": "Kratos Defense & Security Solutions",
       "sector": "Military UAVs / Defense systems",
       "companyId": "kratos-defense"
+    },
+    {
+      "ticker": "NYSE:TDY",
+      "name": "Teledyne Technologies",
+      "sector": "Sensors / Imaging / Unmanned systems",
+      "companyId": "teledyne-technologies"
     }
   ]
 }
