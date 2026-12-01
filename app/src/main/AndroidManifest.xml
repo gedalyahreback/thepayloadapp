@@ -30,7 +30,7 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="com.thetechnoscribe.thepayload" android:host="oauth"
-                    android:pathPrefix="/linkedin/" />
+                    android:pathPrefix="/" />
             </intent-filter>
         </activity>
     </application>
