@@ -136,7 +136,7 @@ public final class MainActivity extends Activity {
                     return true;
                 }
 
-                if (request.hasGesture() && ("https".equals(scheme) || "http".equals(scheme))) {
+                if (request.hasGesture() && "https".equals(scheme)) {
                     openInBrowser(url);
                 }
                 return true;
