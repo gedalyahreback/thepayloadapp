@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "stocks": [
     {
       "ticker": "NASDAQ:AVAV",
@@ -57,6 +57,12 @@
       "ticker": "NASDAQ:PANW",
       "name": "Palo Alto Networks",
       "sector": "Cybersecurity"
+    },
+    {
+      "ticker": "NASDAQ:ESLT",
+      "name": "Elbit Systems",
+      "sector": "Defense electronics / UAVs",
+      "companyId": "elbit"
     }
   ]
 }
