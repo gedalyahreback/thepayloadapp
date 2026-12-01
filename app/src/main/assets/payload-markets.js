@@ -5,7 +5,7 @@
   const WATCH = [
     {ticker:"NASDAQ:AVAV",name:"AeroVironment",sector:"Military UAVs"},
     {ticker:"NASDAQ:RCAT",name:"Red Cat Holdings",sector:"Military UAVs"},
-    {ticker:"NASDAQ:UMAC",name:"Unusual Machines",sector:"Drone components"},
+    {ticker:"AMEX:UMAC",name:"Unusual Machines",sector:"Drone components"},
     {ticker:"NASDAQ:ONDS",name:"Ondas Holdings",sector:"Autonomous systems"},
     {ticker:"NASDAQ:PRZO",name:"ParaZero Technologies",sector:"Counter-UAV / Safety",companyId:"parazero"},
     {ticker:"NASDAQ:DPRO",name:"Draganfly",sector:"UAV platforms"},
