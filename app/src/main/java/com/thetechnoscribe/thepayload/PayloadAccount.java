@@ -78,7 +78,7 @@ final class PayloadAccount {
         if (uri == null || !uri.isHierarchical() || !SCHEME.equals(uri.getScheme())
                 || !"oauth".equals(uri.getEncodedAuthority()) || !configured()) return false;
         List<String> path = uri.getPathSegments();
-        if (path.size() != 2 || !"linkedin".equals(path.get(0)) || !path.get(1).equals(attempt)
+        if (path.size() != 2 || attemptProvider == null || !attemptProvider.equals(path.get(0)) || !path.get(1).equals(attempt)
                 || exchanging || SystemClock.elapsedRealtime() - startedAt > FLOW_LIFETIME) return false;
 
         String code = uri.getQueryParameter("code");
@@ -87,8 +87,9 @@ final class PayloadAccount {
         attempt = null;
         attemptProvider = null;
         verifier = null;
+        String providerName = "google".equals(currentProvider) ? "Google" : "LinkedIn";
         if (code == null || !code.matches("[A-Za-z0-9._~-]{8,512}")) {
-            message = (currentProvider.equals("google") ? "Google" : "LinkedIn") + " sign-in was canceled or expired. Try again.";
+            message = providerName + " sign-in was canceled or expired. Try again.";
             return true;
         }
         runAuth(() -> {
@@ -96,7 +97,8 @@ final class PayloadAccount {
             HttpUrl endpoint = authEndpoint("token").addQueryParameter("grant_type", "pkce").build();
             String fallback = "google".equals(currentProvider) ? "Google member" : "LinkedIn member";
             acceptSession(post(endpoint, body), fallback);
-        }, "Completing LinkedIn sign-in…", "LinkedIn sign-in could not be completed. Try again.", failure -> changed.run());
+        }, "Completing " + providerName + " sign-in…",
+                providerName + " sign-in could not be completed. Try again.", failure -> changed.run());
         return true;
     }
 
