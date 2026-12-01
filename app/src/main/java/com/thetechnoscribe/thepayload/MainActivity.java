@@ -92,7 +92,7 @@ public final class MainActivity extends Activity {
         tracker.setWebChromeClient(new android.webkit.WebChromeClient() {
             @Override
             public boolean onConsoleMessage(android.webkit.ConsoleMessage message) {
-                if (message.sourceId().startsWith("https://" + APP_HOST + "/assets/")
+                if (BuildConfig.DEBUG && message.sourceId().startsWith("https://" + APP_HOST + "/assets/")
                         && message.message().startsWith("[PayloadSync] ")) {
                     android.util.Log.i("PayloadSync", message.message());
                 }
@@ -109,7 +109,13 @@ public final class MainActivity extends Activity {
                 if (isAppPath(url, "/data/directory") || isAppPath(url, "/data/markets")) {
                     return publicFeed(request);
                 }
-                return assets.shouldInterceptRequest(url);
+                WebResourceResponse local = assets.shouldInterceptRequest(url);
+                if (local != null) return local;
+                if (APP_HOST.equals(url.getHost())) {
+                    return new WebResourceResponse("text/plain", "UTF-8", 404, "Not Found",
+                            Collections.singletonMap("Cache-Control", "no-store"), new ByteArrayInputStream(new byte[0]));
+                }
+                return null;
             }
 
             @Override
@@ -275,7 +281,7 @@ public final class MainActivity extends Activity {
                 return new WebResourceResponse("application/json", "UTF-8", 200, "OK",
                         Collections.singletonMap("Cache-Control", "no-store"), new ByteArrayInputStream(data));
             } catch (IOException error) {
-                android.util.Log.w("PayloadSync", "native feed failed: " + error.getClass().getSimpleName());
+                if (BuildConfig.DEBUG) android.util.Log.w("PayloadSync", "native feed failed: " + error.getClass().getSimpleName());
             }
         }
         return new WebResourceResponse("text/plain", "UTF-8", 503, "Unavailable",
