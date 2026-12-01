@@ -5,3 +5,29 @@
 local.properties
 **/build/
 .DS_Store
+
+# Signing keys and private configuration
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+keystore.properties
+signing.properties
+secrets.properties
+local-secrets.properties
+.env
+.env.*
+!.env.example
+**/client_secret*.json
+**/service-account*.json
+**/credentials.json
+**/token.json
+
+# Local tooling and generated packages
+**/captures/
+**/.cxx/
+**/.externalNativeBuild/
+*.apk
+*.aab
