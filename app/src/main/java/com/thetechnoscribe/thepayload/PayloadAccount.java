@@ -27,7 +27,6 @@ import okhttp3.ResponseBody;
 
 final class PayloadAccount {
     static final String SCHEME = "com.thetechnoscribe.thepayload";
-    private static final String PROVIDER = "linkedin_oidc";
     private static final long FLOW_LIFETIME = TimeUnit.MINUTES.toMillis(10);
     private static final MediaType JSON = MediaType.get("application/json; charset=utf-8");
     private static final SecureRandom RANDOM = new SecureRandom();
@@ -40,6 +39,7 @@ final class PayloadAccount {
 
     private String verifier;
     private String attempt;
+    private String attemptProvider;
     private long startedAt;
     private boolean exchanging;
     private String accessToken;
@@ -55,16 +55,18 @@ final class PayloadAccount {
                 && publishableKey.matches("sb_publishable_[A-Za-z0-9_-]+");
     }
 
-    synchronized Uri begin() {
-        if (!configured() || exchanging || accessToken != null) return null;
+    synchronized Uri begin(String provider) {
+        if (!configured() || exchanging || accessToken != null
+                || !("google".equals(provider) || "linkedin_oidc".equals(provider))) return null;
         verifier = randomToken();
         attempt = randomToken();
+        attemptProvider = "linkedin_oidc".equals(provider) ? "linkedin" : "google";
         startedAt = SystemClock.elapsedRealtime();
         message = "";
-        String redirect = SCHEME + "://oauth/linkedin/" + attempt;
+        String redirect = SCHEME + "://oauth/" + attemptProvider + "/" + attempt;
         HttpUrl url = project.newBuilder()
                 .addPathSegments("auth/v1/authorize")
-                .addQueryParameter("provider", PROVIDER)
+                .addQueryParameter("provider", provider)
                 .addQueryParameter("redirect_to", redirect)
                 .addQueryParameter("code_challenge", challenge(verifier))
                 .addQueryParameter("code_challenge_method", "s256")
@@ -81,16 +83,19 @@ final class PayloadAccount {
 
         String code = uri.getQueryParameter("code");
         String currentVerifier = verifier;
+        String currentProvider = attemptProvider;
         attempt = null;
+        attemptProvider = null;
         verifier = null;
         if (code == null || !code.matches("[A-Za-z0-9._~-]{8,512}")) {
-            message = "LinkedIn sign-in was canceled or expired. Try again.";
+            message = (currentProvider.equals("google") ? "Google" : "LinkedIn") + " sign-in was canceled or expired. Try again.";
             return true;
         }
         runAuth(() -> {
             JSONObject body = new JSONObject().put("auth_code", code).put("code_verifier", currentVerifier);
             HttpUrl endpoint = authEndpoint("token").addQueryParameter("grant_type", "pkce").build();
-            acceptSession(post(endpoint, body), "LinkedIn member");
+            String fallback = "google".equals(currentProvider) ? "Google member" : "LinkedIn member";
+            acceptSession(post(endpoint, body), fallback);
         }, "Completing LinkedIn sign-in…", "LinkedIn sign-in could not be completed. Try again.", failure -> changed.run());
         return true;
     }
@@ -98,6 +103,7 @@ final class PayloadAccount {
     synchronized boolean sendEmailCode(String email, AuthResult result) {
         if (!configured() || exchanging || accessToken != null) return false;
         attempt = null;
+        attemptProvider = null;
         verifier = null;
         runAuth(() -> post(authEndpoint("otp").build(),
                 new JSONObject().put("email", email).put("create_user", true)),
@@ -173,6 +179,7 @@ final class PayloadAccount {
         verifier = null;
         attempt = null;
         message = "";
+        attemptProvider = null;
         if (token == null) return;
         HttpUrl endpoint = project.newBuilder().addPathSegments("auth/v1/logout")
                 .addQueryParameter("scope", "local").build();
