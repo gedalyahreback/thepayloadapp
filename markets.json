@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "stocks": [
+    {
+      "ticker": "NASDAQ:AVAV",
+      "name": "AeroVironment",
+      "sector": "Military UAVs"
+    },
+    {
+      "ticker": "NASDAQ:RCAT",
+      "name": "Red Cat Holdings",
+      "sector": "Military UAVs"
+    },
+    {
+      "ticker": "AMEX:UMAC",
+      "name": "Unusual Machines",
+      "sector": "Drone components"
+    },
+    {
+      "ticker": "NASDAQ:ONDS",
+      "name": "Ondas Holdings",
+      "sector": "Autonomous systems"
+    },
+    {
+      "ticker": "NASDAQ:PRZO",
+      "name": "ParaZero Technologies",
+      "sector": "Counter-UAV / Safety",
+      "companyId": "parazero"
+    },
+    {
+      "ticker": "NASDAQ:DPRO",
+      "name": "Draganfly",
+      "sector": "UAV platforms"
+    },
+    {
+      "ticker": "NYSE:RTX",
+      "name": "RTX",
+      "sector": "Defense prime"
+    },
+    {
+      "ticker": "NYSE:LMT",
+      "name": "Lockheed Martin",
+      "sector": "Defense prime"
+    },
+    {
+      "ticker": "NYSE:NOC",
+      "name": "Northrop Grumman",
+      "sector": "Defense prime"
+    },
+    {
+      "ticker": "NASDAQ:CRWD",
+      "name": "CrowdStrike",
+      "sector": "Cybersecurity"
+    },
+    {
+      "ticker": "NASDAQ:PANW",
+      "name": "Palo Alto Networks",
+      "sector": "Cybersecurity"
+    }
+  ]
+}
