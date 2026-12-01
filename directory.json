@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 33,
+  "revision": 34,
   "companies": [
     {
       "id": "d-fend",
@@ -4842,8 +4842,8 @@
       "country": "UA",
       "origin": "Ukraine",
       "category": "Navigation & Communications",
-      "ownership": "Pending verification",
-      "summary": "UAV communications; preliminary directory listing, specialization and legal entity pending verification.",
+      "ownership": "Private · Ukrainian-Estonian startup",
+      "summary": "Ukrainian-Estonian defense technology company developing electronic-warfare-resistant drone communications, including control and video links.",
       "website": "",
       "offices": [],
       "products": [],
@@ -4852,8 +4852,13 @@
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "The Payload · November 25 Ukrainian ecosystem research shortlist; not yet independently verified",
-      "sources": []
+      "coverage": "Existing registry profile updated with independent reporting · 2026-12-01",
+      "sources": [
+        [
+          "Estonian defense contract and company technology",
+          "https://www.calibredefence.co.uk/teletactica-wins-estonian-contract-for-ew-resistant-drone-comms/"
+        ]
+      ]
     },
     {
       "id": "kara-dag",
@@ -72397,6 +72402,225 @@
         "Post-600 audit",
         "Tier 1",
         "South Korea ecosystem"
+      ]
+    },
+    {
+      "offices": [],
+      "products": [
+        [
+          "UAV electric motors",
+          "Brushless propulsion systems for FPV, fixed-wing and interceptor drones",
+          "Drone Components & Propulsion",
+          "Hardware"
+        ]
+      ],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "id": "motor-g",
+      "name": "Motor-G",
+      "country": "UA",
+      "origin": "Ukraine",
+      "category": "Drone Components & Propulsion",
+      "ownership": "Private · legal structure not independently verified",
+      "summary": "Ukrainian manufacturer of electric propulsion motors for FPV, fixed-wing and interceptor UAVs.",
+      "website": "https://motor-g.com/en/",
+      "sources": [
+        [
+          "Company website",
+          "https://motor-g.com/en/"
+        ],
+        [
+          "Company background",
+          "https://motor-g.com/en/pages/about-us"
+        ],
+        [
+          "Independent industry profile",
+          "https://unmannedmagazine.com/companies/motor-g/"
+        ]
+      ],
+      "coverage": "Verified company identity and specialization from cited sources · added for v0.1.3 remote sync acceptance test · 2026-12-01",
+      "tags": [
+        "Company",
+        "Ukraine",
+        "Defense technology",
+        "Verified source"
+      ]
+    },
+    {
+      "offices": [],
+      "products": [
+        [
+          "Ukrainian Fight Drone Simulator (UFDS)",
+          "FPV drone simulation and training software",
+          "Military Training & Simulation",
+          "Software"
+        ]
+      ],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "id": "simtech-solutions-ufds",
+      "name": "Simtech Solutions",
+      "country": "UA",
+      "origin": "Ukraine",
+      "category": "Military Training & Simulation",
+      "ownership": "Private · legal structure not independently verified",
+      "summary": "Ukrainian developer of Ukrainian Fight Drone Simulator (UFDS), a realistic FPV combat-drone training simulator.",
+      "website": "https://store.steampowered.com/app/2862860/",
+      "sources": [
+        [
+          "Developer and product listing",
+          "https://store.steampowered.com/app/2862860/"
+        ],
+        [
+          "Ukrainian defense reporting",
+          "https://militarnyi.com/en/news/ukrainian-developers-unveil-realistic-combat-drone-simulator-ufds-on-steam/"
+        ],
+        [
+          "Developer interview",
+          "https://dev.ua/en/news/ufds-1783002810"
+        ]
+      ],
+      "coverage": "Verified company identity and specialization from cited sources · added for v0.1.3 remote sync acceptance test · 2026-12-01",
+      "tags": [
+        "Company",
+        "Ukraine",
+        "Defense technology",
+        "Verified source"
+      ]
+    },
+    {
+      "offices": [],
+      "products": [
+        [
+          "UNITS",
+          "Integrated tactical military training simulation ecosystem",
+          "Military Training & Simulation",
+          "Hardware & Software"
+        ]
+      ],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "id": "l7-simulators",
+      "name": "L7 Simulators",
+      "country": "UA",
+      "origin": "Ukraine · operating since 2019",
+      "category": "Military Training & Simulation",
+      "ownership": "Private · L7 group",
+      "summary": "Develops interactive combat training systems and simulation environments for Ukrainian military and security units.",
+      "website": "https://www.l7simulators.com/en",
+      "sources": [
+        [
+          "Company product website",
+          "https://www.l7simulators.com/en"
+        ],
+        [
+          "Company grouping",
+          "https://www.l7united.com/"
+        ],
+        [
+          "Defence codification report",
+          "https://en.lb.ua/news/2026/09/30/43548_l7_simulators_trainers_assigned.html"
+        ]
+      ],
+      "coverage": "Verified company identity and specialization from cited sources · added for v0.1.3 remote sync acceptance test · 2026-12-01",
+      "tags": [
+        "Company",
+        "Ukraine",
+        "Defense technology",
+        "Verified source"
+      ]
+    },
+    {
+      "offices": [],
+      "products": [
+        [
+          "UADAMAGE platform",
+          "Geospatial damage assessment and demining analytics",
+          "AI & Geospatial Intelligence",
+          "Software"
+        ]
+      ],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [
+        "Vitalii Lopushanskyi"
+      ],
+      "customers": [],
+      "id": "uadamage",
+      "name": "UADAMAGE",
+      "country": "UA",
+      "origin": "Ukraine · 2022",
+      "category": "AI & Geospatial Intelligence",
+      "ownership": "Private · legal structure not independently verified",
+      "summary": "Develops AI and GIS analysis software using drone and satellite imagery for damage mapping, infrastructure recovery and humanitarian demining.",
+      "website": "https://www.uadamage.com/",
+      "sources": [
+        [
+          "Company profile",
+          "https://www.uadamage.com/about"
+        ],
+        [
+          "UNDP-supported demining innovation",
+          "https://www.undp.org/ukraine/press-releases/ai-demining-ukrainian-innovators-train-algorithms-detect-explosives-drone-images"
+        ],
+        [
+          "Company ecosystem profile",
+          "https://uamiltech.com/portfolio/uadamage/"
+        ]
+      ],
+      "coverage": "Verified company identity and specialization from cited sources · added for v0.1.3 remote sync acceptance test · 2026-12-01",
+      "tags": [
+        "Company",
+        "Ukraine",
+        "Defense technology",
+        "Verified source"
+      ]
+    },
+    {
+      "offices": [],
+      "products": [
+        [
+          "Fixed-wing UAV systems",
+          "Reconnaissance, strike and interception aircraft",
+          "Air Vehicles",
+          "Hardware"
+        ]
+      ],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "id": "shersh-defence",
+      "name": "Shersh Defence",
+      "country": "UA",
+      "origin": "Ukraine · 2022",
+      "category": "Drones",
+      "ownership": "Private · legal structure not independently verified",
+      "summary": "Ukrainian developer and manufacturer of fixed-wing UAV systems for reconnaissance, strike and aerial interception missions.",
+      "website": "https://shershdefence.com/en/",
+      "sources": [
+        [
+          "Company website and capabilities",
+          "https://shershdefence.com/en/"
+        ]
+      ],
+      "coverage": "Verified company identity and specialization from cited sources · added for v0.1.3 remote sync acceptance test · 2026-12-01",
+      "tags": [
+        "Company",
+        "Ukraine",
+        "Defense technology",
+        "Verified source"
       ]
     }
   ],
