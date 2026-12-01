@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 5,
+  "revision": 6,
   "stocks": [
     {
       "ticker": "NASDAQ:AVAV",
@@ -81,6 +81,12 @@
       "name": "L3Harris Technologies",
       "sector": "Defense electronics / Communications",
       "companyId": "l3harris-technologies"
+    },
+    {
+      "ticker": "LSE:BA.",
+      "name": "BAE Systems",
+      "sector": "Defense prime / Aerospace",
+      "companyId": "bae-systems"
     }
   ]
 }
