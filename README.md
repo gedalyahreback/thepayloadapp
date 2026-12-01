@@ -38,7 +38,7 @@ give it a category. The offering will appear in the catalog on your device.
 ## Sign In and Use the App Offline
 
 In the Android app, choose **Continue with email** and verify the code
-sent to your inbox, or choose **Continue with LinkedIn** and approve access
+sent to your inbox, or choose **Continue with LinkedIn** or **Continue with Google** and approve access
 in your browser. Either option creates an account on first use and signs you
 in on later visits. You can continue browsing as a guest.
 
