@@ -825,6 +825,7 @@ try {
 } catch {}
 directoryStatus("Directory ready");
 async function refreshDirectory() {
+  console.info("[PayloadSync] directory invoked cached=" + directoryRevision + " busy=" + directoryBusy);
   window.dispatchEvent(new Event("payload-data-refresh"));
   if (directoryBusy) return;
   if (navigator.onLine === false) {
@@ -842,10 +843,12 @@ async function refreshDirectory() {
     const raw = await response.text();
     if (raw.length > 12000000) throw new Error("Feed too large");
     const feed = JSON.parse(raw);
+    console.info("[PayloadSync] directory JS received=" + feed.revision + " cached=" + directoryRevision);
     if (!validDirectory(feed) || feed.revision < directoryRevision) throw new Error("Invalid or older directory");
     const checked = new Date().toISOString();
     localStorage.setItem(directoryCacheKey, JSON.stringify({feed,checked}));
     if (feed.revision > directoryRevision) applyDirectory(feed);
+    console.info("[PayloadSync] directory applied=" + directoryRevision);
     directoryChecked = checked;
     directoryStatus("Directory verified online");
   } catch {
