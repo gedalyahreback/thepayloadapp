@@ -837,7 +837,7 @@ async function refreshDirectory() {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 15000);
   try {
-    const response = await fetch(directoryFeed, {cache:"no-store", credentials:"omit", signal:controller.signal});
+    const response = await fetch(location.hostname === "appassets.androidplatform.net" ? "/data/directory?check=" + Date.now() : directoryFeed + "?check=" + Date.now(), {cache:"no-store", credentials:"omit", signal:controller.signal, ...(location.hostname === "appassets.androidplatform.net" ? {headers:{"X-Payload-Feed":"1"}} : {})});
     if (!response.ok) throw new Error("HTTP " + response.status);
     const raw = await response.text();
     if (raw.length > 12000000) throw new Error("Feed too large");
