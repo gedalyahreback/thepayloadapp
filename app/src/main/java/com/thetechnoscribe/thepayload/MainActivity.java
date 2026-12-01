@@ -140,12 +140,14 @@ public final class MainActivity extends Activity {
                 }
 
                 if (isAppPath(url, "/account/email") || isAppPath(url, "/account/sign-in")
-                        || isAppPath(url, "/account/sign-out")) {
+                        || isAppPath(url, "/account/google-sign-in") || isAppPath(url, "/account/sign-out")) {
                     if (request.hasGesture()) {
                         if ("/account/email".equals(url.getPath())) {
                             showEmailAccount();
-                        } else if ("/account/sign-in".equals(url.getPath())) {
-                            Uri authorization = ACCOUNT.begin();
+                        } else if ("/account/sign-in".equals(url.getPath())
+                                || "/account/google-sign-in".equals(url.getPath())) {
+                            String provider = "/account/google-sign-in".equals(url.getPath()) ? "google" : "linkedin_oidc";
+                            Uri authorization = ACCOUNT.begin(provider);
                             if (authorization != null) openInBrowser(authorization);
                         } else {
                             ACCOUNT.signOut();
