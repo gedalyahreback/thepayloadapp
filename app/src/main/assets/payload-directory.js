@@ -13,15 +13,11 @@ const categories = ["Drones", "Counter-Drones", "Ground Robotics", "Airspace Man
   "Satellite Connectivity & Ground Systems", "Earth Observation & Space Intelligence"];
 function syncCategories(values) {
   for (const category of values) if (!categories.includes(category)) categories.push(category);
-  for (const picker of [$("category"), $("form").elements.namedItem("category")]) {
+  const picker = $("form").elements.namedItem("category");
   for (const category of categories) {
     if (Array.from(picker.options).some(o => o.value === category)) continue;
-    const option = document.createElement("option");
-    option.value = category;
-    option.textContent = category;
-    picker.append(option);
+    picker.add(new Option(category, category));
   }
-}
 }
 syncCategories(seed.map(c => c.category));
 // ISO 3166-1 alpha-2 country and territory codes.
@@ -77,17 +73,48 @@ function flag(code) {
 function place(code, label) {
   return code ? `<span class="flag" aria-hidden="true">${flag(code)}</span> ${html(label || names.of(code))}` : html(label);
 }
-let companySearch = {countryCode: "", countryName: "", category: "", words: []};
+let companySearch = {originCodes: [], categoryNames: [], words: []};
 
+function renderCompanyFilters() {
+  const currentOrigins = [...$("origin-options").querySelectorAll("[data-origin-filter]:checked")].map(input => input.value);
+  const currentCategories = [...$("category-options").querySelectorAll("[data-category-filter]:checked")].map(input => input.value);
+  const selectedOrigins = new Set(currentOrigins.length ? currentOrigins : companySearch.originCodes);
+  const selectedCategories = new Set(currentCategories.length ? currentCategories : companySearch.categoryNames);
+  const origins = [...new Set(companies().map(company => company.country).filter(code => /^[A-Z]{2}$/.test(code || "")))]
+    .sort((a,b) => names.of(a).localeCompare(names.of(b)));
+  $("origin-options").innerHTML = origins.map(code => {
+    const label = names.of(code);
+    return `<label class="filter-option"><input type="checkbox" data-origin-filter value="${html(code)}" ${selectedOrigins.has(code) ? "checked" : ""}><span>${flag(code)} ${html(label)}</span></label>`;
+  }).join("");
+  $("category-options").innerHTML = categories.map(category =>
+    `<label class="filter-option"><input type="checkbox" data-category-filter value="${html(category)}" ${selectedCategories.has(category) ? "checked" : ""}><span>${html(category)}</span></label>`
+  ).join("");
+  updateFilterSummaries();
+  filterOriginOptions();
+}
+function updateFilterSummaries() {
+  const originCount = $("origin-options").querySelectorAll("[data-origin-filter]:checked").length;
+  const categoryCount = $("category-options").querySelectorAll("[data-category-filter]:checked").length;
+  $("origin-summary").textContent = "Founding origins · " + (originCount ? originCount + " selected" : "All");
+  $("category-summary").textContent = "Categories · " + (categoryCount ? categoryCount + " selected" : "All");
+}
+function filterOriginOptions() {
+  const query = normalizeCountry($("origin-search").value);
+  for (const option of $("origin-options").querySelectorAll(".filter-option")) {
+    option.hidden = query && !normalizeCountry(option.textContent).includes(query);
+  }
+}
 function matches(company) {
-  const companyCountry = company.country && names.of(company.country);
   const haystack = [company.name, company.origin, company.summary, company.country && names.of(company.country), ...(company.offices || []).map(o => o[2]), ...productsFor(company).flatMap(product => [product.name, product.description, product.category])].join(" ").toLowerCase();
-  const originMatches = companySearch.countryCode ? company.country === companySearch.countryCode :
-    normalizeCountry(companyCountry).includes(companySearch.countryName);
-  return originMatches &&
-    (!companySearch.category || company.category === companySearch.category) &&
+  return (!companySearch.originCodes.length || companySearch.originCodes.includes(company.country)) &&
+    (!companySearch.categoryNames.length || companySearch.categoryNames.includes(company.category)) &&
     companySearch.words.every(word => haystack.includes(word));
 }
+renderCompanyFilters();
+document.addEventListener("change", event => {
+  if (event.target.matches("[data-origin-filter], [data-category-filter]")) updateFilterSummaries();
+});
+$("origin-search").addEventListener("input", filterOriginOptions);
 function sortValue(company, key) {
   if (key === "usd" || key === "eur") {
     const amounts = [...(company.funding || "").matchAll(/(US\$|€)\s*(\d+(?:\.\d+)?)\s*([MB])\b/gi)]
@@ -219,6 +246,10 @@ function renderProfile(c) {
       <div class="product-actions"><h2 class="section-label">Products &amp; Services</h2>
         <button type="button" data-add-product="${html(c.id)}">+ Add Offering</button>
       </div>
+      <div class="product-tools profile-product-tools">
+        <label><span class="sr">Search this company's offerings</span><input id="company-product-search" class="control" type="search" placeholder="Search this company's offerings"></label>
+        <label><span class="sr">Filter offerings by category</span><select id="company-product-category" class="control"><option value="">All offering categories</option></select></label>
+      </div>
       <div class="stack" id="company-product-cards"></div>
       <div class="product-actions">
         <a href="#products/${html(c.id)}">Browse in product catalog</a>
@@ -238,6 +269,9 @@ function renderProfile(c) {
     </details>
     <button class="primary compare-trigger" type="button">COMPARE</button>
   </article>`;
+  const updateProducts = () => renderCompanyProducts(c);
+  $("company-product-search").addEventListener("input",updateProducts);
+  $("company-product-category").addEventListener("change",updateProducts);
   renderCompanyProducts(c);
   activateMap([c]);
   const img = $("profile").querySelector("img");
@@ -279,20 +313,28 @@ function renderComparison(left,right) {
 let activeId = "";
 function route() {
   const [first,second,third] = location.hash.slice(1).split("/");
+  const allProducts = companies().flatMap(productsFor);
+  let requestedProductId = "";
+  if (first === "product" && second) {
+    try { requestedProductId = decodeURIComponent(second); } catch {}
+  }
+  const product = requestedProductId ? allProducts.find(item => item.id === requestedProductId) : null;
   const left = first === "compare" && companies().find(c => c.id === second);
   const right = first === "compare" && companies().find(c => c.id === third);
   const comparing = Boolean(left && right && left.id !== right.id);
   const next = companies().find(c => c.id === first);
   const browsingProducts = first === "products";
   const comparingProducts = first === "compare-products";
-  $("nav-companies").toggleAttribute("aria-current", !browsingProducts && !comparingProducts);
-  $("nav-products").toggleAttribute("aria-current", browsingProducts || comparingProducts);
+  $("nav-companies").toggleAttribute("aria-current", !browsingProducts && !comparingProducts && !product);
+  $("nav-products").toggleAttribute("aria-current", browsingProducts || comparingProducts || Boolean(product));
   $("product-catalog").hidden = !browsingProducts;
+  $("product-profile").hidden = !product;
   $("product-comparison").hidden = !comparingProducts;
-  $("directory").hidden = Boolean(next || comparing || browsingProducts || comparingProducts);
+  $("directory").hidden = Boolean(next || comparing || browsingProducts || comparingProducts || product);
   $("profile").hidden = !next;
   $("comparison").hidden = !comparing;
   if (!next) $("profile").innerHTML = "";
+  if (!product) $("product-profile").innerHTML = "";
   if (!comparing) $("comparison").innerHTML = "";
   if (browsingProducts || comparingProducts) {
     if (browsingProducts) {
@@ -302,6 +344,13 @@ function route() {
       renderProductComparison();
     }
     $(browsingProducts ? "product-catalog" : "product-comparison").querySelector("h1").focus();
+    window.scrollTo(0,0);
+    return;
+  }
+  if (product) {
+    renderProductProfile(product);
+    $("product-profile").querySelector("h1").focus();
+    activeId = "";
     window.scrollTo(0,0);
     return;
   }
@@ -341,11 +390,9 @@ $("comparison").addEventListener("change", event => {
 });
 $("company-search").addEventListener("submit", event => {
   event.preventDefault();
-  const country = $("country").value;
   companySearch = {
-    countryCode: countryCode(country),
-    countryName: normalizeCountry(country),
-    category: $("category").value,
+    originCodes: [...$("origin-options").querySelectorAll("[data-origin-filter]:checked")].map(input => input.value),
+    categoryNames: [...$("category-options").querySelectorAll("[data-category-filter]:checked")].map(input => input.value),
     words: $("search").value.trim().toLowerCase().split(/\s+/).filter(Boolean)
   };
   renderDirectory();
@@ -614,10 +661,13 @@ function productsFor(company) {
   return [...bundled, ...localProducts.filter(p => p.companyId === company.id)].map(p => ({...p, company}));
 }
 
+function productRoute(product) {
+  return "#product/" + encodeURIComponent(product.id);
+}
 function productTile(product, showCompany) {
   const source = safeUrl(product.url);
   return `<article class="tile product-card">
-    <strong>${html(product.name)}</strong>
+    <strong><a class="product-link" href="${html(productRoute(product))}">${html(product.name)}</a></strong>
     ${showCompany ? `<div><a href="#${html(product.company.id)}">${html(product.company.name)}</a></div>` : ""}
     <div class="tagrow"><span class="tag accent">${html(product.category)}</span>
       ${product.kind ? `<span class="tag">${html(product.kind)}</span>` : ""}</div>
@@ -628,11 +678,65 @@ function productTile(product, showCompany) {
   </article>`;
 }
 
-function renderCompanyProducts(company) {
-  const products = productsFor(company);
-  $("company-product-cards").innerHTML = products.length ? products.map(p => productTile(p,false)).join("")
-    : '<div class="tile small">No named products verified</div>';
+function renderScopedProducts(company, searchId, categoryId, cardsId, countId, excludeId = "") {
+  const products = productsFor(company).filter(product => product.id !== excludeId);
+  const categorySelect = $(categoryId);
+  const previousCategory = categorySelect.value;
+  const productCategoryList = [...new Set(products.map(product => product.category))].sort((a,b) => a.localeCompare(b));
+  categorySelect.replaceChildren(new Option("All offering categories", ""));
+  for (const category of productCategoryList) categorySelect.add(new Option(category, category));
+  if (productCategoryList.includes(previousCategory)) categorySelect.value = previousCategory;
+  const query = $(searchId).value.trim().toLowerCase();
+  const category = categorySelect.value;
+  const matches = products.filter(product => (!category || product.category === category)
+    && [product.name,product.description,product.category,product.kind].join(" ").toLowerCase().includes(query));
+  $(countId).textContent = matches.length + " of " + products.length + " offerings";
+  $(cardsId).innerHTML = matches.length ? matches.map(product => productTile(product,false)).join("")
+    : '<div class="tile small">No offerings match this search.</div>';
   updateProductButtons();
+}
+function renderCompanyProducts(company) {
+  renderScopedProducts(company,"company-product-search","company-product-category",
+    "company-product-cards","company-product-count");
+}
+function renderProductProfile(product) {
+  const company = product.company;
+  const source = safeUrl(product.url);
+  const companyOrigin = company.country ? place(company.country, names.of(company.country)) : html(company.origin || "Origin unverified");
+  $("product-profile").innerHTML = `
+    <a class="back" href="#products">← Product catalog</a>
+    <article class="profile-card">
+      <div class="eyebrow">Product Profile</div>
+      <h1 tabindex="-1">${html(product.name)}</h1>
+      <div class="tagrow"><span class="tag accent">${html(product.category)}</span>${product.kind ? `<span class="tag">${html(product.kind)}</span>` : ""}</div>
+      <p class="overview">${html(product.description || "Description unavailable")}</p>
+      <section aria-label="Supplier">
+        <h2 class="section-label">Supplier</h2>
+        <dl class="detail-grid">
+          <div class="tile"><dt>Company</dt><dd><a href="#${html(company.id)}">${html(company.name)}</a></dd></div>
+          <div class="tile"><dt>Origin</dt><dd>${companyOrigin}</dd></div>
+          <div class="tile"><dt>Company category</dt><dd>${html(company.category || "Unverified")}</dd></div>
+          <div class="tile"><dt>Offering type</dt><dd>${html(product.kind || "Unverified")}</dd></div>
+        </dl>
+        ${source ? `<p class="small">${external(source,"Product source")}</p>` : ""}
+      </section>
+      <label class="product-select"><input type="checkbox" data-product-id="${html(product.id)}" aria-label="Compare ${html(product.name)}" ${selectedProducts.has(product.id) ? "checked" : ""}> Add to comparison</label>
+      <p id="product-profile-status" class="small" role="status"></p>
+      <section aria-label="Other offerings from this company">
+        <h2 class="section-label">Other offerings from ${html(company.name)}</h2>
+        <div class="product-tools profile-product-tools">
+          <label><span class="sr">Search this supplier's other offerings</span><input id="related-product-search" class="control" type="search" placeholder="Search offerings"></label>
+          <label><span class="sr">Filter supplier offerings by category</span><select id="related-product-category" class="control"><option value="">All offering categories</option></select></label>
+        </div>
+        <p id="related-product-count" class="count" role="status"></p>
+        <div id="related-product-cards" class="stack"></div>
+      </section>
+    </article>`;
+  const updateRelated = () => renderScopedProducts(company,"related-product-search","related-product-category",
+    "related-product-cards","related-product-count",product.id);
+  $("related-product-search").addEventListener("input",updateRelated);
+  $("related-product-category").addEventListener("change",updateRelated);
+  updateRelated();
 }
 
 function renderProductCompanies(companyId) {
@@ -696,7 +800,8 @@ function renderProductComparison() {
 document.addEventListener("change", event => {
   const input = event.target.closest("[data-product-id]");
   if (!input) return;
-  const status = input.closest("#profile") ? $("profile-product-status") : $("product-status");
+  const status = input.closest("#profile") ? $("profile-product-status")
+    : input.closest("#product-profile") ? $("product-profile-status") : $("product-status");
   const id = input.dataset.productId;
   if (input.checked && selectedProducts.size >= maxProducts) {
     input.checked = false;
@@ -810,6 +915,7 @@ function applyDirectory(feed) {
   seed = feed.companies;
   investmentRounds = feed.investmentRounds || [];
   syncCategories(seed.map(c => c.category));
+  renderCompanyFilters();
   directoryRevision = feed.revision;
   renderDirectory();
   if (!$("product-catalog").hidden) {
