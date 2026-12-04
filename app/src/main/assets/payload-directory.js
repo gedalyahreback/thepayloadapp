@@ -73,7 +73,7 @@ function flag(code) {
 function place(code, label) {
   return code ? `<span class="flag" aria-hidden="true">${flag(code)}</span> ${html(label || names.of(code))}` : html(label);
 }
-let companySearch = {originCodes: [], categoryNames: [], words: [], originOnly: false};
+let companySearch = {originCodes: [], categoryNames: [], words: [], originOnly: false, organizationType: ""};
 
 const shortcutCountries = ["IL","UA","TW","DE","US","AE"];
 const shortcutCategories = [
@@ -88,6 +88,55 @@ function syncShortcutStates() {
     const checked = new Set([...$(container).querySelectorAll("["+filter+"]:checked")].map(input=>input.value));
     for (const button of $(row).querySelectorAll("["+attr+"]")) button.setAttribute("aria-pressed",String(checked.has(button.getAttribute(attr))));
   }
+}
+const organizationTypes = ["Commercial company","Government","Military","Investment organization","Financial institution","Research organization","Industry organization","Nonprofit","International organization","Unclassified"];
+function organizationType(c) {
+  if (organizationTypes.includes(c.organizationType)) return c.organizationType;
+  const ownership = c.ownership || "";
+  if (/government defense technology development center/i.test(ownership)) return "Research organization";
+  if (/government agency|government ministry|government department/i.test(ownership)) return "Government";
+  if (/military branch|military command|military unit/i.test(ownership)) return "Military";
+  if (["Venture Capital","Corporate Venture Capital","Public Investment Institutions"].includes(c.category)) return "Investment organization";
+  if (c.category === "Research Institutions") return "Research organization";
+  if (c.category === "Industry Associations") return "Industry organization";
+  if (/^(?:Private(?: company| subsidiary)?|Public(?:ly listed)?(?: company)?)(?:$|[ ·]|ly)/i.test(ownership) && !/unverified|not verified|pending review/i.test(ownership)) return "Commercial company";
+  return "Unclassified";
+}
+function organizationStage(c) {
+  if (typeof c.businessStage === "string" && c.businessStage.trim()) return c.businessStage;
+  return /\bstartup\b/i.test(c.ownership || "") ? "Startup" : "";
+}
+function commercialFields(c) { return ["Commercial company","Unclassified"].includes(organizationType(c)); }
+function organizationNameKey(name) { return String(name || "").trim().toLocaleLowerCase("en"); }
+function relationshipIndex(group) {
+  const byName=new Map();
+  for(const org of group) {
+    const key=organizationNameKey(org.name);
+    if(!byName.has(key)) byName.set(key,[]);
+    byName.get(key).push(org);
+  }
+  const edges=[];
+  for(const org of group) for(const [field,type] of [["customers","customer"],["investors","investor"]]) {
+    for(const raw of org[field] || []) {
+      const candidates=byName.get(organizationNameKey(raw)) || [];
+      const target=candidates.length===1 && candidates[0].id!==org.id ? candidates[0] : null;
+      edges.push({type,source:org,target,raw});
+    }
+  }
+  return edges;
+}
+function renderOrganizationRelationships(c,group) {
+  const edges=relationshipIndex(group);
+  const list=(entries)=>entries.length ? '<ol class="stat-list">'+entries.map(([label,org])=>'<li>'+(org?'<a href="#'+encodeURIComponent(org.id)+'">'+html(label)+'</a>':html(label))+'</li>').join("")+'</ol>' : "None documented";
+  const outgoing=type=>edges.filter(e=>e.type===type&&e.source.id===c.id).map(e=>[e.raw,e.target]);
+  const incoming=type=>{const found=new Map();for(const e of edges.filter(e=>e.type===type&&e.target?.id===c.id))found.set(e.source.id,[e.source.name,e.source]);return [...found.values()]};
+  const customers=outgoing("customer"),investors=outgoing("investor"),vendors=incoming("customer"),investees=incoming("investor");
+  const fields=[];
+  if(commercialFields(c)||customers.length) fields.push(stat("Documented customers / users",list(customers)));
+  if(commercialFields(c)||investors.length) fields.push(stat("Named investors",list(investors)));
+  fields.push(stat("Documented vendors / suppliers",list(vendors)));
+  if(organizationType(c)==="Investment organization"||organizationType(c)==="Financial institution"||investees.length) fields.push(stat("Investees / portfolio companies",list(investees)));
+  return '<section aria-label="Organization relationships"><h2 class="section-label">Commercial &amp; investment relationships</h2><div class="detail-grid">'+fields.join("")+'</div><p class="small">Based on documented registry references. Reverse links use unique exact-name matches; unmatched references remain unlinked. Missing entries do not imply no relationships.</p></section>';
 }
 function renderCompanyFilters() {
   const currentOrigins = [...$("origin-options").querySelectorAll("[data-origin-filter]:checked")].map(input => input.value);
@@ -124,6 +173,7 @@ function matches(company) {
   const haystack = [company.name, company.origin, company.summary, company.country && names.of(company.country), ...(company.offices || []).map(o => o[2]), ...productsFor(company).flatMap(product => [product.name, product.description, product.category])].join(" ").toLowerCase();
   return (!companySearch.originCodes.length || companySearch.originCodes.includes(company.country) || (!companySearch.originOnly && (company.offices || []).some(o => companySearch.originCodes.includes(o[1])))) &&
     (!companySearch.categoryNames.length || companySearch.categoryNames.includes(company.category)) &&
+    (!companySearch.organizationType || organizationType(company) === companySearch.organizationType) &&
     companySearch.words.every(word => haystack.includes(word));
 }
 renderCompanyFilters();
@@ -211,7 +261,7 @@ function renderDirectory() {
   $("cards").innerHTML = results.length ? results.map(c => `
     <button class="card" type="button" data-company="${html(c.id)}">
       <span class="card-top"><span class="card-name">${html(c.name)}</span>${cardMark(c)}</span>
-      <span class="tagrow"><span class="tag accent">${place(c.country, c.country ? "" : "Origin unverified")}</span><span class="tag">${html(c.category || "Category unverified")}</span></span>
+      <span class="tagrow"><span class="tag accent">${place(c.country, c.country ? "" : "Origin unverified")}</span><span class="tag">${html(c.category || "Category unverified")}</span><span class="tag">${html(organizationType(c))}</span>${organizationStage(c)?`<span class="tag">${html(organizationStage(c))}</span>`:""}</span>
       ${directoryMetric(c,sort)}
       <span class="summary">${html(c.summary || "Description unavailable")}</span>
     </button>`).join("") : '<div class="empty">No companies match those filters.</div>';
@@ -274,12 +324,13 @@ function renderProfile(c) {
   const parent = c.parentCompanyId ? group.find(item => item.id === c.parentCompanyId) : null;
   const subsidiaries = group.filter(item => item.parentCompanyId === c.id).sort((a,b) => a.name.localeCompare(b.name));
   const companyLink = item => `<a href="#${encodeURIComponent(item.id)}">${html(item.name)}</a>`;
+  const isCommercial= commercialFields(c);
   const relationshipPanel = `
     <section aria-label="Corporate relationships">
-      <h2 class="section-label">Corporate Relationships</h2>
+      <h2 class="section-label">${isCommercial ? "Corporate Relationships" : "Organizational Relationships"}</h2>
       <div class="detail-grid">
-        ${stat("Parent Company", parent ? companyLink(parent) : "No parent verified")}
-        ${stat("Subsidiaries / Operating Companies", subsidiaries.length ? subsidiaries.map(companyLink).join("<br>") : "None documented")}
+        ${stat(isCommercial ? "Parent Company" : "Parent Authority / Institution", parent ? companyLink(parent) : "No parent verified")}
+        ${stat(isCommercial ? "Subsidiaries / Operating Companies" : "Subordinate Organizations", subsidiaries.length ? subsidiaries.map(companyLink).join("<br>") : "None documented")}
       </div>
       ${c.id === "ondas-autonomous-systems" ? '<p class="small">Operating group, not necessarily the immediate legal owner of every company. See Ondas SEC filings.</p>' : ""}
     </section>`;
@@ -293,7 +344,7 @@ function renderProfile(c) {
           <h1 tabindex="-1">${html(c.name)}</h1>
           ${site ? `<a class="website-link" href="${html(site)}" target="_blank" rel="noopener noreferrer" aria-label="${html(c.name)} website (opens externally)" title="Company website">↗</a>` : ""}
         </div>
-        <div class="tagrow"><span class="tag accent">${html(c.category || "Category unverified")}</span><span class="tag">${html(c.ownership || "Ownership unverified")}</span></div>
+        <div class="tagrow"><span class="tag accent">${html(c.category || "Category unverified")}</span><span class="tag">${html(organizationType(c))}</span>${organizationStage(c)?`<span class="tag">${html(organizationStage(c))}</span>`:""}<span class="tag">${html(c.ownership || "Ownership unverified")}</span></div>
       </div>
       ${originFlag ? `<span class="flag origin-flag" role="img" aria-label="${html(originLabel)}" title="${html(originLabel)}">${originFlag}</span>` : ""}
     </div>
@@ -308,8 +359,9 @@ function renderProfile(c) {
         `).join("") : '<li class="tag office-tag">Headquarters unverified</li>'}
       </ul>${mapPanel([c])}</section>
     ${relationshipPanel}
-    ${renderInvestmentHistory(c)}
-    <section aria-label="Products and services">
+    ${renderOrganizationRelationships(c,group)}
+    ${isCommercial ? renderInvestmentHistory(c) : ""}
+    <section aria-label="Products and services" ${!isCommercial && !productsFor(c).length ? "hidden" : ""}>
       <div class="product-actions"><h2 class="section-label">Products &amp; Services</h2>
         <button type="button" data-add-product="${html(c.id)}">+ Add Offering</button>
       </div>
@@ -324,12 +376,10 @@ function renderProfile(c) {
       </div>
       <p id="profile-product-status" class="small" role="status"></p>
     </section>
-    <section aria-label="Company statistics"><h2 class="section-label">Company Stats</h2><dl class="detail-grid company-stats">
-      ${stat("Money Raised", html(c.funding || unknown))}
-      ${stat("Employees", html(c.employees || unknown))}
-      ${stat("Known Investors", statList(c.investors))}
-      ${stat("Founders", statList(c.founders))}
-      ${stat("Named Customers / Users", statList(c.customers))}
+    <section aria-label="Company statistics"><h2 class="section-label">${isCommercial ? "Company Stats" : "Organization Stats"}</h2><dl class="detail-grid company-stats">
+      ${isCommercial ? stat("Money Raised", html(c.funding || unknown)) : ""}
+      ${stat(isCommercial ? "Employees" : "Personnel", html(c.employees || unknown))}
+      ${isCommercial ? stat("Founders", statList(c.founders)) : ""}
     </dl></section>
     <details><summary>Sources &amp; Coverage</summary><p>${html(c.coverage || "Added by you")}</p>
       ${sources.length ? `<ul>${sources.map(([label, url]) => `<li><a href="${html(safeUrl(url))}" target="_blank" rel="noopener noreferrer">${html(label)} ↗</a></li>`).join("")}</ul>` : ""}
@@ -459,12 +509,14 @@ $("company-search").addEventListener("submit", event => {
   event.preventDefault();
   companySearch = {
     originOnly: $("origin-only").checked,
+    organizationType: $("organization-type").value,
     originCodes: [...$("origin-options").querySelectorAll("[data-origin-filter]:checked")].map(input => input.value),
     categoryNames: [...$("category-options").querySelectorAll("[data-category-filter]:checked")].map(input => input.value),
     words: $("search").value.trim().toLowerCase().split(/\s+/).filter(Boolean)
   };
   renderDirectory();
 });
+$("organization-type").addEventListener("change",()=> $("company-search").dispatchEvent(new Event("submit",{bubbles:true,cancelable:true})));
 $("origin-only").addEventListener("change",()=> $("company-search").dispatchEvent(new Event("submit",{bubbles:true,cancelable:true})));
 $("company-sort").addEventListener("change",renderDirectory);
 $("funding-currency").addEventListener("change",renderDirectory);
