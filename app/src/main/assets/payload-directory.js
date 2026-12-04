@@ -147,6 +147,7 @@ function renderDirectory() {
     <button class="card" type="button" data-company="${html(c.id)}">
       <span class="card-top"><span class="card-name">${html(c.name)}</span><span class="arrow" aria-hidden="true">↗</span></span>
       <span class="tagrow"><span class="tag accent">${place(c.country, c.country ? "" : "Origin unverified")}</span><span class="tag">${html(c.category || "Category unverified")}</span></span>
+      ${sort === "employees" ? `<span class="small"><strong>Reported employees:</strong> ${html(c.employees || "No verified public figure")}</span>` : ""}
       <span class="summary">${html(c.summary || "Description unavailable")}</span>
     </button>`).join("") : '<div class="empty">No companies match those filters.</div>';
 }
