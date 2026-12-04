@@ -77,11 +77,11 @@ let companySearch = {originCodes: [], categoryNames: [], words: [], originOnly: 
 
 const shortcutCountries = ["IL","UA","TW","DE","US","AE"];
 const shortcutCategories = [
- ["Drones","✈️","Drones"],["Counter-Drones","🛡️","Counter-drones"],["Ground Robotics","🤖","Robotics"],["Maritime Unmanned Systems","🚤","Maritime"],["Airspace Management","🗺️","Airspace"],["Navigation & Communications","📡","Comms"],["Command & Control","🖥️","C2"],["Weapons & Fire Control","🎯","Fire control"],["Satellite Platforms & Payloads","🛰️","Satellites"],["Launch & Space Logistics","🚀","Launch"],["Satellite Connectivity & Ground Systems","📶","Satcom"],["Earth Observation & Space Intelligence","🌍","Earth observation"],["Industrial Suppliers","🏭","Industrial"],["UAS Cybersecurity","🔐","Cybersecurity"]
+ ["Drones","payload-drone","Drones"],["Counter-Drones","🛡️","Counter-drones"],["Ground Robotics","🤖","Robotics"],["Maritime Unmanned Systems","🚤","Maritime"],["Airspace Management","🗺️","Airspace"],["Navigation & Communications","📡","Comms"],["Command & Control","🖥️","C2"],["Weapons & Fire Control","🎯","Fire control"],["Satellite Platforms & Payloads","🛰️","Satellites"],["Launch & Space Logistics","🚀","Launch"],["Satellite Connectivity & Ground Systems","📶","Satcom"],["Earth Observation & Space Intelligence","🌍","Earth observation"],["Industrial Suppliers","🏭","Industrial"],["UAS Cybersecurity","🔐","Cybersecurity"]
 ];
 function renderShortcuts(origins) {
   $("origin-shortcuts").innerHTML = shortcutCountries.filter(code=>origins.includes(code)).map(code=>`<button type="button" data-origin-shortcut="${html(code)}" aria-label="${html(names.of(code))}" title="${html(names.of(code))}" aria-pressed="false"><span class="shortcut-emoji" aria-hidden="true">${flag(code)}</span></button>`).join("");
-  $("category-shortcuts").innerHTML = shortcutCategories.filter(([category])=>categories.includes(category)).map(([category,icon,label])=>`<button type="button" data-category-shortcut="${html(category)}" aria-label="${html(category)}" title="${html(category)}" aria-pressed="false"><span class="shortcut-emoji" aria-hidden="true">${icon}</span><span aria-hidden="true">${html(label)}</span></button>`).join("");
+  $("category-shortcuts").innerHTML = shortcutCategories.filter(([category])=>categories.includes(category)).map(([category,icon,label])=>`<button type="button" data-category-shortcut="${html(category)}" aria-label="${html(category)}" title="${html(category)}" aria-pressed="false">${icon === "payload-drone" ? `<span class="shortcut-drone-logo" aria-hidden="true"><img src="${html(document.querySelector(".mast .brand img").src)}" alt=""></span>` : `<span class="shortcut-emoji" aria-hidden="true">${icon}</span>`}<span aria-hidden="true">${html(label)}</span></button>`).join("");
 }
 function syncShortcutStates() {
   for (const [row,attr,filter,container] of [["origin-shortcuts","data-origin-shortcut","data-origin-filter","origin-options"],["category-shortcuts","data-category-shortcut","data-category-filter","category-options"]]) {
@@ -163,7 +163,7 @@ function directoryMetric(c, sort) {
     const value = sortValue(c,sort);
     const currency = sort.toUpperCase();
     const amount = value === null ? "No sortable amount reported in " + currency : new Intl.NumberFormat("en",{style:"currency",currency,notation:"compact",maximumFractionDigits:2}).format(value);
-    return '<span class="sort-metric"><strong>Reported funding (' + currency + '):</strong> ' + html(amount) + (c.funding ? '<small>' + html(c.funding) + '</small>' : '') + '</span>';
+    return '<span class="sort-metric"><strong>Reported funding* (' + currency + '):</strong> ' + html(amount) + (c.funding ? '<small>' + html(c.funding) + '</small>' : '') + '</span>';
   }
   if (["investors","founders","customers"].includes(sort)) {
     const label = {investors:"Named investors",founders:"Named founders",customers:"Documented customers / users"}[sort];
@@ -192,6 +192,7 @@ function renderDirectory() {
   const results = companies().filter(matches);
   const selectedSort = $("company-sort").value;
   $("funding-currency-control").hidden = selectedSort !== "funding";
+  $("funding-methodology").hidden = selectedSort !== "funding";
   const sort = selectedSort === "funding" ? $("funding-currency").value : selectedSort;
   const note = $("sort-note");
   note.hidden = !sort || sort === "name";
@@ -203,7 +204,7 @@ function renderDirectory() {
   else if (sort) {
     results.sort((a,b) => (sortValue(b,sort) ?? -1) - (sortValue(a,sort) ?? -1) || a.name.localeCompare(b.name));
     note.textContent = sort === "employees" ? "Highest first, using the lower bound of headcount ranges. Unknowns appear last."
-      : sort === "usd" || sort === "eur" ? "Highest first by amounts reported in the selected currency; no currency conversion. Rounds, proceeds and lifetime totals may cover different periods. Unknowns appear last."
+      : sort === "usd" || sort === "eur" ? "Provisional ranking by reported original-currency amounts; not normalized cumulative funding. See methodology below. Unknowns appear last."
       : sort === "customers" ? "Highest first by documented customer/user entries only. This measures documented relationships, not total customers or commercial scale. Missing entries are not zero customers." : "Highest first, counting named entries documented in each profile. Missing entries are not zero."
   }
   $("count").textContent = `${results.length} of ${companies().length} companies`;
