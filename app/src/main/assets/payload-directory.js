@@ -118,7 +118,10 @@ function relationshipIndex(group) {
   const edges=[];
   for(const org of group) for(const [field,type] of [["customers","customer"],["investors","investor"]]) {
     for(const raw of org[field] || []) {
-      const candidates=byName.get(organizationNameKey(raw)) || [];
+      const exact=byName.get(organizationNameKey(raw)) || [];
+      // Explicitly reviewed legacy reference: preserve the source qualification in the label.
+      const reviewedId = org.id === "rimon-agencies" && field === "customers" && raw === "BlueBird Aero Systems (announced delivery, Nov 2026)" ? "bluebird-aero" : "";
+      const candidates=reviewedId ? group.filter(item=>item.id===reviewedId) : exact;
       const target=candidates.length===1 && candidates[0].id!==org.id ? candidates[0] : null;
       edges.push({type,source:org,target,raw});
     }
@@ -127,7 +130,7 @@ function relationshipIndex(group) {
 }
 function renderOrganizationRelationships(c,group) {
   const edges=relationshipIndex(group);
-  const list=(entries)=>entries.length ? '<ol class="stat-list">'+entries.map(([label,org])=>'<li>'+(org?'<a href="#'+encodeURIComponent(org.id)+'">'+html(label)+'</a>':html(label))+'</li>').join("")+'</ol>' : "None documented";
+  const list=(entries)=>entries.length ? '<ol class="stat-list">'+entries.map(([label,org])=>'<li>'+(org?'<a class="relationship-link" href="#'+encodeURIComponent(org.id)+'">'+html(label)+'</a>':html(label)+' <span class="small">(profile not linked)</span>')+'</li>').join("")+'</ol>' : "None documented";
   const outgoing=type=>edges.filter(e=>e.type===type&&e.source.id===c.id).map(e=>[e.raw,e.target]);
   const incoming=type=>{const found=new Map();for(const e of edges.filter(e=>e.type===type&&e.target?.id===c.id))found.set(e.source.id,[e.source.name,e.source]);return [...found.values()]};
   const customers=outgoing("customer"),investors=outgoing("investor"),vendors=incoming("customer"),investees=incoming("investor");
@@ -136,7 +139,7 @@ function renderOrganizationRelationships(c,group) {
   if(commercialFields(c)||investors.length) fields.push(stat("Named investors",list(investors)));
   fields.push(stat("Documented vendors / suppliers",list(vendors)));
   if(organizationType(c)==="Investment organization"||organizationType(c)==="Financial institution"||investees.length) fields.push(stat("Investees / portfolio companies",list(investees)));
-  return '<section aria-label="Organization relationships"><h2 class="section-label">Commercial &amp; investment relationships</h2><div class="detail-grid">'+fields.join("")+'</div><p class="small">Based on documented registry references. Reverse links use unique exact-name matches; unmatched references remain unlinked. Missing entries do not imply no relationships.</p></section>';
+  return '<section aria-label="Organization relationships"><h2 class="section-label">Commercial &amp; investment relationships</h2><div class="detail-grid">'+fields.join("")+'</div><p class="small">Based on documented registry references. Reverse links use unique exact-name matches or explicitly reviewed mappings; unmatched references are marked as not linked. Missing entries do not imply no relationships.</p></section>';
 }
 function renderCompanyFilters() {
   const currentOrigins = [...$("origin-options").querySelectorAll("[data-origin-filter]:checked")].map(input => input.value);
@@ -360,7 +363,7 @@ function renderProfile(c) {
       </ul>${mapPanel([c])}</section>
     ${relationshipPanel}
     ${renderOrganizationRelationships(c,group)}
-    ${isCommercial ? renderInvestmentHistory(c) : ""}
+    ${renderInvestmentHistory(c)}
     <section aria-label="Products and services" ${!isCommercial && !productsFor(c).length ? "hidden" : ""}>
       <div class="product-actions"><h2 class="section-label">Products &amp; Services</h2>
         <button type="button" data-add-product="${html(c.id)}">+ Add Offering</button>
@@ -1076,7 +1079,7 @@ async function refreshDirectory() {
     if (!validDirectory(feed) || feed.revision < directoryRevision) throw new Error("Invalid or older directory");
     const checked = new Date().toISOString();
     localStorage.setItem(directoryCacheKey, JSON.stringify({feed,checked}));
-    if (feed.revision > directoryRevision) applyDirectory(feed);
+    if (feed.revision > directoryRevision) { applyDirectory(feed); if (location.hash) window.route(); }
     console.info("[PayloadSync] directory applied=" + directoryRevision);
     directoryChecked = checked;
     directoryStatus("Directory verified online");
