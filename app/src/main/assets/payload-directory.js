@@ -998,7 +998,7 @@ window.setPayloadAccount = state => {
   $("google-sign-in").hidden = hideSignIn;
   $("sign-out").hidden = !state.name;
   $("account-status").textContent = state.name ? "Signed in as " + state.name
-    : state.message || (state.configured ? "" : "Account access requires setup");
+    : state.message || (state.configured ? "Guest · Sign in or register" : "Guest · Account access requires setup");
 };
 
 window.addEventListener("hashchange",route);
