@@ -130,9 +130,30 @@ function sortValue(company, key) {
   return company[key]?.length || null;
 }
 
+function directoryMetric(c, sort) {
+  if (sort === "employees") return '<span class="sort-metric"><strong>Reported employees:</strong> ' + html(c.employees || "No verified public figure") + '</span>';
+  if (sort === "usd" || sort === "eur") {
+    const value = sortValue(c,sort);
+    const currency = sort.toUpperCase();
+    const amount = value === null ? "No sortable amount reported in " + currency : new Intl.NumberFormat("en",{style:"currency",currency,notation:"compact",maximumFractionDigits:2}).format(value);
+    return '<span class="sort-metric"><strong>Reported funding (' + currency + '):</strong> ' + html(amount) + (c.funding ? '<small>' + html(c.funding) + '</small>' : '') + '</span>';
+  }
+  if (["investors","founders","customers"].includes(sort)) {
+    const label = {investors:"Named investors",founders:"Named founders",customers:"Documented customers / users"}[sort];
+    const count = sortValue(c,sort);
+    return '<span class="sort-metric"><strong>' + label + ':</strong> ' + html(count === null ? "None documented" : count) + '</span>';
+  }
+  if (sort === "added-earliest" || sort === "added-latest") {
+    return '<span class="sort-metric"><strong>Date added:</strong> ' + html(c.dateAdded ? c.dateAdded.slice(0,10) : "Not recorded") + '</span>';
+  }
+  return "";
+}
+
 function renderDirectory() {
   const results = companies().filter(matches);
-  const sort = $("company-sort").value;
+  const selectedSort = $("company-sort").value;
+  $("funding-currency-control").hidden = selectedSort !== "funding";
+  const sort = selectedSort === "funding" ? $("funding-currency").value : selectedSort;
   const note = $("sort-note");
   note.hidden = !sort || sort === "name";
   if (sort === "added-earliest" || sort === "added-latest") {
@@ -143,15 +164,15 @@ function renderDirectory() {
   else if (sort) {
     results.sort((a,b) => (sortValue(b,sort) ?? -1) - (sortValue(a,sort) ?? -1) || a.name.localeCompare(b.name));
     note.textContent = sort === "employees" ? "Highest first, using the lower bound of headcount ranges. Unknowns appear last."
-      : sort === "usd" || sort === "eur" ? "Highest first. Reported rounds and totals can cover different periods. Unknowns appear last."
-      : "Highest first, counting names listed in each profile. Unknowns appear last.";
+      : sort === "usd" || sort === "eur" ? "Highest first by amounts reported in the selected currency; no currency conversion. Rounds, proceeds and lifetime totals may cover different periods. Unknowns appear last."
+      : sort === "customers" ? "Highest first by documented customer/user entries only. This measures documented relationships, not total customers or commercial scale. Missing entries are not zero customers." : "Highest first, counting named entries documented in each profile. Missing entries are not zero."
   }
   $("count").textContent = `${results.length} of ${companies().length} companies`;
   $("cards").innerHTML = results.length ? results.map(c => `
     <button class="card" type="button" data-company="${html(c.id)}">
       <span class="card-top"><span class="card-name">${html(c.name)}</span><span class="arrow" aria-hidden="true">↗</span></span>
       <span class="tagrow"><span class="tag accent">${place(c.country, c.country ? "" : "Origin unverified")}</span><span class="tag">${html(c.category || "Category unverified")}</span></span>
-      ${sort === "employees" ? `<span class="small"><strong>Reported employees:</strong> ${html(c.employees || "No verified public figure")}</span>` : ""}
+      ${directoryMetric(c,sort)}
       <span class="summary">${html(c.summary || "Description unavailable")}</span>
     </button>`).join("") : '<div class="empty">No companies match those filters.</div>';
 }
@@ -403,6 +424,7 @@ $("company-search").addEventListener("submit", event => {
   renderDirectory();
 });
 $("company-sort").addEventListener("change",renderDirectory);
+$("funding-currency").addEventListener("change",renderDirectory);
 const importHint = "Review the suggested details before saving.";
 let sharedText = "";
 let sourceUrl = "";

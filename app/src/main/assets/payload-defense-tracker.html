@@ -32,7 +32,7 @@ dialog{width:min(540px,calc(100% - 24px));max-height:90vh;border:1px solid #3d82
 .tracker-nav a{font-weight:700;text-decoration:none}.tracker-nav a[aria-current]{color:var(--ink);text-decoration:underline}
 .account{margin-left:auto;display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px}.account a{font-size:.85rem}
 .sortbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}
-.sortbar label{display:flex;align-items:center;gap:8px;font-size:.85rem}.sortbar select{width:auto}.sort-note{margin:0 0 10px}
+.sortbar label{display:flex;align-items:center;gap:8px;font-size:.85rem}.sortbar select{width:auto}.admin-feature,.admin-feature .icon,[data-admin-sort]{color:#f5b35c}.sort-metric{font-size:.88rem;color:var(--accent);overflow-wrap:anywhere}.sort-metric small{display:block;color:var(--muted)}.sort-note{margin:0 0 10px}
 .android-app .company-stats{grid-template-columns:minmax(0,1fr);gap:8px}
 .stat-list{margin:0;padding-inline-start:1.55em}.stat-list li+li{margin-top:2px}
 .office-tags{list-style:none;margin:0;padding:0;gap:7px}
@@ -96,10 +96,10 @@ dialog{width:min(540px,calc(100% - 24px));max-height:90vh;border:1px solid #3d82
   <p id="count" class="count" role="status"></p>
   <label>Sort companies<select id="company-sort" class="control">
     <option value="added-earliest" data-admin-sort>Date added – earliest</option><option value="added-latest" data-admin-sort>Date added – latest</option><option value="name">Company name (A–Z)</option>
-    <option value="usd">Reported funding (USD)</option><option value="eur">Reported funding (EUR)</option>
+    <option value="funding">Reported funding</option>
     <option value="employees">Reported employees</option><option value="investors">Named investors</option>
-    <option value="founders">Named founders</option><option value="customers">Named customers</option>
-  </select></label>
+    <option value="founders">Named founders</option><option value="customers">Documented customers</option>
+  </select></label><label id="funding-currency-control" hidden>Currency<select id="funding-currency" class="control"><option value="usd">USD</option><option value="eur">EUR</option></select></label>
 </div>
 <p id="sort-note" class="small sort-note" hidden>Highest first. Unverified figures appear last.</p>
 <div id="cards" class="grid"></div>
