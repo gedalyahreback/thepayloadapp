@@ -73,9 +73,9 @@ function flag(code) {
 function place(code, label) {
   return code ? `<span class="flag" aria-hidden="true">${flag(code)}</span> ${html(label || names.of(code))}` : html(label);
 }
-let companySearch = {originCodes: [], categoryNames: [], words: []};
+let companySearch = {originCodes: [], categoryNames: [], words: [], originOnly: false};
 
-const shortcutCountries = ["IL","US","UA","GB","DE","FR","IT","PL","ES","PT","CA","AU","IN","JP","KR","AE","BR","SE","FI","NO","EE","GR"];
+const shortcutCountries = ["IL","UA","TW","DE","US","AE"];
 const shortcutCategories = [
  ["Drones","✈️","Drones"],["Counter-Drones","🛡️","Counter-drones"],["Ground Robotics","🤖","Robotics"],["Maritime Unmanned Systems","🚤","Maritime"],["Airspace Management","🗺️","Airspace"],["Navigation & Communications","📡","Comms"],["Command & Control","🖥️","C2"],["Weapons & Fire Control","🎯","Fire control"],["Satellite Platforms & Payloads","🛰️","Satellites"],["Launch & Space Logistics","🚀","Launch"],["Satellite Connectivity & Ground Systems","📶","Satcom"],["Earth Observation & Space Intelligence","🌍","Earth observation"],["Industrial Suppliers","🏭","Industrial"],["UAS Cybersecurity","🔐","Cybersecurity"]
 ];
@@ -94,7 +94,7 @@ function renderCompanyFilters() {
   const currentCategories = [...$("category-options").querySelectorAll("[data-category-filter]:checked")].map(input => input.value);
   const selectedOrigins = new Set(currentOrigins.length ? currentOrigins : companySearch.originCodes);
   const selectedCategories = new Set(currentCategories.length ? currentCategories : companySearch.categoryNames);
-  const origins = [...new Set(companies().map(company => company.country).filter(code => /^[A-Z]{2}$/.test(code || "")))]
+  const origins = [...new Set([...shortcutCountries, ...companies().flatMap(company => [company.country, ...(company.offices || []).map(o => o[1])])].filter(code => countryCodes.includes(code)))]
     .sort((a,b) => names.of(a).localeCompare(names.of(b)));
   $("origin-options").innerHTML = origins.map(code => {
     const label = names.of(code);
@@ -110,7 +110,7 @@ function renderCompanyFilters() {
 function updateFilterSummaries() {
   const originCount = $("origin-options").querySelectorAll("[data-origin-filter]:checked").length;
   const categoryCount = $("category-options").querySelectorAll("[data-category-filter]:checked").length;
-  $("origin-summary").textContent = "Founding origins · " + (originCount ? originCount + " selected" : "All");
+  $("origin-summary").textContent = "Country · " + (originCount ? originCount + " selected" : "All");
   $("category-summary").textContent = "Categories · " + (categoryCount ? categoryCount + " selected" : "All");
   syncShortcutStates();
 }
@@ -122,7 +122,7 @@ function filterOriginOptions() {
 }
 function matches(company) {
   const haystack = [company.name, company.origin, company.summary, company.country && names.of(company.country), ...(company.offices || []).map(o => o[2]), ...productsFor(company).flatMap(product => [product.name, product.description, product.category])].join(" ").toLowerCase();
-  return (!companySearch.originCodes.length || companySearch.originCodes.includes(company.country)) &&
+  return (!companySearch.originCodes.length || companySearch.originCodes.includes(company.country) || (!companySearch.originOnly && (company.offices || []).some(o => companySearch.originCodes.includes(o[1])))) &&
     (!companySearch.categoryNames.length || companySearch.categoryNames.includes(company.category)) &&
     companySearch.words.every(word => haystack.includes(word));
 }
@@ -457,12 +457,14 @@ $("comparison").addEventListener("change", event => {
 $("company-search").addEventListener("submit", event => {
   event.preventDefault();
   companySearch = {
+    originOnly: $("origin-only").checked,
     originCodes: [...$("origin-options").querySelectorAll("[data-origin-filter]:checked")].map(input => input.value),
     categoryNames: [...$("category-options").querySelectorAll("[data-category-filter]:checked")].map(input => input.value),
     words: $("search").value.trim().toLowerCase().split(/\s+/).filter(Boolean)
   };
   renderDirectory();
 });
+$("origin-only").addEventListener("change",()=> $("company-search").dispatchEvent(new Event("submit",{bubbles:true,cancelable:true})));
 $("company-sort").addEventListener("change",renderDirectory);
 $("funding-currency").addEventListener("change",renderDirectory);
 const importHint = "Review the suggested details before saving.";
