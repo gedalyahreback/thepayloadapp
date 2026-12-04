@@ -135,7 +135,11 @@ function renderDirectory() {
   const sort = $("company-sort").value;
   const note = $("sort-note");
   note.hidden = !sort || sort === "name";
-  if (sort === "name") results.sort((a,b) => a.name.localeCompare(b.name));
+  if (sort === "added-earliest" || sort === "added-latest") {
+    // Historical registry entries do not have creation timestamps. Preserve registry sequence as an explicit proxy.
+    if (sort === "added-latest") results.reverse();
+    note.textContent = "Approximate addition order based on registry sequence; historical addition dates are not recorded.";
+  } else if (sort === "name") results.sort((a,b) => a.name.localeCompare(b.name));
   else if (sort) {
     results.sort((a,b) => (sortValue(b,sort) ?? -1) - (sortValue(a,sort) ?? -1) || a.name.localeCompare(b.name));
     note.textContent = sort === "employees" ? "Highest first, using the lower bound of headcount ranges. Unknowns appear last."
@@ -618,7 +622,7 @@ $("form").addEventListener("submit",event => {
   }
   const id = "local-" + (globalThis.crypto?.randomUUID?.() || Date.now().toString(36));
   const origin = [country && names.of(country),data.origin.trim()].filter(Boolean).join(" · ");
-  const entry = {id,name,country,ownership:data.ownership,category:data.category,origin,summary,website};
+  const entry = {id,name,country,ownership:data.ownership,category:data.category,origin,summary,website,dateAdded:new Date().toISOString()};
   if (sourceUrl) entry.sources = [[isLinkedIn(new URL(sourceUrl)) ? "LinkedIn source" : "Imported website", sourceUrl]];
   try { localStorage.setItem(storageKey, JSON.stringify([...added,entry])); }
   catch { $("form-message").textContent = "This browser blocked local storage. The entry could not be saved."; return; }
