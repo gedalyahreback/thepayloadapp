@@ -75,6 +75,20 @@ function place(code, label) {
 }
 let companySearch = {originCodes: [], categoryNames: [], words: []};
 
+const shortcutCountries = ["IL","US","UA","GB","DE","FR","IT","PL","ES","PT","CA","AU","IN","JP","KR","AE","BR","SE","FI","NO","EE","GR"];
+const shortcutCategories = [
+ ["Drones","✈️","Drones"],["Counter-Drones","🛡️","Counter-drones"],["Ground Robotics","🤖","Robotics"],["Maritime Unmanned Systems","🚤","Maritime"],["Airspace Management","🗺️","Airspace"],["Navigation & Communications","📡","Comms"],["Command & Control","🖥️","C2"],["Weapons & Fire Control","🎯","Fire control"],["Satellite Platforms & Payloads","🛰️","Satellites"],["Launch & Space Logistics","🚀","Launch"],["Satellite Connectivity & Ground Systems","📶","Satcom"],["Earth Observation & Space Intelligence","🌍","Earth observation"],["Industrial Suppliers","🏭","Industrial"],["UAS Cybersecurity","🔐","Cybersecurity"]
+];
+function renderShortcuts(origins) {
+  $("origin-shortcuts").innerHTML = shortcutCountries.filter(code=>origins.includes(code)).map(code=>`<button type="button" data-origin-shortcut="${html(code)}" aria-label="${html(names.of(code))}" title="${html(names.of(code))}" aria-pressed="false"><span class="shortcut-emoji" aria-hidden="true">${flag(code)}</span></button>`).join("");
+  $("category-shortcuts").innerHTML = shortcutCategories.filter(([category])=>categories.includes(category)).map(([category,icon,label])=>`<button type="button" data-category-shortcut="${html(category)}" aria-label="${html(category)}" title="${html(category)}" aria-pressed="false"><span class="shortcut-emoji" aria-hidden="true">${icon}</span><span aria-hidden="true">${html(label)}</span></button>`).join("");
+}
+function syncShortcutStates() {
+  for (const [row,attr,filter,container] of [["origin-shortcuts","data-origin-shortcut","data-origin-filter","origin-options"],["category-shortcuts","data-category-shortcut","data-category-filter","category-options"]]) {
+    const checked = new Set([...$(container).querySelectorAll("["+filter+"]:checked")].map(input=>input.value));
+    for (const button of $(row).querySelectorAll("["+attr+"]")) button.setAttribute("aria-pressed",String(checked.has(button.getAttribute(attr))));
+  }
+}
 function renderCompanyFilters() {
   const currentOrigins = [...$("origin-options").querySelectorAll("[data-origin-filter]:checked")].map(input => input.value);
   const currentCategories = [...$("category-options").querySelectorAll("[data-category-filter]:checked")].map(input => input.value);
@@ -89,6 +103,7 @@ function renderCompanyFilters() {
   $("category-options").innerHTML = categories.map(category =>
     `<label class="filter-option"><input type="checkbox" data-category-filter value="${html(category)}" ${selectedCategories.has(category) ? "checked" : ""}><span>${html(category)}</span></label>`
   ).join("");
+  renderShortcuts(origins);
   updateFilterSummaries();
   filterOriginOptions();
 }
@@ -97,6 +112,7 @@ function updateFilterSummaries() {
   const categoryCount = $("category-options").querySelectorAll("[data-category-filter]:checked").length;
   $("origin-summary").textContent = "Founding origins · " + (originCount ? originCount + " selected" : "All");
   $("category-summary").textContent = "Categories · " + (categoryCount ? categoryCount + " selected" : "All");
+  syncShortcutStates();
 }
 function filterOriginOptions() {
   const query = normalizeCountry($("origin-search").value);
@@ -115,6 +131,17 @@ document.addEventListener("change", event => {
   if (event.target.matches("[data-origin-filter], [data-category-filter]")) updateFilterSummaries();
 });
 $("origin-search").addEventListener("input", filterOriginOptions);
+for (const [row,attr,filter,container] of [["origin-shortcuts","data-origin-shortcut","data-origin-filter","origin-options"],["category-shortcuts","data-category-shortcut","data-category-filter","category-options"]]) {
+  $(row).addEventListener("click",event=>{
+    const button=event.target.closest("["+attr+"]");
+    if (!button) return;
+    const input=[...$(container).querySelectorAll("["+filter+"]")].find(i=>i.value===button.getAttribute(attr));
+    if (!input) return;
+    input.checked=!input.checked;
+    updateFilterSummaries();
+    $("company-search").dispatchEvent(new Event("submit",{bubbles:true,cancelable:true}));
+  });
+}
 function sortValue(company, key) {
   if (key === "usd" || key === "eur") {
     const amounts = [...(company.funding || "").matchAll(/(US\$|€)\s*(\d+(?:\.\d+)?)\s*([MB])\b/gi)]
@@ -149,6 +176,18 @@ function directoryMetric(c, sort) {
   return "";
 }
 
+function cardMark(company) {
+  const logo=safeUrl(company.logo);
+  return `<span class="card-mark" aria-hidden="true"><span class="arrow">↗</span>${logo ? `<img src="${html(logo)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}</span>`;
+}
+function initializeCardLogos() {
+  for (const img of $("cards").querySelectorAll(".card-mark img")) {
+    const update=()=>img.parentElement?.classList.toggle("logo-ready",img.complete&&img.naturalWidth>0);
+    img.addEventListener("load",update,{once:true});
+    img.addEventListener("error",update,{once:true});
+    update();
+  }
+}
 function renderDirectory() {
   const results = companies().filter(matches);
   const selectedSort = $("company-sort").value;
@@ -170,11 +209,12 @@ function renderDirectory() {
   $("count").textContent = `${results.length} of ${companies().length} companies`;
   $("cards").innerHTML = results.length ? results.map(c => `
     <button class="card" type="button" data-company="${html(c.id)}">
-      <span class="card-top"><span class="card-name">${html(c.name)}</span><span class="arrow" aria-hidden="true">↗</span></span>
+      <span class="card-top"><span class="card-name">${html(c.name)}</span>${cardMark(c)}</span>
       <span class="tagrow"><span class="tag accent">${place(c.country, c.country ? "" : "Origin unverified")}</span><span class="tag">${html(c.category || "Category unverified")}</span></span>
       ${directoryMetric(c,sort)}
       <span class="summary">${html(c.summary || "Description unavailable")}</span>
     </button>`).join("") : '<div class="empty">No companies match those filters.</div>';
+  initializeCardLogos();
 }
 const unknown = "No verified public figure";
 const statList = items => Array.isArray(items) && items.length
