@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 35,
+  "revision": 36,
   "companies": [
     {
       "id": "d-fend",
@@ -3353,6 +3353,10 @@
         [
           "Company website — URL supplied for review",
           "https://auterion.com/"
+        ],
+        [
+          "Series C company announcement",
+          "https://auterion.com/auterion-raises-150-million-series-c-led-by-valor-equity-partners/"
         ]
       ]
     },
@@ -72845,9 +72849,14 @@
       "logo": "",
       "offices": [],
       "products": [],
-      "funding": null,
+      "funding": "US$23 Million reported November 2026",
       "employees": null,
-      "investors": [],
+      "investors": [
+        "Grove Ventures",
+        "Jibe Ventures",
+        "Q-Fund",
+        "TAU Capital"
+      ],
       "founders": [],
       "customers": [],
       "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
@@ -72855,6 +72864,10 @@
         [
           "Research source",
           "https://en.globes.co.il/en/article-oraqon-labs-unveils-anti-drone-ai-optical-radar-1001565570"
+        ],
+        [
+          "Funding reporting",
+          "https://vcinfo.io/companies/oraqon.com"
         ]
       ],
       "tags": [
@@ -74429,6 +74442,471 @@
         "Organization",
         "Research reconciliation"
       ]
+    },
+    {
+      "id": "parrot",
+      "name": "Parrot SA",
+      "country": "FR",
+      "origin": "France",
+      "category": "Drones",
+      "ownership": "Not independently verified",
+      "summary": "French professional unmanned aviation group; announces embedded cybersecurity collaborations.",
+      "website": "https://www.parrot.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.sealsq.com/investors/news-releases/sealsq-and-parrot-expand-their-strategic-partnership-parrot-to-integrate-sealsq-post-quantum-cryptography-into-its-next-generation-of-secure-drones"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "sealsq",
+      "name": "SEALSQ Corp.",
+      "country": "CH",
+      "origin": "Switzerland",
+      "category": "UAS Cybersecurity",
+      "ownership": "Not independently verified",
+      "summary": "Semiconductor and cryptographic security technology company with an announced drone-sector partnership.",
+      "website": "https://www.sealsq.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.sealsq.com/investors/news-releases/sealsq-and-parrot-expand-their-strategic-partnership-parrot-to-integrate-sealsq-post-quantum-cryptography-into-its-next-generation-of-secure-drones"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "ondefend",
+      "name": "OnDefend",
+      "country": "US",
+      "origin": "United States",
+      "category": "UAS Cybersecurity",
+      "ownership": "Not independently verified",
+      "summary": "Cybersecurity assessment firm identified in a publicly disclosed drone security evaluation.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.dji.com/media-center/announcements/dji-drone-independent-security-assessment"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "dji",
+      "name": "DJI",
+      "country": "CN",
+      "origin": "China",
+      "category": "Drones",
+      "ownership": "Not independently verified",
+      "summary": "Chinese manufacturer of civilian and enterprise drones; publishes security assessment results.",
+      "website": "https://www.dji.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.dji.com/media-center/announcements/dji-drone-independent-security-assessment"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "137-ventures",
+      "name": "137 Ventures",
+      "country": "US",
+      "origin": "United States",
+      "category": "Venture Capital",
+      "ownership": "Not independently verified",
+      "summary": "Investment firm named in Auterion’s December 2026 financing.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://auterion.com/auterion-raises-150-million-series-c-led-by-valor-equity-partners/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "thunder-tiger",
+      "name": "Thunder Tiger (雷虎科技)",
+      "country": "TW",
+      "origin": "Taiwan",
+      "category": "Drones",
+      "ownership": "Not independently verified",
+      "summary": "Taiwanese manufacturer of unmanned aviation systems; also reported in civilian procurement.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.cna.com.tw/news/afe/202611050308.aspx"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "jibe-ventures",
+      "name": "Jibe Ventures",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Venture Capital",
+      "ownership": "Not independently verified",
+      "summary": "Investment firm named in Oraqon Labs’ financing.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://vcinfo.io/companies/oraqon.com"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "q-fund",
+      "name": "Q-Fund",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Venture Capital",
+      "ownership": "Not independently verified",
+      "summary": "Investment firm named in Oraqon Labs’ financing.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://vcinfo.io/companies/oraqon.com"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "tau-capital",
+      "name": "TAU Capital",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Venture Capital",
+      "ownership": "Not independently verified",
+      "summary": "Investment organization named in Oraqon Labs’ financing; exact legal entity requires confirmation.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://vcinfo.io/companies/oraqon.com"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "al-nasr-industries-systems",
+      "name": "Al Nasr Industries & Systems",
+      "country": "MA",
+      "origin": "Morocco",
+      "category": "Industrial Suppliers",
+      "ownership": "Not independently verified",
+      "summary": "Moroccan industrial defense company with announced international partnerships.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.iai.co.il/press/al-nasr-industries-and-systems-and-iai-join-forces-to-advance-local-strategic-capabilities-in-the-kingdom-of-morocco/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "forafric-global",
+      "name": "Forafric Global PLC",
+      "country": "GI",
+      "origin": "Gibraltar",
+      "category": "Industrial Suppliers",
+      "ownership": "Not independently verified",
+      "summary": "Gibraltar-domiciled industrial group pursuing a proposed acquisition of Moroccan Al Nasr Industries; closing not established.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.sec.gov/Archives/edgar/data/1903870/000149315226055010/ex99-1.htm"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "taiwan-taixu",
+      "name": "台續有限公司",
+      "country": "TW",
+      "origin": "Taiwan",
+      "category": "Industrial Suppliers",
+      "ownership": "Not independently verified",
+      "summary": "Taiwanese company identified by name in a civilian university unmanned aviation equipment award; English legal name and business profile not independently verified.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://bidding.tw/tender/54037336"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "taiwan-civil-aeronautics-administration",
+      "name": "Civil Aeronautics Administration (Taiwan)",
+      "country": "TW",
+      "origin": "Taiwan",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "Taiwanese civil aviation authority administering unmanned aviation regulatory services.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://ezbid.tw/detail/3.15.6/LD-026040"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "israel-defense-forces",
+      "name": "Israel Defense Forces (IDF)",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "Israel’s armed forces; public institutional profile.",
+      "website": "https://www.idf.il/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.idf.il/128118"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "royal-canadian-navy",
+      "name": "Royal Canadian Navy",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "Canada’s naval service; public institutional profile.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.canada.ca/en/department-national-defence/news/2026/12/minister-mcguinty-announces-17-million-contract-to-canadian-defence-company-dominion-dynamics-to-build-remote-marine-drone-technology-for-the-royal.html"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "israel-ddrd",
+      "name": "Directorate of Defense Research and Development (MAFAT)",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Research Institutions",
+      "ownership": "Not independently verified",
+      "summary": "Israeli Ministry of Defense research and development directorate.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://breakingdefense.com/2026/06/israeli-startup-unveils-laser-system-it-says-can-kill-drones-in-seconds/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ],
+      "parentCompanyId": "israel-ministry-of-defense"
     }
   ],
   "marketResearchTiers": {
