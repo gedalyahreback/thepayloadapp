@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 34,
+  "revision": 35,
   "companies": [
     {
       "id": "d-fend",
@@ -942,6 +942,10 @@
         [
           "Reported home city",
           "https://craft.co/buntar-aerospace"
+        ],
+        [
+          "Company interview",
+          "https://ain.ua/2026/12/08/buntar-aerospace-moze-zapustiti-spilne-vyrobnictvo-z-jevropeiskim-partnerom-diznavsia-ain/"
         ]
       ]
     },
@@ -1611,6 +1615,10 @@
         [
           "2025 financing",
           "https://quantum-systems.com/news/quantum-systems-triples-valuation/"
+        ],
+        [
+          "Joint venture announcement",
+          "https://quantum-systems.com/news/termit-unmanned-ground-vehicles-germany/"
         ]
       ]
     },
@@ -1721,6 +1729,14 @@
         [
           "Systems and public demonstrations",
           "https://stark-defence.com/en/news/europe-s-top-defence-investor-becomes-ceo-of-stark"
+        ],
+        [
+          "Corporate news",
+          "https://stark-defence.com/en/news"
+        ],
+        [
+          "Photonic technology partnership",
+          "https://stark-defence.com/en/news/stark-and-inleap-photonics-announce-strategic-partnership-for-laser-based-c-uas"
         ]
       ]
     },
@@ -4663,7 +4679,12 @@
       "founders": [],
       "customers": [],
       "coverage": "The Payload · November 25 Ukrainian ecosystem research shortlist; not yet independently verified",
-      "sources": []
+      "sources": [
+        [
+          "Industrial support and NOCTIS cooperation",
+          "https://www.saab.com/newsroom/press-releases/2026/saab-and-noctis-collaborate-to-explore-counter-uas-opportunities"
+        ]
+      ]
     },
     {
       "id": "general-chereshnya",
@@ -4682,7 +4703,12 @@
       "founders": [],
       "customers": [],
       "coverage": "The Payload · November 25 Ukrainian ecosystem research shortlist; not yet independently verified",
-      "sources": []
+      "sources": [
+        [
+          "Industry reporting",
+          "https://militarnyi.com/uk/news/general-chereshnya-vyviv-na-rynok-hmarynka/"
+        ]
+      ]
     },
     {
       "id": "frontline-robotics",
@@ -4934,7 +4960,12 @@
       "founders": [],
       "customers": [],
       "coverage": "The Payload · November 25 Ukrainian ecosystem research shortlist; not yet independently verified",
-      "sources": []
+      "sources": [
+        [
+          "Industry reporting",
+          "https://itc.ua/ua/novini/ukrayina-pokazala-stardron-22-aerostat-dostavlyaye-bpla-do-tsili-i-skydaye/amp/"
+        ]
+      ]
     },
     {
       "id": "falcons-ua",
@@ -5826,7 +5857,7 @@
       "category": "Drones",
       "ownership": "Unknown",
       "summary": "Industrial aerial inspection",
-      "website": "",
+      "website": "https://percepto.com/",
       "logo": "",
       "offices": [],
       "products": [],
@@ -5840,6 +5871,10 @@
         [
           "Industry directory",
           "https://www.israelrobotics.org/en/companies/"
+        ],
+        [
+          "Company website",
+          "https://percepto.com/"
         ]
       ]
     },
@@ -6174,7 +6209,7 @@
       "country": "IL",
       "origin": "Israel",
       "category": "Counter-Drones",
-      "ownership": "Unknown",
+      "ownership": "Subsidiary of Autonomous Guard",
       "summary": "Counter-UAS systems",
       "website": "",
       "logo": "",
@@ -6190,8 +6225,13 @@
         [
           "Industry directory",
           "https://cuas.minipax.tech/en/countries/il"
+        ],
+        [
+          "Corporate relationship",
+          "https://www.funder.co.il/article/217106"
         ]
-      ]
+      ],
+      "parentCompanyId": "autonomous-guard"
     },
     {
       "id": "vorpal",
@@ -6450,7 +6490,7 @@
       "origin": "Israel",
       "category": "Counter-Drones",
       "ownership": "Unknown",
-      "summary": "Systems integration",
+      "summary": "Israeli airspace defense technology subsidiary of Israel Shipyards Industries.",
       "website": "",
       "logo": "",
       "offices": [],
@@ -6460,13 +6500,18 @@
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "coverage": "Corporate relationship and defense-market activity confirmed in public reporting; corporate website not independently verified.",
       "sources": [
         [
           "Industry directory",
           "https://cuas.minipax.tech/en/countries/il"
+        ],
+        [
+          "Corporate relationship reporting",
+          "https://www.calcalistech.com/ctechnews/article/hjknv11exql"
         ]
-      ]
+      ],
+      "parentCompanyId": "israel-shipyards-industries"
     },
     {
       "id": "skapion",
@@ -6497,24 +6542,68 @@
       "id": "esh-tech-systems",
       "name": "Esh-Tech Systems",
       "country": "IL",
-      "origin": "Israel",
+      "origin": "Israel · 2023",
       "category": "Counter-Drones",
-      "ownership": "Unknown",
-      "summary": "Defense technology",
-      "website": "",
+      "ownership": "Private",
+      "summary": "Israeli directed-energy and electro-optical defense technology developer, founded in Omer with operations in Modi’in.",
+      "website": "https://www.esh-tech.com/",
       "logo": "",
-      "offices": [],
-      "products": [],
-      "funding": null,
+      "offices": [
+        [
+          "Original base",
+          "IL",
+          "Omer, Israel",
+          ""
+        ],
+        [
+          "Operations",
+          "IL",
+          "Modi’in, Israel",
+          ""
+        ]
+      ],
+      "products": [
+        [
+          "DroneLight",
+          "Directed-energy counter-drone technology",
+          "Counter-Drone Systems",
+          "Hardware"
+        ]
+      ],
+      "funding": "US$18 Million announced June 2026",
       "employees": null,
-      "investors": [],
-      "founders": [],
+      "investors": [
+        "Kinetica"
+      ],
+      "founders": [
+        "Erez Riahi"
+      ],
       "customers": [],
-      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "coverage": "Company identity, product, funding and locations corroborated by public sources; precise headquarters status not established.",
       "sources": [
         [
           "Industry directory",
           "https://cuas.minipax.tech/en/countries/il"
+        ],
+        [
+          "Israel Innovation Authority",
+          "https://innovationisrael.org.il/en/importWinner/516811775/"
+        ],
+        [
+          "Company profile",
+          "https://finder.startupnationcentral.org/company_page/esh-tech-systems"
+        ],
+        [
+          "Modi’in company location",
+          "https://www.linkedin.com/company/esh-tech-systems/"
+        ],
+        [
+          "Funding announcement",
+          "https://www.unmannedairspace.info/counter-uas-systems-and-policies/esh-tech-raises-usd-18m-in-funding-to-support-pulsed-laser-c-uas-production/"
+        ],
+        [
+          "Field trials reporting",
+          "https://defence-blog.com/israeli-startup-tests-laser-that-can-down-a-drone-in-2-seconds/"
         ]
       ]
     },
@@ -14065,6 +14154,10 @@
         [
           "Industry research resource",
           "https://investinlatvia.org/en/key-sectors/sectors/defence"
+        ],
+        [
+          "Industry reporting",
+          "https://www.unmannedairspace.info/counter-uas-systems-and-policies/denmark-deploys-origins-blaze-interceptor-on-mobile-counter-drone-vehicles/"
         ]
       ],
       "tags": [
@@ -72621,6 +72714,1720 @@
         "Ukraine",
         "Defense technology",
         "Verified source"
+      ]
+    },
+    {
+      "id": "israel-shipyards-industries",
+      "name": "Israel Shipyards Industries",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Industrial Suppliers",
+      "ownership": "Not independently verified",
+      "summary": "Israeli shipbuilding and industrial group; defense technology diversification through AeroNous.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.calcalistech.com/ctechnews/article/hjknv11exql"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "autonomous-guard",
+      "name": "Autonomous Guard",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Not independently verified",
+      "summary": "Israeli public defense technology group active in surveillance and airspace security through subsidiaries.",
+      "website": "https://aguard-sys.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.funder.co.il/article/217106"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "beesense-israel",
+      "name": "BeeSense Sensor Systems",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Industrial Suppliers",
+      "ownership": "Not independently verified",
+      "summary": "Israeli surveillance and sensing technology business; subsidiary of Autonomous Guard.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.funder.co.il/article/217106"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ],
+      "parentCompanyId": "autonomous-guard"
+    },
+    {
+      "id": "sightec",
+      "name": "Sightec",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Navigation & Communications",
+      "ownership": "Not independently verified",
+      "summary": "Computer-vision and visual autonomy software developer for unmanned aviation.",
+      "website": "https://sightec.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://sightec.com/about-us/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "oraqon-labs",
+      "name": "Oraqon Labs",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Airspace Management",
+      "ownership": "Not independently verified",
+      "summary": "Israeli optical sensing and airspace awareness startup.",
+      "website": "https://oraqon.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://en.globes.co.il/en/article-oraqon-labs-unveils-anti-drone-ai-optical-radar-1001565570"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "im-cannabis",
+      "name": "IM Cannabis Corp.",
+      "country": "CA",
+      "origin": "Canada / Israel",
+      "category": "Industrial Suppliers",
+      "ownership": "Not independently verified",
+      "summary": "Public company with Israeli operations pursuing diversification into defense technology; SDI transaction conditional.",
+      "website": "https://investors.imcannabis.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://investors.imcannabis.com/news-events/press-releases/detail/232/im-cannabis-announces-sdi-advances-into-formal-defense"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "space-defense-innovations",
+      "name": "Space Defense Innovations",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Drones",
+      "ownership": "Not independently verified",
+      "summary": "Polish unmanned aviation business named in proposed IM Cannabis acquisition.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://investors.imcannabis.com/news-events/press-releases/detail/232/im-cannabis-announces-sdi-advances-into-formal-defense"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "asio",
+      "name": "ASIO",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drone Components & Propulsion",
+      "ownership": "Not independently verified",
+      "summary": "Israeli unmanned technology and component developer; publicly reported commercial relationship with Anduril.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.calcalistech.com/ctechnews/article/tzzlm6q6m"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "litevision",
+      "name": "LiteVision",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Industrial Suppliers",
+      "ownership": "Not independently verified",
+      "summary": "Israeli camera-system startup for unmanned aviation; commercial interest reported, no agreement established.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.calcalistech.com/ctechnews/article/tzzlm6q6m"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "quantum-tencore-industries",
+      "name": "Quantum Tencore Industries",
+      "country": "DE",
+      "origin": "Germany / Ukraine",
+      "category": "Ground Robotics",
+      "ownership": "Not independently verified",
+      "summary": "German joint venture of Quantum Systems and TENCORE, active in ground robotics manufacturing.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://quantum-systems.com/news/termit-unmanned-ground-vehicles-germany/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "tencore",
+      "name": "TENCORE",
+      "country": "UA",
+      "origin": "Ukraine",
+      "category": "Ground Robotics",
+      "ownership": "Not independently verified",
+      "summary": "Ukrainian ground robotics developer and joint venture partner of Quantum Systems.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://quantum-systems.com/news/termit-unmanned-ground-vehicles-germany/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "inleap-photonics",
+      "name": "INLEAP Photonics",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Counter-Drones",
+      "ownership": "Not independently verified",
+      "summary": "Hanover-based photonics startup; industrial partnership with STARK.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://stark-defence.com/en/news/stark-and-inleap-photonics-announce-strategic-partnership-for-laser-based-c-uas"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "maresco",
+      "name": "MARESCO",
+      "country": "GR",
+      "origin": "Greece",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Not independently verified",
+      "summary": "Greek developer of autonomous underwater technology showcased at EURONAVAL.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.navalnews.com/naval-news/2026/12/maresco-unveils-mar-01-greeces-first-domestically-developed-auv"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "24-industries",
+      "name": "24 Industries",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Drones",
+      "ownership": "Not independently verified",
+      "summary": "European unmanned aviation and training company with German operations.",
+      "website": "https://www.twentyfour.industries/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.twentyfour.industries/news/bundeswehr-awards-program-of-record-to-24-industries"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "dominion-dynamics",
+      "name": "Dominion Dynamics",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Maritime Unmanned Systems",
+      "ownership": "Not independently verified",
+      "summary": "Canadian autonomy technology company leading a domestic maritime robotics development consortium.",
+      "website": "https://www.ddc2.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2026/12/mine-countermeasures-uncrewed-surface-vehicle-contract-marks-milestone-for-borealis.html"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "abco-industries",
+      "name": "ABCO Industries",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Industrial Suppliers",
+      "ownership": "Not independently verified",
+      "summary": "Canadian engineering and manufacturing firm participating in a maritime robotics development consortium.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2026/12/mine-countermeasures-uncrewed-surface-vehicle-contract-marks-milestone-for-borealis.html"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "osi-maritime-systems",
+      "name": "OSI Maritime Systems",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Navigation & Communications",
+      "ownership": "Not independently verified",
+      "summary": "Canadian maritime navigation and systems company participating in a domestic research and development consortium.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2026/12/mine-countermeasures-uncrewed-surface-vehicle-contract-marks-milestone-for-borealis.html"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "kongsberg-canada",
+      "name": "Kongsberg Canada",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Industrial Suppliers",
+      "ownership": "Not independently verified",
+      "summary": "Canadian operations of the Norwegian Kongsberg group; maritime systems consortium participant.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2026/12/mine-countermeasures-uncrewed-surface-vehicle-contract-marks-milestone-for-borealis.html"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ],
+      "parentCompanyId": "kongsberg"
+    },
+    {
+      "id": "warbirds",
+      "name": "Warbirds",
+      "country": "UA",
+      "origin": "Ukraine",
+      "category": "Drones",
+      "ownership": "Not independently verified",
+      "summary": "Ukrainian unmanned aviation manufacturer; reported a serial-production milestone.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://militarnyi.com/uk/news/warbirds-serijne-vyrobnytstvo-droniv-trx/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "military-equipment-denmark",
+      "name": "Military Equipment Denmark",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Industrial Suppliers",
+      "ownership": "Not independently verified",
+      "summary": "Danish systems integration company mentioned in specialist reporting on airspace security.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.unmannedairspace.info/counter-uas-systems-and-policies/denmark-deploys-origins-blaze-interceptor-on-mobile-counter-drone-vehicles/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "swarm-aero",
+      "name": "Swarm Aero",
+      "country": "US",
+      "origin": "United States",
+      "category": "Command & Control",
+      "ownership": "Not independently verified",
+      "summary": "US developer of autonomy and command-and-control software for uncrewed systems.",
+      "website": "https://www.swarm.aero/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.swarm.aero/news-release/swarm-aero-awarded-40-million-u-s-navy-production-contract-for-service-wide-implementation-of-legion-its-command-and-control-software"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "textron-systems",
+      "name": "Textron Systems",
+      "country": "US",
+      "origin": "United States",
+      "category": "Drones",
+      "ownership": "Not independently verified",
+      "summary": "US aerospace and defense technology business, part of Textron Inc.",
+      "website": "https://www.textronsystems.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.textronsystems.com/our-company/news-events/articles"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ],
+      "parentCompanyId": "textron"
+    },
+    {
+      "id": "textron",
+      "name": "Textron Inc.",
+      "country": "US",
+      "origin": "United States",
+      "category": "Industrial Suppliers",
+      "ownership": "Not independently verified",
+      "summary": "Public industrial group with aerospace and defense businesses, including Textron Systems.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://investor.textron.com/news-releases/news-details/2026/Textron-Systems-Awarded-31M-In-Uncrewed-Aircraft-System-UAS-Contracts-Supporting-Maritime-Operations-Aboard-Four-U-S--Navy-Ships-2026-khESM2kOlN/default.aspx"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "noctis",
+      "name": "NOCTIS",
+      "country": "UA",
+      "origin": "Ukraine",
+      "category": "Counter-Drones",
+      "ownership": "Not independently verified",
+      "summary": "Ukrainian defense technology developer with announced exploratory cooperation with Saab and industrial support from Vyriy.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.saab.com/newsroom/press-releases/2026/saab-and-noctis-collaborate-to-explore-counter-uas-opportunities"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "mits-capital",
+      "name": "MITS Capital",
+      "country": "US",
+      "origin": "United States / Ukraine",
+      "category": "Venture Capital",
+      "ownership": "Not independently verified",
+      "summary": "US-Ukrainian defense technology investment and accelerator organization.",
+      "website": "https://mits.capital/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://dealroom.co/news/180374-mits-capital-puts-2-7m-into-five-ukrainian-defence-startups/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "dronemate-ai",
+      "name": "DroneMate AI",
+      "country": "UA",
+      "origin": "Ukraine",
+      "category": "Drone Components & Propulsion",
+      "ownership": "Not independently verified",
+      "summary": "Ukrainian embedded computing startup for drones and robotics.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://dealroom.co/news/180374-mits-capital-puts-2-7m-into-five-ukrainian-defence-startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "dwarf-engineering",
+      "name": "Dwarf Engineering",
+      "country": "UA",
+      "origin": "Ukraine",
+      "category": "Command & Control",
+      "ownership": "Not independently verified",
+      "summary": "Ukrainian autonomous systems software developer.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://dealroom.co/news/180374-mits-capital-puts-2-7m-into-five-ukrainian-defence-startups/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "dropla-tech",
+      "name": "Dropla Tech",
+      "country": "DK",
+      "origin": "Denmark / Ukraine",
+      "category": "Ground Robotics",
+      "ownership": "Not independently verified",
+      "summary": "Danish-Ukrainian ground robotics and humanitarian demining technology developer.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://mits.capital/news/mits-capital-announces-an-investment-in-dropla-tech-a-danish-ukrainian-developer-of-nato-codified-edge-ai-explosive-threat-detection-systems-and-unmanned-ground-vehicles/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "pai-defence",
+      "name": "Pai Defence",
+      "country": "GB",
+      "origin": "United Kingdom / Ukraine",
+      "category": "Airspace Management",
+      "ownership": "Not independently verified",
+      "summary": "British-Ukrainian drone detection startup exploring international and civilian markets.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://ain.ua/2026/12/05/ukrayina-dosi-maje-nizku-obiznanist-pro-letalnu-zbroiu-1-na-fronti-interviu-z-pai-defence-shho-zalucila-5-mln-na-svoyi-radiosistemi-viiavlennia-droniv/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "stellarion",
+      "name": "Stellarion",
+      "country": "UA",
+      "origin": "Ukraine",
+      "category": "Drones",
+      "ownership": "Not independently verified",
+      "summary": "Ukrainian unmanned aviation manufacturer; reported workforce expansion in a company interview.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://dev.ua/news/stellarion-drones"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "valor-equity-partners",
+      "name": "Valor Equity Partners",
+      "country": "US",
+      "origin": "United States",
+      "category": "Venture Capital",
+      "ownership": "Not independently verified",
+      "summary": "Investment firm identified as lead investor in Auterion financing.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://auterion.com/auterion-raises-150-million-series-c-led-by-valor-equity-partners/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "grove-ventures",
+      "name": "Grove Ventures",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Venture Capital",
+      "ownership": "Not independently verified",
+      "summary": "Israeli technology investor identified as lead investor in Oraqon Labs.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://en.globes.co.il/en/article-oraqon-labs-unveils-anti-drone-ai-optical-radar-1001565570"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "kinetica",
+      "name": "Kinetica",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Venture Capital",
+      "ownership": "Not independently verified",
+      "summary": "Investment firm identified as lead investor in Esh-Tech Systems financing.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://finder.startupnationcentral.org/company_page/esh-tech-systems"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "cyviation",
+      "name": "CYVIATION",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "UAS Cybersecurity",
+      "ownership": "Not independently verified",
+      "summary": "Aviation cybersecurity technology company; publishes drone software security research.",
+      "website": "https://cyviation.aero/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://cyviation.aero/press-release-critical-security-flaw/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "bagira-systems",
+      "name": "Bagira Systems",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Military Training & Simulation",
+      "ownership": "Not independently verified",
+      "summary": "Israeli simulation and training company with a Modi’in presence.",
+      "website": "https://www.bagirasys.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.bagirasys.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "flyxforce",
+      "name": "FlyXForce",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Military Training & Simulation",
+      "ownership": "Not independently verified",
+      "summary": "Israeli unmanned aviation training and validation company.",
+      "website": "https://flyxforce.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://flyxforce.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "ariel-photonics",
+      "name": "ARIEL Photonics",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Industrial Suppliers",
+      "ownership": "Not independently verified",
+      "summary": "Israeli photonics and electro-optical technology supplier.",
+      "website": "https://www.arielphotonics.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.arielphotonics.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "g-ray",
+      "name": "G-ray",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Counter-Drones",
+      "ownership": "Not independently verified",
+      "summary": "Israeli electromagnetic technology company; directory-listed, current operations require confirmation.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://finder.startupnationcentral.org/company_page/g-ray"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "nando-drones",
+      "name": "Nando Drones",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Drones",
+      "ownership": "Not independently verified",
+      "summary": "Israeli autonomous aviation and security technology company; precise headquarters unconfirmed.",
+      "website": "https://www.nando-drone.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.nando-drone.com/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "european-defence-agency",
+      "name": "European Defence Agency",
+      "country": "BE",
+      "origin": "European Union · Brussels",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "European Union agency for defense cooperation and research; headquartered in Brussels.",
+      "website": "https://eda.europa.eu/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.unmannedairspace.info/civilmilitary-integration/eda-completes-military-drone-trials-for-integration-into-european-civil-airspace/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "ncsist",
+      "name": "National Chung-Shan Institute of Science and Technology (NCSIST)",
+      "country": "TW",
+      "origin": "Taiwan",
+      "category": "Research Institutions",
+      "ownership": "Not independently verified",
+      "summary": "Taiwanese national defense research and development institution.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://def.ltn.com.tw/article/breakingnews/5668930"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "industrial-technology-research-institute",
+      "name": "Industrial Technology Research Institute (ITRI)",
+      "country": "TW",
+      "origin": "Taiwan",
+      "category": "Research Institutions",
+      "ownership": "Not independently verified",
+      "summary": "Taiwanese applied research institute; publishes drone industry analysis.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://focustaiwan.tw/sci-tech/202612080018"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "taiwan-industrial-development-administration",
+      "name": "Industrial Development Administration, Ministry of Economic Affairs",
+      "country": "TW",
+      "origin": "Taiwan",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "Taiwanese government industrial development agency; administers industry certification initiatives.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://pcc.mlwmlw.org/tender/%E7%B6%93%E6%BF%9F%E9%83%A8%E7%94%A2%E6%A5%AD%E7%99%BC%E5%B1%95%E7%BD%B2/115121115"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "israel-innovation-authority",
+      "name": "Israel Innovation Authority",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Public Investment Institutions",
+      "ownership": "Not independently verified",
+      "summary": "Israeli government innovation funding and support organization.",
+      "website": "https://innovationisrael.org.il/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://innovationisrael.org.il/en/importWinner/516811775/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "canada-borealis",
+      "name": "BOREALIS (Canada)",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Research Institutions",
+      "ownership": "Not independently verified",
+      "summary": "Canadian Bureau of Research, Engineering and Advanced Leadership in Innovation and Science.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2026/12/mine-countermeasures-uncrewed-surface-vehicle-contract-marks-milestone-for-borealis.html"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "brave1",
+      "name": "Brave1",
+      "country": "UA",
+      "origin": "Ukraine",
+      "category": "Public Investment Institutions",
+      "ownership": "Not independently verified",
+      "summary": "Ukrainian defense technology innovation ecosystem.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://mod.gov.ua/news/syly-oborony-zneshkodyly-ponad-500-000-vorozhykh-bpla-z-pochatku-roku"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "israel-ministry-of-defense",
+      "name": "Israel Ministry of Defense",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "Israeli government ministry responsible for defense policy and procurement.",
+      "website": "https://www.mod.gov.il/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.calcalistech.com/ctechnews/article/jqyg11bu5"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "ukraine-ministry-of-defense",
+      "name": "Ukraine Ministry of Defense",
+      "country": "UA",
+      "origin": "Ukraine",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "Ukrainian government ministry responsible for defense policy and procurement.",
+      "website": "https://mod.gov.ua/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://mod.gov.ua/news/syly-oborony-zneshkodyly-ponad-500-000-vorozhykh-bpla-z-pochatku-roku"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "bundeswehr",
+      "name": "Bundeswehr",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "German armed forces.",
+      "website": "https://www.bundeswehr.de/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.bundeswehr.de/de/organisation/heer/aktuelles/lueneburg-aufbau-flugabwehr-6180470"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "canada-national-defence",
+      "name": "Department of National Defence (Canada)",
+      "country": "CA",
+      "origin": "Canada",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "Canadian federal defense department.",
+      "website": "https://www.canada.ca/en/department-national-defence.html",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.canada.ca/en/department-national-defence/maple-leaf/defence/2026/12/mine-countermeasures-uncrewed-surface-vehicle-contract-marks-milestone-for-borealis.html"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "taiwan-ministry-of-national-defense",
+      "name": "Taiwan Ministry of National Defense",
+      "country": "TW",
+      "origin": "Taiwan",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "Taiwanese defense ministry.",
+      "website": "https://www.mnd.gov.tw/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.mnd.gov.tw/publication/88430"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "taiwan-china-university-of-science-and-technology",
+      "name": "China University of Science and Technology (Taiwan)",
+      "country": "TW",
+      "origin": "Taiwan",
+      "category": "Research Institutions",
+      "ownership": "Not independently verified",
+      "summary": "Taiwanese university identified in public UAV equipment procurement records.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://bidding.tw/tender/54037336"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "taiwan-forest-nature-conservation-agency",
+      "name": "Forestry and Nature Conservation Agency (Taiwan)",
+      "country": "TW",
+      "origin": "Taiwan",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "Taiwanese public agency responsible for forestry and nature conservation, including aerial survey activities.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://acebidx.com/zh-TW/docs/tender/id/a15bfc14-3d3c-4972-a7a4-6262a981c48c"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "dset-taiwan",
+      "name": "Research Institute for Democracy, Society and Emerging Technology (DSET)",
+      "country": "TW",
+      "origin": "Taiwan",
+      "category": "Research Institutions",
+      "ownership": "Not independently verified",
+      "summary": "Taiwanese research institute publishing drone industrial policy research.",
+      "website": "https://dset.tw/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://dset.tw/en/media-report-en/000489-2-2/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "nato",
+      "name": "NATO",
+      "country": "BE",
+      "origin": "International · Brussels",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "International defense alliance headquartered in Brussels; public policy and cooperation organization.",
+      "website": "https://www.nato.int/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.nato.int/en/news-and-events/articles/news/2026/12/09/nato-and-gulf-partners-boost-cooperation-against-drones"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "poland-ministry-national-defence",
+      "name": "Poland Ministry of National Defence",
+      "country": "PL",
+      "origin": "Poland",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "Polish government ministry responsible for defense policy and procurement.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.arx-robotics.com/article/arx-robotics-secures-ugv-procurement-contract-with-polish-ministry-of-defence"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "us-navy",
+      "name": "United States Navy",
+      "country": "US",
+      "origin": "United States",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "United States naval service.",
+      "website": "https://www.navy.mil/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.swarm.aero/news-release/swarm-aero-awarded-40-million-u-s-navy-production-contract-for-service-wide-implementation-of-legion-its-command-and-control-software"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "european-commission",
+      "name": "European Commission",
+      "country": "BE",
+      "origin": "European Union · Brussels",
+      "category": "Government & Public Organizations",
+      "ownership": "Not independently verified",
+      "summary": "Executive institution of the European Union, headquartered in Brussels.",
+      "website": "https://commission.europa.eu/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "taitra",
+      "name": "Taiwan External Trade Development Council (TAITRA)",
+      "country": "TW",
+      "origin": "Taiwan",
+      "category": "Industry Associations",
+      "ownership": "Not independently verified",
+      "summary": "Taiwanese trade promotion organization; publishes supply-chain and market research.",
+      "website": "https://www.taitra.org.tw/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "sources": [
+        [
+          "Research source",
+          "https://www.taitra.org.tw/News_Content.aspx?n=104&s=211671"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
       ]
     }
   ],
