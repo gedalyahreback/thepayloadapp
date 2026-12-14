@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 51,
+  "revision": 52,
   "companies": [
     {
       "id": "d-fend",
@@ -6901,20 +6901,81 @@
       "id": "percepto",
       "name": "Percepto",
       "country": "IL",
-      "origin": "Israel",
+      "origin": "Israel · 2014",
       "category": "Drones",
-      "ownership": "Unknown",
-      "summary": "Industrial aerial inspection",
+      "ownership": "Private",
+      "summary": "Develops autonomous industrial inspection and monitoring technology, combining drone-in-a-box systems, mission-management software and AI-based infrastructure inspection. Its Axion platform also analyzes data from third-party sensors and drones.",
       "website": "https://percepto.com/",
-      "logo": "",
-      "offices": [],
-      "products": [],
-      "funding": null,
-      "employees": null,
-      "investors": [],
-      "founders": [],
-      "customers": [],
-      "coverage": "Directory-listed; primary website, ownership and LinkedIn verification pending. Adjacent suppliers require direct UAV relevance review.",
+      "logo": "https://thepayload.app/tracker/logos/percepto.webp",
+      "offices": [
+        [
+          "Israel headquarters",
+          "IL",
+          "Modi’in, Israel",
+          "38 Sderot Dam HaMaccabim, 7178604"
+        ]
+      ],
+      "products": [
+        [
+          "Axion",
+          "Hardware-agnostic infrastructure inspection AI platform",
+          "Command & Intelligence Software",
+          "Software",
+          "https://percepto.com/axion/"
+        ],
+        [
+          "AIM",
+          "Autonomous inspection and mission management",
+          "Command & Intelligence Software",
+          "Software",
+          "https://percepto.com/45-million-series-b-and-launch-of-aim-platform/"
+        ],
+        [
+          "Ranger",
+          "Autonomous industrial inspection drone",
+          "Air Vehicles",
+          "Hardware",
+          "https://percepto.com/percepto-launches-hardware-agnostic-axion-platform-bringing-physical-ai-to-mission-critical-operations/"
+        ],
+        [
+          "Harbor",
+          "Autonomous docking station",
+          "Drone Support Equipment",
+          "Hardware",
+          "https://percepto.com/percepto-launches-hardware-agnostic-axion-platform-bringing-physical-ai-to-mission-critical-operations/"
+        ],
+        [
+          "Air Max",
+          "Historically marketed industrial inspection drone",
+          "Air Vehicles",
+          "Hardware",
+          "https://finder.startupnationcentral.org/company_page/percepto"
+        ]
+      ],
+      "funding": "More than US$120M cumulative funding reported June 2023; US$67M combined Series C equity and debt. Finder historical total US$122.5M.",
+      "employees": "51–200 · Finder historical profile, updated August 2023; current count unverified",
+      "investors": [
+        "Koch Disruptive Technologies",
+        "Zimmer Partners",
+        "U.S. Venture Partners",
+        "Delek US Holdings",
+        "Atento Capital",
+        "Spider Capital",
+        "Arkin Holdings"
+      ],
+      "founders": [
+        "Dor Abuhasira",
+        "Ariel Avitan",
+        "Sagi Blonder",
+        "Raviv Raz"
+      ],
+      "customers": [
+        "Florida Power & Light",
+        "Chevron (inspection evaluation)",
+        "Enel",
+        "Verizon"
+      ],
+      "coverage": "Company website and historical funding announcements; public R&D/headquarters address verified. Current workforce, customer contract values and current availability of legacy hardware not independently verified.",
       "sources": [
         [
           "Industry directory",
@@ -6923,8 +6984,96 @@
         [
           "Company website",
           "https://percepto.com/"
+        ],
+        [
+          "Company contact and Modi’in address",
+          "https://percepto.com/contact/"
+        ],
+        [
+          "Company overview",
+          "https://percepto.com/about/"
+        ],
+        [
+          "Founders and historical financial data",
+          "https://finder.startupnationcentral.org/company_page/percepto"
+        ],
+        [
+          "Series C and total funding",
+          "https://percepto.com/percepto-raises-67m-series-c-receives-faa-waiver-ushering-in-new-era-of-autonomous-drone-inspections-at-industrial-sites/"
+        ],
+        [
+          "Series B and AIM",
+          "https://percepto.com/45-million-series-b-and-launch-of-aim-platform/"
+        ],
+        [
+          "Axion, Ranger and Harbor announcement",
+          "https://percepto.com/percepto-launches-hardware-agnostic-axion-platform-bringing-physical-ai-to-mission-critical-operations/"
+        ],
+        [
+          "Axion product",
+          "https://percepto.com/axion/"
+        ],
+        [
+          "Company LinkedIn",
+          "https://www.linkedin.com/company/perceptoautonomousdrones"
+        ],
+        [
+          "Florida Power & Light and customer examples",
+          "https://percepto.com/percepto-launches-first-smart-home-for-boston-dynamics-spot-at-florida-power-light/"
         ]
-      ]
+      ],
+      "linkedin": "https://www.linkedin.com/company/perceptoautonomousdrones",
+      "logoBackground": "#ffffff",
+      "logoStatus": "User-supplied logo; web asset committed, live rendering not yet tested.",
+      "employeeSource": "https://finder.startupnationcentral.org/company_page/percepto",
+      "contact": {
+        "email": "pr@percepto.com",
+        "url": "https://percepto.com/contact/"
+      },
+      "events": [
+        {
+          "date": "2019-05",
+          "title": "US$15M Series A reported",
+          "url": "https://finder.startupnationcentral.org/company_page/percepto"
+        },
+        {
+          "date": "2020-11-24",
+          "title": "US$45M Series B and AIM launch",
+          "url": "https://percepto.com/45-million-series-b-and-launch-of-aim-platform/"
+        },
+        {
+          "date": "2022-11",
+          "title": "Nationwide FAA remote operation waiver reported",
+          "url": "https://finder.startupnationcentral.org/company_page/percepto"
+        },
+        {
+          "date": "2023-06-12",
+          "title": "US$67M combined Series C equity and debt",
+          "url": "https://percepto.com/percepto-raises-67m-series-c-receives-faa-waiver-ushering-in-new-era-of-autonomous-drone-inspections-at-industrial-sites/"
+        },
+        {
+          "date": "2026-11",
+          "title": "Hardware-agnostic Axion platform launched",
+          "url": "https://percepto.com/percepto-launches-hardware-agnostic-axion-platform-bringing-physical-ai-to-mission-critical-operations/"
+        }
+      ],
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "verified against company contact page and Finder",
+          "branding": "user-supplied logo",
+          "leadership": "historical founders verified; current roles not independently checked",
+          "capital": "historical company funding announcements; current total not verified",
+          "workforce": "historical Finder range",
+          "offerings": "company announcements and product page",
+          "relationships": "publicly reported customer relationships; no contract values inferred",
+          "certifications": "FAA waiver referenced; regulatory terms not audited",
+          "liveUI": "not tested"
+        }
+      },
+      "relationshipLinks": []
     },
     {
       "id": "neuronic-systems",
