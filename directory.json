@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 37,
+  "revision": 38,
   "companies": [
     {
       "id": "d-fend",
@@ -74929,30 +74929,41 @@
       "products": [
         [
           "ROC VTOL UAS",
-          "Flagship proprietary unmanned aircraft marketed for civilian and defense aviation",
+          "Proprietary unmanned aircraft for civilian and military aviation markets",
           "Air Vehicles",
-          "Hardware"
+          "Hardware",
+          "https://www.attis-aviation.com/about"
         ],
         [
           "UAS engineering and development",
-          "Engineering services for unmanned aviation projects",
+          "Engineering and flight-testing services",
           "Air Vehicles",
-          "Services"
+          "Service",
+          "https://www.attis-aviation.com/uas-development"
         ],
         [
-          "Flight testing and certification assistance",
-          "Aviation testing and certification support",
+          "Certification assistance",
+          "Regulatory certification support",
           "Air Vehicles",
-          "Services"
+          "Service",
+          "https://www.attis-aviation.com/uas-certification"
         ],
         [
-          "Pilot training and operational services",
-          "Unmanned aviation training and operations",
+          "Pilot training",
+          "Pilot training services",
           "Air Vehicles",
-          "Services"
+          "Service",
+          "https://www.attis-aviation.com/uas-pilots-training"
+        ],
+        [
+          "Operational services",
+          "Unmanned aviation operations",
+          "Air Vehicles",
+          "Service",
+          "https://www.attis-aviation.com/about"
         ]
       ],
-      "funding": "US$1.1M reported pre-seed, January 2022 (Startup Nation Central); seed fundraising reported November 2025; closing and subsequent rounds unverified.",
+      "funding": "US$1.1M reported January 2022 (Finder: pre-seed; PitchBook: seed). November 2025 seed fundraising sought; no close verified.",
       "employees": "9 reported November 2025; current headcount unverified",
       "investors": [],
       "founders": [
@@ -74962,23 +74973,55 @@
         "Mark Koltun"
       ],
       "customers": [],
-      "coverage": "Research profile · 2026-12-14. November 2021 founding; January 2022 reported pre-seed; June 2024 Globes product-development coverage; July 2024 reported addition of adviser Brig. Gen. (res.) Neri Horoviz; November 2025 public ROC unveiling and reported ConceptX European manufacturing memorandum of understanding (not a confirmed production contract); 2026 reported continued testing and UVID participation. Attis Investments Ltd. is a reported corporate affiliate, not a confirmed round investor. Israel Innovation Authority support/recipient listing is distinct from equity investment. Private investor names and named customers remain unverified. Editorial questions: services versus proprietary product revenue; ConceptX agreement progress; seed round status; ownership structure; commercial maturity; current headcount; future product portfolio; commercial differentiation. Earlier milestones and funding figures require direct article-level source reconciliation before editorial publication.",
+      "coverage": "Research profile · 2026-12-14. See dated sources below. Attis Investments Group affiliation reported; equity ownership and private investor identities unverified. ConceptX manufacturing partnership is described on the company website; commercial production status unverified. Israel Innovation Authority support is not assumed to be equity. Named customers and subsequent funding closes unverified.",
       "sources": [
         [
-          "Official company website and product/service information",
-          "https://www.attis-aviation.com/"
+          "November 2021 — founding",
+          "https://finder.startupnationcentral.org/company_page/attis-aviation"
         ],
         [
-          "Company LinkedIn",
-          "https://www.linkedin.com/company/attis-aviation/"
+          "January 2022 — $1.1M pre-seed (reported)",
+          "https://finder.startupnationcentral.org/company_page/attis-aviation?section=news"
         ],
         [
-          "Israel Innovation Authority company record (registry identifier)",
+          "June 6, 2024 — Globes product coverage",
+          "https://en.globes.co.il/en/article-attis-aviation-develops-unique-vertical-take-off-drone-1001480862"
+        ],
+        [
+          "July 14, 2024 — Neri Horoviz appointment",
+          "https://www.ice.co.il/positions/news/article/1020596"
+        ],
+        [
+          "November 2, 2025 — seed fundraising sought; not a closed round",
+          "https://www.calcalistech.com/ctechnews/article/b1pktwwj11x"
+        ],
+        [
+          "November 2025 — ROC exhibition",
+          "https://www.linkedin.com/posts/attis-aviation_attisaviation-roc-vtol-activity-7399793924447395840-id7X"
+        ],
+        [
+          "ConceptX manufacturing partnership — company confirmation",
+          "https://www.attis-aviation.com/uas-development"
+        ],
+        [
+          "2026 — UVID exhibitor",
+          "https://www.uvidtech.com/he/sponsors"
+        ],
+        [
+          "2026 — company flight-testing updates",
+          "https://il.linkedin.com/company/attis-aviation"
+        ],
+        [
+          "Israel Innovation Authority — recipient record",
           "https://innovationisrael.org.il/en/importWinner/516477643/"
         ],
         [
-          "Startup Nation Central company directory (funding research lead)",
-          "https://finder.startupnationcentral.org/"
+          "Official company profile",
+          "https://www.attis-aviation.com/about"
+        ],
+        [
+          "January 2022 round — PitchBook labels it seed rather than pre-seed",
+          "https://pitchbook.com/profiles/company/1158443-74"
         ]
       ],
       "tags": [
@@ -74986,6 +75029,43 @@
         "Israel",
         "Dual-use",
         "Research reconciliation"
+      ],
+      "events": [
+        {
+          "date": "2021-11",
+          "title": "Company founded",
+          "url": "https://finder.startupnationcentral.org/company_page/attis-aviation"
+        },
+        {
+          "date": "2022-01",
+          "title": "Reported $1.1M funding round (Finder: pre-seed; PitchBook: seed)",
+          "url": "https://finder.startupnationcentral.org/company_page/attis-aviation?section=news"
+        },
+        {
+          "date": "2024-06-06",
+          "title": "Globes reports aircraft development",
+          "url": "https://en.globes.co.il/en/article-attis-aviation-develops-unique-vertical-take-off-drone-1001480862"
+        },
+        {
+          "date": "2024-07-14",
+          "title": "Neri Horoviz appointed adviser",
+          "url": "https://www.ice.co.il/positions/news/article/1020596"
+        },
+        {
+          "date": "2025-11-02",
+          "title": "Seed funding sought; no closing confirmed",
+          "url": "https://www.calcalistech.com/ctechnews/article/b1pktwwj11x"
+        },
+        {
+          "date": "2025-11",
+          "title": "ROC exhibited at UVID",
+          "url": "https://www.linkedin.com/posts/attis-aviation_attisaviation-roc-vtol-activity-7399793924447395840-id7X"
+        },
+        {
+          "date": "2026",
+          "title": "UVID exhibitor listing",
+          "url": "https://www.uvidtech.com/he/sponsors"
+        }
       ]
     }
   ],
