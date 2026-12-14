@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 45,
+  "revision": 46,
   "companies": [
     {
       "id": "d-fend",
@@ -363,7 +363,7 @@
           "url": "https://www.ynetnews.com/tech-and-digital/article/bjkpkuf8we"
         }
       ],
-      "logoSource": "https://pulse2.com/xtend-human-guided-autonomous-machine-systems-company-closes-40-million/",
+      "logoSource": "https://www.uvidtech.com/",
       "investorDetails": [
         {
           "name": "Chartered Group",
@@ -384,7 +384,7 @@
         "status": "partial",
         "checks": {
           "identity": "recorded",
-          "branding": "Published logo visually identified; current branding and live load pending",
+          "branding": "XTEND Defense branded exhibitor logo; parent corporate wordmark and live loading pending verification",
           "leadership": "roles recorded; current status requires review",
           "capital": "events recorded; full round reconciliation pending",
           "workforce": "source recorded",
@@ -394,8 +394,9 @@
           "liveUI": "not tested"
         }
       },
-      "logo": "https://cdn.pulse2.com/cdn/2024/05/XTEND-Logo.jpeg",
-      "logoStatus": "Published logo visually identified; current branding and live load pending"
+      "logo": "https://www.uvidtech.com/sites/uvid2020/files/2024-10/Xtend1.png",
+      "logoStatus": "XTEND Defense branded exhibitor logo; parent corporate wordmark and live loading pending verification",
+      "logoBackground": "#ffffff"
     },
     {
       "id": "axon-vision",
