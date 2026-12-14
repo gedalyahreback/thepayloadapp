@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 47,
+  "revision": 48,
   "companies": [
     {
       "id": "d-fend",
@@ -75890,6 +75890,98 @@
           "type": "Group membership (company-reported)",
           "url": "https://www.attis-aviation.com/about-2"
         }
+      ],
+      "organizationLinks": [
+        {
+          "id": "elbit",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "israel-ministry-of-defense",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "iai",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "aeronous-solutions",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "rafael",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "aeronautics",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "bird-aerosystems",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "air-vev",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "down-wind",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "gadfin",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "blue-white-robotics",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "lowental-hybrid",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "smart-drones-services",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "aerotor",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "top-i-vision",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "vuav",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "seetree",
+          "role": "customerOrPartner",
+          "url": "https://www.attis-aviation.com/"
+        },
+        {
+          "id": "conceptx",
+          "role": "manufacturingPartner",
+          "url": "https://www.attis-aviation.com/uas-development"
+        }
       ]
     },
     {
@@ -76021,6 +76113,266 @@
           "https://www.secretservice.gov/"
         ]
       ]
+    },
+    {
+      "id": "bird-aerosystems",
+      "name": "BIRD Aerosystems",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Aerospace",
+      "ownership": "Unclassified",
+      "summary": "Attis Aviation lists BIRD Aerosystems among its customers and partners without specifying the role.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Company-reported relationship",
+      "sources": [
+        [
+          "Attis Aviation — Customers & Partners",
+          "https://www.attis-aviation.com/"
+        ]
+      ],
+      "tags": []
+    },
+    {
+      "id": "down-wind",
+      "name": "Down Wind",
+      "country": "",
+      "origin": "",
+      "category": "Aviation services",
+      "ownership": "Unclassified",
+      "summary": "Attis Aviation lists Down Wind among its customers and partners without specifying the role.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Company-reported relationship",
+      "sources": [
+        [
+          "Attis Aviation — Customers & Partners",
+          "https://www.attis-aviation.com/"
+        ]
+      ],
+      "tags": []
+    },
+    {
+      "id": "gadfin",
+      "name": "Gadfin",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Aerial logistics",
+      "ownership": "Unclassified",
+      "summary": "Attis Aviation lists Gadfin among its customers and partners without specifying the role.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Company-reported relationship",
+      "sources": [
+        [
+          "Attis Aviation — Customers & Partners",
+          "https://www.attis-aviation.com/"
+        ]
+      ],
+      "tags": []
+    },
+    {
+      "id": "blue-white-robotics",
+      "name": "Blue White Robotics",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Agricultural autonomy",
+      "ownership": "Unclassified",
+      "summary": "Attis Aviation lists Blue White Robotics among its customers and partners without specifying the role.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Company-reported relationship",
+      "sources": [
+        [
+          "Attis Aviation — Customers & Partners",
+          "https://www.attis-aviation.com/"
+        ]
+      ],
+      "tags": []
+    },
+    {
+      "id": "lowental-hybrid",
+      "name": "Lowental Hybrid",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Aviation technology",
+      "ownership": "Unclassified",
+      "summary": "Attis Aviation lists Lowental Hybrid among its customers and partners without specifying the role.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Company-reported relationship",
+      "sources": [
+        [
+          "Attis Aviation — Customers & Partners",
+          "https://www.attis-aviation.com/"
+        ]
+      ],
+      "tags": []
+    },
+    {
+      "id": "smart-drones-services",
+      "name": "Smart Drones Services",
+      "country": "",
+      "origin": "",
+      "category": "Drone services",
+      "ownership": "Unclassified",
+      "summary": "Attis Aviation lists Smart Drones Services among its customers and partners without specifying the role.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Company-reported relationship",
+      "sources": [
+        [
+          "Attis Aviation — Customers & Partners",
+          "https://www.attis-aviation.com/"
+        ]
+      ],
+      "tags": []
+    },
+    {
+      "id": "top-i-vision",
+      "name": "Top I Vision",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Aerospace",
+      "ownership": "Unclassified",
+      "summary": "Attis Aviation lists Top I Vision among its customers and partners without specifying the role.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Company-reported relationship",
+      "sources": [
+        [
+          "Attis Aviation — Customers & Partners",
+          "https://www.attis-aviation.com/"
+        ]
+      ],
+      "tags": []
+    },
+    {
+      "id": "vuav",
+      "name": "VUAV",
+      "country": "",
+      "origin": "",
+      "category": "Unclassified",
+      "ownership": "Unclassified",
+      "summary": "Attis Aviation lists VUAV among its customers and partners without specifying the role.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Company-reported relationship",
+      "sources": [
+        [
+          "Attis Aviation — Customers & Partners",
+          "https://www.attis-aviation.com/"
+        ]
+      ],
+      "tags": []
+    },
+    {
+      "id": "seetree",
+      "name": "SeeTree",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Agricultural intelligence",
+      "ownership": "Unclassified",
+      "summary": "Attis Aviation lists SeeTree among its customers and partners without specifying the role.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Company-reported relationship",
+      "sources": [
+        [
+          "Attis Aviation — Customers & Partners",
+          "https://www.attis-aviation.com/"
+        ]
+      ],
+      "tags": []
+    },
+    {
+      "id": "conceptx",
+      "name": "ConceptX",
+      "country": "BG",
+      "origin": "Bulgaria",
+      "category": "Aerospace manufacturing",
+      "ownership": "Unclassified",
+      "summary": "Attis Aviation identifies ConceptX as its manufacturing partner in Bulgaria.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Company-reported relationship",
+      "sources": [
+        [
+          "Attis Aviation — manufacturing partnership",
+          "https://www.attis-aviation.com/uas-development"
+        ]
+      ],
+      "tags": []
     }
   ],
   "marketResearchTiers": {
