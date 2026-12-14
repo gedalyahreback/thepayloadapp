@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 38,
+  "revision": 39,
   "companies": [
     {
       "id": "d-fend",
@@ -74915,7 +74915,7 @@
       "origin": "Caesarea, Israel · November 2021 · company registration no. 516477643",
       "category": "Drones",
       "ownership": "Privately held · Attis Investments Group affiliation reported; precise equity and parent relationship unverified",
-      "summary": "Israeli unmanned aviation company combining proprietary aircraft development with engineering, certification assistance, flight testing, training and operational services. Its flagship ROC VTOL aircraft marks an expansion from services into proprietary products. CEO Mark Koltun; chairman and CFO Yoram Soffer. Company reports Israeli civil air operator certification.",
+      "summary": "Israeli aerospace company founded in 2021 in Caesarea, developing proprietary unmanned aircraft and providing end-to-end UAS services for civilian, homeland security and defense markets. CEO Mark Koltun; chairman and CFO Yoram Soffer. Affiliated with Attis Investments Group; exact ownership remains unverified.",
       "website": "https://www.attis-aviation.com/",
       "logo": "",
       "offices": [
@@ -74929,38 +74929,38 @@
       "products": [
         [
           "ROC VTOL UAS",
-          "Proprietary unmanned aircraft for civilian and military aviation markets",
+          "Proprietary multi-mission unmanned aircraft for civilian and military airspace; runway-independent VTOL configuration.",
           "Air Vehicles",
           "Hardware",
-          "https://www.attis-aviation.com/about"
+          "https://www.roc-uas.com/"
         ],
         [
           "UAS engineering and development",
-          "Engineering and flight-testing services",
+          "System definition, engineering, manufacturing, integration and flight-testing services.",
           "Air Vehicles",
           "Service",
           "https://www.attis-aviation.com/uas-development"
         ],
         [
           "Certification assistance",
-          "Regulatory certification support",
+          "Regulatory certification and airworthiness support for manufacturers and operators.",
           "Air Vehicles",
           "Service",
           "https://www.attis-aviation.com/uas-certification"
         ],
         [
           "Pilot training",
-          "Pilot training services",
+          "Company-reported certified training across unmanned aircraft types and weight categories.",
           "Air Vehicles",
           "Service",
           "https://www.attis-aviation.com/uas-pilots-training"
         ],
         [
           "Operational services",
-          "Unmanned aviation operations",
+          "Commercial and government unmanned aviation operations and data delivery.",
           "Air Vehicles",
           "Service",
-          "https://www.attis-aviation.com/about"
+          "https://www.attis-aviation.com/uav-operation"
         ]
       ],
       "funding": "US$1.1M reported January 2022 (Finder: pre-seed; PitchBook: seed). November 2025 seed fundraising sought; no close verified.",
@@ -75022,6 +75022,22 @@
         [
           "January 2022 round — PitchBook labels it seed rather than pre-seed",
           "https://pitchbook.com/profiles/company/1158443-74"
+        ],
+        [
+          "Official ROC product website",
+          "https://www.roc-uas.com/"
+        ],
+        [
+          "ROC independent coverage",
+          "https://www.jpost.com/defense-and-tech/article-874454"
+        ],
+        [
+          "Air operator certificate",
+          "https://www.attis-aviation.com/air-operator-certificate"
+        ],
+        [
+          "Official company LinkedIn",
+          "https://www.linkedin.com/company/attis-aviation/"
         ]
       ],
       "tags": [
@@ -75066,7 +75082,113 @@
           "title": "UVID exhibitor listing",
           "url": "https://www.uvidtech.com/he/sponsors"
         }
-      ]
+      ],
+      "linkedin": "https://www.linkedin.com/company/attis-aviation/",
+      "markets": [
+        "Civilian aviation",
+        "Homeland security",
+        "Defense",
+        "Government agencies"
+      ],
+      "certifications": [
+        {
+          "name": "CAAI air operator certification",
+          "authority": "Civil Aviation Authority of Israel",
+          "status": "Company-reported; certificate published by company",
+          "url": "https://www.attis-aviation.com/air-operator-certificate"
+        },
+        {
+          "name": "CAAI UAS pilot training certification",
+          "authority": "Civil Aviation Authority of Israel",
+          "status": "Company-reported",
+          "url": "https://www.attis-aviation.com/uas-pilots-training"
+        }
+      ],
+      "contact": {
+        "email": "info@attis-aviation.com",
+        "url": "https://www.attis-aviation.com/"
+      },
+      "offeringDetails": {
+        "ROC VTOL UAS": {
+          "overview": "Multi-mission hybrid vertical takeoff and landing aircraft; manufacturer markets it to civilian and government users.",
+          "specifications": [
+            [
+              "Configuration",
+              "Hybrid VTOL"
+            ],
+            [
+              "Maximum takeoff weight",
+              "150 kg"
+            ],
+            [
+              "Maximum payload",
+              "40 kg"
+            ],
+            [
+              "Advertised endurance",
+              "Up to 20 hours (current manufacturer figure)"
+            ]
+          ],
+          "useCases": [
+            "Firefighting",
+            "Cargo and emergency logistics",
+            "Infrastructure inspection",
+            "Search and rescue",
+            "Government and security applications"
+          ],
+          "sources": [
+            [
+              "Official ROC product website",
+              "https://www.roc-uas.com/"
+            ],
+            [
+              "Independent product reporting, November 2025",
+              "https://www.jpost.com/defense-and-tech/article-874454"
+            ],
+            [
+              "Earlier product reporting, June 2024",
+              "https://en.globes.co.il/en/article-attis-aviation-develops-unique-vertical-take-off-drone-1001480862"
+            ]
+          ],
+          "notes": "Published figures are advertised maxima, not independently demonstrated simultaneous performance. Earlier reporting described endurance as over 20 hours."
+        },
+        "UAS engineering and development": {
+          "overview": "System definition, engineering, manufacturing, integration and flight-testing services.",
+          "sources": [
+            [
+              "Official service page",
+              "https://www.attis-aviation.com/uas-development"
+            ]
+          ]
+        },
+        "Certification assistance": {
+          "overview": "Regulatory certification and airworthiness support for manufacturers and operators.",
+          "sources": [
+            [
+              "Official service page",
+              "https://www.attis-aviation.com/uas-certification"
+            ]
+          ]
+        },
+        "Pilot training": {
+          "overview": "Company-reported certified training across unmanned aircraft types and weight categories.",
+          "sources": [
+            [
+              "Official service page",
+              "https://www.attis-aviation.com/uas-pilots-training"
+            ]
+          ]
+        },
+        "Operational services": {
+          "overview": "Commercial and government unmanned aviation operations and data delivery.",
+          "sources": [
+            [
+              "Official service page",
+              "https://www.attis-aviation.com/uav-operation"
+            ]
+          ]
+        }
+      }
     }
   ],
   "marketResearchTiers": {
