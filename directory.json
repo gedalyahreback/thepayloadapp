@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 52,
+  "revision": 53,
   "companies": [
     {
       "id": "d-fend",
@@ -7073,7 +7073,43 @@
           "liveUI": "not tested"
         }
       },
-      "relationshipLinks": []
+      "relationshipLinks": [
+        {
+          "field": "investors",
+          "label": "Koch Disruptive Technologies",
+          "targetId": "koch-disruptive-technologies"
+        },
+        {
+          "field": "investors",
+          "label": "Zimmer Partners",
+          "targetId": "zimmer-partners"
+        },
+        {
+          "field": "investors",
+          "label": "U.S. Venture Partners",
+          "targetId": "us-venture-partners"
+        },
+        {
+          "field": "investors",
+          "label": "Delek US Holdings",
+          "targetId": "delek-us-holdings"
+        },
+        {
+          "field": "investors",
+          "label": "Atento Capital",
+          "targetId": "atento-capital"
+        },
+        {
+          "field": "investors",
+          "label": "Spider Capital",
+          "targetId": "spider-capital"
+        },
+        {
+          "field": "investors",
+          "label": "Arkin Holdings",
+          "targetId": "arkin-holdings"
+        }
+      ]
     },
     {
       "id": "neuronic-systems",
@@ -77418,6 +77454,216 @@
         "Research reconciliation"
       ],
       "coverage": "Named investor in Wonder Robotics funding; full organization profile pending."
+    },
+    {
+      "id": "koch-disruptive-technologies",
+      "name": "Koch Disruptive Technologies",
+      "country": "US",
+      "origin": "US",
+      "organizationType": "Investment organization",
+      "category": "Venture Capital",
+      "ownership": "Ownership not independently verified",
+      "summary": "Technology investment arm of Koch.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Basic investor relationship profile; identity details and website pending independent review.",
+      "sources": [
+        [
+          "Percepto funding announcements",
+          "https://percepto.com/percepto-raises-67m-series-c-receives-faa-waiver-ushering-in-new-era-of-autonomous-drone-inspections-at-industrial-sites/"
+        ],
+        [
+          "Historical investor information",
+          "https://finder.startupnationcentral.org/company_page/percepto"
+        ]
+      ]
+    },
+    {
+      "id": "zimmer-partners",
+      "name": "Zimmer Partners",
+      "country": "US",
+      "origin": "US",
+      "organizationType": "Investment organization",
+      "category": "Investment Management",
+      "ownership": "Ownership not independently verified",
+      "summary": "Investment management firm.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Basic investor relationship profile; identity details and website pending independent review.",
+      "sources": [
+        [
+          "Percepto funding announcements",
+          "https://percepto.com/percepto-raises-67m-series-c-receives-faa-waiver-ushering-in-new-era-of-autonomous-drone-inspections-at-industrial-sites/"
+        ],
+        [
+          "Historical investor information",
+          "https://finder.startupnationcentral.org/company_page/percepto"
+        ]
+      ]
+    },
+    {
+      "id": "us-venture-partners",
+      "name": "U.S. Venture Partners",
+      "country": "US",
+      "origin": "US",
+      "organizationType": "Investment organization",
+      "category": "Venture Capital",
+      "ownership": "Ownership not independently verified",
+      "summary": "Venture capital firm.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Basic investor relationship profile; identity details and website pending independent review.",
+      "sources": [
+        [
+          "Percepto funding announcements",
+          "https://percepto.com/percepto-raises-67m-series-c-receives-faa-waiver-ushering-in-new-era-of-autonomous-drone-inspections-at-industrial-sites/"
+        ],
+        [
+          "Historical investor information",
+          "https://finder.startupnationcentral.org/company_page/percepto"
+        ]
+      ]
+    },
+    {
+      "id": "delek-us-holdings",
+      "name": "Delek US Holdings",
+      "country": "US",
+      "origin": "US",
+      "organizationType": "Commercial company",
+      "category": "Corporate Investment",
+      "ownership": "Ownership not independently verified",
+      "summary": "Energy company and corporate investor.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Basic investor relationship profile; identity details and website pending independent review.",
+      "sources": [
+        [
+          "Percepto funding announcements",
+          "https://percepto.com/percepto-raises-67m-series-c-receives-faa-waiver-ushering-in-new-era-of-autonomous-drone-inspections-at-industrial-sites/"
+        ],
+        [
+          "Historical investor information",
+          "https://finder.startupnationcentral.org/company_page/percepto"
+        ]
+      ]
+    },
+    {
+      "id": "atento-capital",
+      "name": "Atento Capital",
+      "country": "US",
+      "origin": "US",
+      "organizationType": "Investment organization",
+      "category": "Venture Capital",
+      "ownership": "Ownership not independently verified",
+      "summary": "Venture capital investment firm.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Basic investor relationship profile; identity details and website pending independent review.",
+      "sources": [
+        [
+          "Percepto funding announcements",
+          "https://percepto.com/percepto-raises-67m-series-c-receives-faa-waiver-ushering-in-new-era-of-autonomous-drone-inspections-at-industrial-sites/"
+        ],
+        [
+          "Historical investor information",
+          "https://finder.startupnationcentral.org/company_page/percepto"
+        ]
+      ]
+    },
+    {
+      "id": "spider-capital",
+      "name": "Spider Capital",
+      "country": "US",
+      "origin": "US",
+      "organizationType": "Investment organization",
+      "category": "Venture Capital",
+      "ownership": "Ownership not independently verified",
+      "summary": "Early-stage venture capital firm.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Basic investor relationship profile; identity details and website pending independent review.",
+      "sources": [
+        [
+          "Percepto funding announcements",
+          "https://percepto.com/percepto-raises-67m-series-c-receives-faa-waiver-ushering-in-new-era-of-autonomous-drone-inspections-at-industrial-sites/"
+        ],
+        [
+          "Historical investor information",
+          "https://finder.startupnationcentral.org/company_page/percepto"
+        ]
+      ]
+    },
+    {
+      "id": "arkin-holdings",
+      "name": "Arkin Holdings",
+      "country": "IL",
+      "origin": "IL",
+      "organizationType": "Investment organization",
+      "category": "Venture Capital",
+      "ownership": "Ownership not independently verified",
+      "summary": "Investment holding organization.",
+      "website": "",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Basic investor relationship profile; identity details and website pending independent review.",
+      "sources": [
+        [
+          "Percepto funding announcements",
+          "https://percepto.com/percepto-raises-67m-series-c-receives-faa-waiver-ushering-in-new-era-of-autonomous-drone-inspections-at-industrial-sites/"
+        ],
+        [
+          "Historical investor information",
+          "https://finder.startupnationcentral.org/company_page/percepto"
+        ]
+      ]
     }
   ],
   "marketResearchTiers": {
