@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 43,
+  "revision": 44,
   "companies": [
     {
       "id": "d-fend",
@@ -336,7 +336,7 @@
           "url": "https://www.ynetnews.com/tech-and-digital/article/bjkpkuf8we"
         }
       ],
-      "logoSource": "https://brandfetch.com/xtend.me",
+      "logoSource": "https://pulse2.com/xtend-human-guided-autonomous-machine-systems-company-closes-40-million/",
       "investorDetails": [
         {
           "name": "Chartered Group",
@@ -357,7 +357,7 @@
         "status": "partial",
         "checks": {
           "identity": "recorded",
-          "branding": "image URL unresolved",
+          "branding": "Published logo visually identified; current branding and live load pending",
           "leadership": "roles recorded; current status requires review",
           "capital": "events recorded; full round reconciliation pending",
           "workforce": "source recorded",
@@ -366,7 +366,9 @@
           "certifications": "not yet assessed",
           "liveUI": "not tested"
         }
-      }
+      },
+      "logo": "https://cdn.pulse2.com/cdn/2024/05/XTEND-Logo.jpeg",
+      "logoStatus": "Published logo visually identified; current branding and live load pending"
     },
     {
       "id": "axon-vision",
@@ -455,7 +457,7 @@
         "status": "partial",
         "checks": {
           "identity": "recorded",
-          "branding": "image URL unresolved",
+          "branding": "Official website symbol visually identified; live load pending",
           "leadership": "roles recorded; current status requires review",
           "capital": "events incomplete",
           "workforce": "source recorded",
@@ -464,7 +466,9 @@
           "certifications": "not yet assessed",
           "liveUI": "not tested"
         }
-      }
+      },
+      "logo": "https://static.wixstatic.com/media/81c634_455a4e32fdc64035a83c72b62a8d8a1d~mv2.png/v1/fill/w_548%2Ch_563%2Cal_c/81c634_455a4e32fdc64035a83c72b62a8d8a1d~mv2.png",
+      "logoStatus": "Official website symbol visually identified; live load pending"
     },
     {
       "id": "thirdeye",
@@ -552,14 +556,14 @@
           "url": "https://finder.startupnationcentral.org/company_page/thirdeye-systems?section=team"
         }
       ],
-      "logoSource": "https://unmannedmagazine.com/companies/thirdeye-systems/",
+      "logoSource": "https://www.crunchbase.com/organization/third-eye-systems",
       "researchAudit": {
         "standardVersion": "1.0",
         "reviewed": "2026-12-14",
         "status": "partial",
         "checks": {
           "identity": "recorded",
-          "branding": "image URL unresolved",
+          "branding": "Published logo visually identified; current branding and live load pending",
           "leadership": "roles recorded; current status requires review",
           "capital": "events recorded; full round reconciliation pending",
           "workforce": "source recorded",
@@ -568,7 +572,9 @@
           "certifications": "not yet assessed",
           "liveUI": "not tested"
         }
-      }
+      },
+      "logo": "https://images.crunchbase.com/image/upload/c_pad%2Cf_auto%2Cq_auto%3Aeco%2Cdpr_1/v1503555799/btqv9mie2mvkhw2jw7dm.png?ik-sanitizeSvg=true",
+      "logoStatus": "Published logo visually identified; current branding and live load pending"
     },
     {
       "id": "parazero",
@@ -684,14 +690,14 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1916241/000121390026034382/ea028344202ex99-1.htm"
         }
       ],
-      "logoSource": "https://parazero.com/investor-relations/",
+      "logoSource": "https://uasmagazine.com/articles/parazeros-safety-systems-enable-faa-waiver-for-advanced-drone-operations-over-people-and-moving-vehicles",
       "researchAudit": {
         "standardVersion": "1.0",
         "reviewed": "2026-12-14",
         "status": "partial",
         "checks": {
           "identity": "recorded",
-          "branding": "image URL unresolved",
+          "branding": "Published logo visually identified; current branding and live load pending",
           "leadership": "roles incomplete",
           "capital": "events recorded; full round reconciliation pending",
           "workforce": "source recorded",
@@ -700,7 +706,9 @@
           "certifications": "not yet assessed",
           "liveUI": "not tested"
         }
-      }
+      },
+      "logo": "https://bbi-strapi.s3.us-east-2.amazonaws.com/SEPT_24_Parazero_Logo_1080x1080_4c70cc2875.jpg",
+      "logoStatus": "Published logo visually identified; current branding and live load pending"
     },
     {
       "id": "high-lander",
@@ -815,7 +823,7 @@
           "url": "https://www.calcalistech.com/ctechnews/article/rkjonj7nge"
         }
       ],
-      "logoSource": "https://www.highlander.io/",
+      "logoSource": "https://www.atc-network.com/atc-news/high-lander-launches-vega-cis-a-common-information-service-providing-geo-awareness-management-and-data-sharing-for-airspace-managers",
       "investorDetails": [
         {
           "name": "EDGE Group",
@@ -828,7 +836,7 @@
         "status": "partial",
         "checks": {
           "identity": "recorded",
-          "branding": "image URL unresolved",
+          "branding": "Published logo visually identified; current branding and live load pending",
           "leadership": "roles recorded; current status requires review",
           "capital": "events recorded; full round reconciliation pending",
           "workforce": "source recorded",
@@ -837,7 +845,9 @@
           "certifications": "not yet assessed",
           "liveUI": "not tested"
         }
-      }
+      },
+      "logo": "https://www.atc-network.com/Upload/Editor/High%20Lander%20Aviation/Highlander_Original.PNG",
+      "logoStatus": "Published logo visually identified; current branding and live load pending"
     },
     {
       "id": "elsight",
@@ -1539,7 +1549,7 @@
           "url": "https://www.estvca.ee/news/iron-wolf-capital-joins-buntar-aerospace-s-usd16-million-funding-round"
         }
       ],
-      "logoSource": "https://aventure.vc/companies/buntar-aerospace-kyiv-ua/website",
+      "logoSource": "https://sevencapital.vc/",
       "investorDetails": [
         {
           "name": "Freedom Fund VC",
@@ -1552,7 +1562,7 @@
         "status": "partial",
         "checks": {
           "identity": "recorded",
-          "branding": "image URL unresolved",
+          "branding": "Published logo visually identified; current branding and live load pending",
           "leadership": "roles recorded; current status requires review",
           "capital": "events recorded; full round reconciliation pending",
           "workforce": "source recorded",
@@ -1561,7 +1571,9 @@
           "certifications": "not yet assessed",
           "liveUI": "not tested"
         }
-      }
+      },
+      "logo": "https://sevencapital.vc/images/track/buntar.jpg",
+      "logoStatus": "Published logo visually identified; current branding and live load pending"
     },
     {
       "id": "sine",
@@ -75531,7 +75543,7 @@
       "ownership": "Privately held · Attis Investments Group affiliation reported; precise equity and parent relationship unverified",
       "summary": "Israeli aerospace company founded in 2021 in Caesarea, developing proprietary unmanned aircraft and providing end-to-end UAS services for civilian, homeland security and defense markets. CEO Mark Koltun; chairman and CFO Yoram Soffer. Affiliated with Attis Investments Group; exact ownership remains unverified.",
       "website": "https://www.attis-aviation.com/",
-      "logo": "",
+      "logo": "https://cdn.startuphub.ai/storage/v1/object/public/entity-images/startups/4fab4879-78a3-4565-81e4-88a5ab370a1d_header.jpg",
       "offices": [
         [
           "Corporate HQ",
@@ -75826,14 +75838,14 @@
           "url": "https://www.attis-aviation.com/"
         }
       ],
-      "logoSource": "https://theorg.com/org/attis-aviation",
+      "logoSource": "https://www.startuphub.ai/startups/attis-aviation",
       "researchAudit": {
         "standardVersion": "1.0",
         "reviewed": "2026-12-14",
         "status": "partial",
         "checks": {
           "identity": "recorded",
-          "branding": "image URL unresolved",
+          "branding": "Published logo visually identified; current branding and live load pending",
           "leadership": "roles recorded; current status requires review",
           "capital": "events recorded; full round reconciliation pending",
           "workforce": "source recorded",
@@ -75842,7 +75854,8 @@
           "certifications": "recorded; scope review pending",
           "liveUI": "not tested"
         }
-      }
+      },
+      "logoStatus": "Published logo visually identified; current branding and live load pending"
     }
   ],
   "marketResearchTiers": {
