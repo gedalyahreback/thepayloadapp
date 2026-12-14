@@ -185,18 +185,21 @@ function renderInvestmentHistory(c) {
   return '<section aria-label="Investment history"><h2 class="section-label">Investment History</h2>'+rounds.map(r => '<div class="tile"><strong>'+link(r.investeeId)+'</strong> · '+html(r.roundType)+' · '+profileDate(r.date)+'<p>'+html(r.amount === null ? "Amount undisclosed" : r.currency+" "+r.amount.toLocaleString())+' · '+html(r.status)+'</p><p>'+r.investors.map(i => link(i.companyId)+" ("+html(i.role)+")").join(", ")+'</p>'+r.sources.filter(s=>safeUrl(s[1])).map(s=>'<a href="'+html(safeUrl(s[1]))+'" target="_blank" rel="noopener noreferrer">'+html(s[0])+'</a>').join(" · ")+'</div>').join("")+'</section>';
 }
 function reportedRelationships(c, group) {
-  const rows = [];
+  const outgoing = [], incoming = [];
   for (const source of group) {
     if (!Array.isArray(source.organizationLinks)) continue;
     for (const edge of source.organizationLinks) {
-      if (!edge || (source.id !== c.id && edge.id !== c.id)) continue;
-      const org = source.id === c.id ? group.find(item => item.id === edge.id) : source;
+      const forward = source.id === c.id;
+      if (!edge || (!forward && edge.id !== c.id)) continue;
+      const org = forward ? group.find(item => item.id === edge.id) : source;
       if (!org || !safeUrl(edge.url)) continue;
       if (!["manufacturingPartner", "customerOrPartner"].includes(edge.role)) continue;
-      rows.push(`<li><a class="relationship-link" href="#${encodeURIComponent(org.id)}">${html(org.name)}</a></li>`);
+      const tag = edge.role === "manufacturingPartner" ? ' <span class="small">— Manufacturing partner</span>' : "";
+      (forward ? outgoing : incoming).push(`<li><a class="relationship-link" href="#${encodeURIComponent(org.id)}">${html(org.name)}</a>${tag}</li>`);
     }
   }
-  return rows.length ? `<section aria-label="Reported business relationships"><h2 class="section-label">${c.organizationLinks?.length ? "Customers &amp; Partners" : "Vendors &amp; Partners"}</h2><div class="tile"><ul class="stat-list">${rows.join("")}</ul></div></section>` : "";
+  const section = (title, rows) => rows.length ? `<section aria-label="Reported business relationships"><h2 class="section-label">${title}</h2><div class="tile"><ul class="stat-list">${rows.join("")}</ul></div></section>` : "";
+  return section("Customers &amp; Partners", outgoing) + section("Vendors", incoming);
 }
 
 function renderProfile(c) {
