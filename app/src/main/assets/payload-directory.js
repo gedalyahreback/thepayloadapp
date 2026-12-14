@@ -192,10 +192,8 @@ function reportedRelationships(c, group) {
       if (!edge || (source.id !== c.id && edge.id !== c.id)) continue;
       const org = source.id === c.id ? group.find(item => item.id === edge.id) : source;
       if (!org || !safeUrl(edge.url)) continue;
-      const role = edge.role === "manufacturingPartner" ? "Manufacturing partner"
-        : edge.role === "customerOrPartner" ? (source.id === c.id ? "Customer or partner" : "Vendor or partner") + " · role unspecified" : "";
-      if (!role) continue;
-      rows.push(`<li><a class="relationship-link" href="#${encodeURIComponent(org.id)}">${html(org.name)}</a> — ${role} · ${external(edge.url,source.name+" source")}</li>`);
+      if (!["manufacturingPartner", "customerOrPartner"].includes(edge.role)) continue;
+      rows.push(`<li><a class="relationship-link" href="#${encodeURIComponent(org.id)}">${html(org.name)}</a></li>`);
     }
   }
   return rows.length ? `<section aria-label="Reported business relationships"><h2 class="section-label">${c.organizationLinks?.length ? "Customers &amp; Partners" : "Vendors &amp; Partners"}</h2><div class="tile"><ul class="stat-list">${rows.join("")}</ul></div></section>` : "";
