@@ -846,12 +846,15 @@ async function refreshDirectory() {
     console.info("[PayloadSync] directory JS received=" + feed.revision + " cached=" + directoryRevision);
     if (!validDirectory(feed) || feed.revision < directoryRevision) throw new Error("Invalid or older directory");
     const checked = new Date().toISOString();
-    localStorage.setItem(directoryCacheKey, JSON.stringify({feed,checked}));
     if (feed.revision > directoryRevision) applyDirectory(feed);
+    let cacheSaved = true;
+    try { localStorage.setItem(directoryCacheKey, JSON.stringify({feed,checked})); }
+    catch (error) { cacheSaved = false; console.warn('[PayloadSync] directory cache write failed', error); }
     console.info("[PayloadSync] directory applied=" + directoryRevision);
     directoryChecked = checked;
-    directoryStatus("Directory verified online");
-  } catch {
+    directoryStatus(cacheSaved ? "Directory verified online" : "Directory verified online; offline cache unavailable");
+  } catch (error) {
+    console.warn("[PayloadSync] directory refresh failed", error);
     directoryStatus("Update unavailable; using saved directory");
   } finally {
     clearTimeout(timeout);
