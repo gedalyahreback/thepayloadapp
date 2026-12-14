@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 44,
+  "revision": 45,
   "companies": [
     {
       "id": "d-fend",
@@ -195,7 +195,34 @@
           "certifications": "not yet assessed",
           "liveUI": "not tested"
         }
-      }
+      },
+      "relationshipLinks": [
+        {
+          "field": "investors",
+          "label": "Israel Growth Partners",
+          "targetId": "israel-growth-partners"
+        },
+        {
+          "field": "investors",
+          "label": "Vertex Ventures Israel",
+          "targetId": "vertex-ventures-israel"
+        },
+        {
+          "field": "investors",
+          "label": "Vertex Growth",
+          "targetId": "vertex-growth"
+        },
+        {
+          "field": "investors",
+          "label": "Claridge Israel",
+          "targetId": "claridge-israel"
+        },
+        {
+          "field": "customers",
+          "label": "U.S. Secret Service (EnforceAir maintenance purchase order, 2024)",
+          "targetId": "us-secret-service"
+        }
+      ]
     },
     {
       "id": "xtend",
@@ -75856,6 +75883,136 @@
         }
       },
       "logoStatus": "Published logo visually identified; current branding and live load pending"
+    },
+    {
+      "id": "israel-growth-partners",
+      "name": "Israel Growth Partners",
+      "country": "IL",
+      "origin": "IL",
+      "organizationType": "Investment organization",
+      "category": "Venture Capital",
+      "ownership": "Ownership not independently verified",
+      "summary": "Growth-stage technology investment firm.",
+      "website": "https://www.igpcapital.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Basic relationship entity profile; 2026-12-14",
+      "sources": [
+        [
+          "Organization identity",
+          "https://www.igpcapital.com/"
+        ]
+      ]
+    },
+    {
+      "id": "vertex-ventures-israel",
+      "name": "Vertex Ventures Israel",
+      "country": "IL",
+      "origin": "IL",
+      "organizationType": "Investment organization",
+      "category": "Venture Capital",
+      "ownership": "Ownership not independently verified",
+      "summary": "Israeli venture capital firm.",
+      "website": "https://www.vertexventures.co.il/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Basic relationship entity profile; 2026-12-14",
+      "sources": [
+        [
+          "Organization identity",
+          "https://www.vertexventures.co.il/"
+        ]
+      ]
+    },
+    {
+      "id": "vertex-growth",
+      "name": "Vertex Growth",
+      "country": "SG",
+      "origin": "SG",
+      "organizationType": "Investment organization",
+      "category": "Venture Capital",
+      "ownership": "Ownership not independently verified",
+      "summary": "Singapore-based growth investment fund in the Vertex network.",
+      "website": "https://www.vertexgrowth.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Basic relationship entity profile; 2026-12-14",
+      "sources": [
+        [
+          "Organization identity",
+          "https://www.vertexgrowth.com/"
+        ]
+      ]
+    },
+    {
+      "id": "claridge-israel",
+      "name": "Claridge Israel",
+      "country": "IL",
+      "origin": "IL",
+      "organizationType": "Investment organization",
+      "category": "Venture Capital",
+      "ownership": "Ownership not independently verified",
+      "summary": "Growth investment firm focused on Israel-related technology companies.",
+      "website": "https://www.linkedin.com/company/claridge-israel/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Basic relationship entity profile; 2026-12-14",
+      "sources": [
+        [
+          "Organization identity",
+          "https://www.linkedin.com/company/claridge-israel/"
+        ]
+      ]
+    },
+    {
+      "id": "us-secret-service",
+      "name": "U.S. Secret Service",
+      "country": "US",
+      "origin": "US",
+      "organizationType": "Government",
+      "category": "Government & Public Organizations",
+      "ownership": "Government agency",
+      "summary": "Federal law enforcement agency within the Department of Homeland Security, with protective and financial crime investigation responsibilities.",
+      "website": "https://www.secretservice.gov/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "Basic relationship entity profile; 2026-12-14",
+      "sources": [
+        [
+          "Organization identity",
+          "https://www.secretservice.gov/"
+        ]
+      ]
     }
   ],
   "marketResearchTiers": {
