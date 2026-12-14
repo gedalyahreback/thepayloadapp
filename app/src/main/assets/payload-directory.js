@@ -119,7 +119,7 @@ function renderDirectory() {
   $("cards").innerHTML = results.length ? results.map(c => `
     <button class="card" type="button" data-company="${html(c.id)}">
       <span class="card-top"><span class="card-name">${html(c.name)}</span><span class="arrow" aria-hidden="true">↗</span></span>
-      <span class="tagrow"><span class="tag accent">${place(c.country, c.country ? "" : "Origin unverified")}</span><span class="tag">${html(c.category || "Category unverified")}</span></span>
+      <span class="tagrow"><span class="tag accent">${place(c.country, c.country ? "" : "Origin unverified")}</span>${entityBadges(c)}</span>
       <span class="summary">${html(c.summary || "Description unavailable")}</span>
     </button>`).join("") : '<div class="empty">No companies match those filters.</div>';
 }
@@ -202,6 +202,19 @@ function reportedRelationships(c, group) {
   return section("Customers &amp; Partners", outgoing) + section("Vendors", incoming);
 }
 
+function entityBadges(c, profile = false) {
+  const labels = [c.category || "Category unverified"];
+  if (profile) labels.push(c.ownership || "Ownership unverified");
+  const known = labels.some(label => label && !/^(unclassified|category unverified|ownership unverified)$/i.test(label.trim()));
+  const seen = new Set();
+  return labels.map((label, i) => {
+    const key = (label || "").trim().toLowerCase();
+    if (!key || seen.has(key) || (known && key === "unclassified")) return "";
+    seen.add(key);
+    return `<span class="tag${profile && i === 0 ? " accent" : ""}">${html(label)}</span>`;
+  }).join("");
+}
+
 function renderProfile(c) {
   const site = safeUrl(c.website);
   const initials = c.name.split(/[\s-]+/).slice(0,2).map(part => part[0]).join("").toUpperCase();
@@ -233,7 +246,7 @@ function renderProfile(c) {
           <h1 tabindex="-1">${html(c.name)}</h1>
           ${site ? `<a class="website-link" href="${html(site)}" target="_blank" rel="noopener noreferrer" aria-label="${html(c.name)} website (opens externally)" title="Company website">↗</a>` : ""}
         </div>
-        <div class="tagrow"><span class="tag accent">${html(c.category || "Category unverified")}</span><span class="tag">${html(c.ownership || "Ownership unverified")}</span></div>
+        <div class="tagrow">${entityBadges(c,true)}</div>
       </div>
       ${originFlag ? `<span class="flag origin-flag" role="img" aria-label="${html(originLabel)}" title="${html(originLabel)}">${originFlag}</span>` : ""}
     </div>
