@@ -141,19 +141,9 @@ function mapPanel(companies) {
     <div class="map-controls">
     <label>Office location<select id="map-office" class="control">${offices.map(({company,office:[role,code,city]}, i) => `<option value="${i}" ${i === Math.max(0,home) ? "selected" : ""}>${flag(code)} ${companies.length > 1 ? html(company.name) + " · " : ""}${html(role)} · ${html(city)}</option>`).join("")}</select></label>
     <p class="small map-label" id="map-label"></p>
-    <svg width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none">
-      <defs>
-        <!-- Map light streets and land into the tracker palette, retaining warm pins. -->
-        <filter id="payload-map-colors" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
-          <feColorMatrix type="matrix" values="
-             .55 -1.01 -.10 0 .586
-            -.54  -.21 -.12 0 .96
-            -.48  -.53  .20 0 1
-               0     0    0 1 0"/>
-        </filter>
-      </defs>
-    </svg>
-    <iframe style="filter:url(#payload-map-colors);border-color:#3d82ab;background:#fff" id="map-frame" class="map-frame" title="Company office location map" loading="lazy" sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer"></iframe>
+    <div style="isolation:isolate;background:var(--bg);border:1px solid #3d82ab;border-radius:8px;overflow:hidden;margin-top:8px">
+    <iframe style="margin:0;border:0;mix-blend-mode:screen;filter:invert(1) hue-rotate(180deg) saturate(1.3) brightness(.96)" id="map-frame" class="map-frame" title="Company office location map" loading="lazy" sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer"></iframe>
+    </div>
     <p class="small map-label"><a id="map-link" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a></p>
     </div></details>`;
 }
