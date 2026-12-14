@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 55,
+  "revision": 56,
   "companies": [
     {
       "id": "d-fend",
@@ -4860,6 +4860,20 @@
           "Fire Control & Payloads",
           "Hardware",
           "https://firepoint.technology/en/"
+        ],
+        [
+          "FP-7",
+          "Announced ballistic missile development project; commercial availability not established.",
+          "Fire Control & Payloads",
+          "Hardware",
+          "https://firepoint.technology/en/"
+        ],
+        [
+          "FP-9",
+          "Announced ballistic missile development project; commercial availability not established.",
+          "Fire Control & Payloads",
+          "Hardware",
+          "https://firepoint.technology/en/"
         ]
       ],
       "funding": null,
@@ -5774,6 +5788,20 @@
           "Unmanned Systems",
           "Hardware",
           "https://airlogix.io/en/gor"
+        ],
+        [
+          "Anubis",
+          "Unmanned aircraft model announced by Airlogix as a planned German-made joint-venture product.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://airlogix.io/en"
+        ],
+        [
+          "Seth-X",
+          "Unmanned aircraft model announced by Airlogix as a planned German-made joint-venture product.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://airlogix.io/en"
         ]
       ],
       "funding": null,
@@ -5790,6 +5818,10 @@
         [
           "Company Auterion joint-venture announcement",
           "https://airlogix.io/en/news/auterion-and-airlogix-establish-a-joint-venture"
+        ],
+        [
+          "Airlogix demonstration of Anubis and Seth-X",
+          "https://airlogix.io/en/news/airlogix-at-the-german-ministry-of-defense-event-in-berlin"
         ]
       ]
     },
@@ -5835,6 +5867,62 @@
         [
           "Baybak",
           "Communications product in the company's published lineup.",
+          "Navigation & Communications",
+          "Hardware",
+          "https://vyriy.com/en/"
+        ],
+        [
+          "Vyriy 10 OPTO",
+          "Multicopter product variant publicly listed by the manufacturer.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://vyriy.com/en/"
+        ],
+        [
+          "Vyriy 15 OPTO",
+          "Multicopter product variant publicly listed by the manufacturer.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://vyriy.com/en/"
+        ],
+        [
+          "Veresen",
+          "Announced fixed-wing UAV; marked coming soon by the manufacturer.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://vyriy.com/en/"
+        ],
+        [
+          "Terra Scream",
+          "Communications product in the manufacturer's published portfolio.",
+          "Navigation & Communications",
+          "Hardware",
+          "https://vyriy.com/en/"
+        ],
+        [
+          "Mara Lite",
+          "Communications product in the manufacturer's published portfolio.",
+          "Navigation & Communications",
+          "Hardware",
+          "https://vyriy.com/en/"
+        ],
+        [
+          "Mara PRO",
+          "Communications product in the manufacturer's published portfolio.",
+          "Navigation & Communications",
+          "Hardware",
+          "https://vyriy.com/en/"
+        ],
+        [
+          "Mara Plus",
+          "Communications product in the manufacturer's published portfolio.",
+          "Navigation & Communications",
+          "Hardware",
+          "https://vyriy.com/en/"
+        ],
+        [
+          "Vyriy 19",
+          "Communications product in the manufacturer's published portfolio.",
           "Navigation & Communications",
           "Hardware",
           "https://vyriy.com/en/"
@@ -5885,6 +5973,20 @@
           "Command & Intelligence Software",
           "Hardware",
           "https://gencherry.com/en/products/general-cherry-digital-ground-station-air"
+        ],
+        [
+          "General Cherry BULLET",
+          "Counter-UAS interceptor platform publicly listed in the official catalog.",
+          "Counter-Drone Systems",
+          "Hardware",
+          "https://gencherry.com/en"
+        ],
+        [
+          "General Cherry 15 OPTIX",
+          "Unmanned aircraft product variant publicly listed in the official catalog.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://gencherry.com/en"
         ]
       ],
       "funding": null,
@@ -5909,6 +6011,10 @@
         [
           "December Khmarynka reporting",
           "https://militarnyi.com/en/news/analog-of-molniya-2-general-cherry-launches-khmarynka-strike-uav/"
+        ],
+        [
+          "Official company product listings",
+          "https://gencherry.com/en"
         ]
       ]
     },
@@ -5986,6 +6092,13 @@
           "Unmanned Systems",
           "Hardware",
           "https://taf-ua.com/en/product-category/optic-fiber-fpv-en/"
+        ],
+        [
+          "Octopus-100",
+          "Counter-UAS interceptor presented in the company's product catalog.",
+          "Counter-Drone Systems",
+          "Hardware",
+          "https://taf-ua.com/"
         ]
       ],
       "funding": null,
@@ -6179,6 +6292,27 @@
           "Navigation & Communications",
           "Hardware",
           "https://wildhornets.com/en/digital-ground-control-stations"
+        ],
+        [
+          "Wild Hornet Strike",
+          "UAV product family publicly named by the manufacturer.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://wildhornets.com/en/"
+        ],
+        [
+          "Wild Hornet Digital",
+          "Digital UAV product family publicly named by the manufacturer.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://wildhornets.com/en/"
+        ],
+        [
+          "Werewolf",
+          "High-speed UAV interceptor product variant.",
+          "Counter-Drone Systems",
+          "Hardware",
+          "https://wildhornets.com/en/"
         ]
       ],
       "funding": null,
@@ -6195,6 +6329,10 @@
         [
           "Official company product information",
           "https://wildhornets.com/en/frequently-asked-questions"
+        ],
+        [
+          "Official company product catalog",
+          "https://wildhornets.com/en/"
         ]
       ]
     },
