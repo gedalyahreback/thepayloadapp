@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 50,
+  "revision": 51,
   "companies": [
     {
       "id": "d-fend",
@@ -77211,7 +77211,8 @@
       "tags": [
         "Organization",
         "Research reconciliation"
-      ]
+      ],
+      "coverage": "Named investor in Wonder Robotics funding; full organization profile pending."
     },
     {
       "id": "besadno-investment-group",
@@ -77238,7 +77239,8 @@
       "tags": [
         "Organization",
         "Research reconciliation"
-      ]
+      ],
+      "coverage": "Named investor in Wonder Robotics funding; full organization profile pending."
     },
     {
       "id": "builtup-ventures",
@@ -77265,7 +77267,8 @@
       "tags": [
         "Organization",
         "Research reconciliation"
-      ]
+      ],
+      "coverage": "Named investor in Wonder Robotics funding; full organization profile pending."
     }
   ],
   "marketResearchTiers": {
