@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 46,
+  "revision": 47,
   "companies": [
     {
       "id": "d-fend",
@@ -75883,7 +75883,14 @@
           "liveUI": "not tested"
         }
       },
-      "logoStatus": "Published logo visually identified; current branding and live load pending"
+      "logoStatus": "Published logo visually identified; current branding and live load pending",
+      "affiliations": [
+        {
+          "name": "Attis Investments Group",
+          "type": "Group membership (company-reported)",
+          "url": "https://www.attis-aviation.com/about-2"
+        }
+      ]
     },
     {
       "id": "israel-growth-partners",
