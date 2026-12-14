@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 49,
+  "revision": 50,
   "companies": [
     {
       "id": "d-fend",
@@ -231,7 +231,7 @@
       "origin": "Israel · 2018",
       "category": "Drones",
       "ownership": "Public · NYSE: XTND",
-      "summary": "Builds robotic systems and the XOS platform for operating and coordinating them.",
+      "summary": "Israeli-founded, publicly listed robotics and physical AI company headquartered in Tampa. Its XOS software connects robotic platforms and human operators; the November 2026 investor letter identifies XOS and selected core platforms as its strategic focus.",
       "website": "https://xtend.me/",
       "offices": [
         [
@@ -252,19 +252,71 @@
           "XOS",
           "Robotics operating system",
           "Command & Intelligence Software",
-          "Software"
+          "Software",
+          "https://xtend.me/letter-to-investors/"
         ],
         [
           "STRIKER",
           "Tactical drone platform",
           "Air Vehicles",
-          "Hardware"
+          "Hardware",
+          "https://xtend.me/letter-to-investors/"
         ],
         [
           "NEST",
           "Robotic deployment and recovery station",
           "Air Vehicles",
-          "Hardware"
+          "Hardware",
+          "https://www.sec.gov/Archives/edgar/data/2111860/000119312526253479/d161316d425.htm"
+        ],
+        [
+          "SCORPIO 500",
+          "Robotic platform in the current core portfolio",
+          "Air Vehicles",
+          "Hardware",
+          "https://xtend.me/letter-to-investors/"
+        ],
+        [
+          "SCORPIO 1000",
+          "Robotic platform in the current core portfolio",
+          "Air Vehicles",
+          "Hardware",
+          "https://xtend.me/letter-to-investors/"
+        ],
+        [
+          "XTENDER",
+          "Historically marketed robotic platform",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.sec.gov/Archives/edgar/data/2111860/000119312526253479/d161316d425.htm"
+        ],
+        [
+          "WOLVERINE",
+          "Historically marketed multi-mission robotic platform",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.sec.gov/Archives/edgar/data/2111860/000119312526253479/d161316d425.htm"
+        ],
+        [
+          "HONEY BADGER",
+          "Historically listed robotic platform",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.sec.gov/Archives/edgar/data/2111860/000119312526253479/d161316d425.htm"
+        ],
+        [
+          "ROVER",
+          "Historically listed ground robotic platform",
+          "Ground Robotics",
+          "Hardware",
+          "https://www.sec.gov/Archives/edgar/data/2111860/000119312526253479/d161316d425.htm"
+        ],
+        [
+          "X100",
+          "Historically listed robotic platform",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.sec.gov/Archives/edgar/data/2111860/000119312526253479/d161316d425.htm"
         ]
       ],
       "funding": "About US$250M reported including merger financing · Oct 2026",
@@ -289,7 +341,7 @@
         "UK Ministry of Defence",
         "Singapore Army"
       ],
-      "coverage": "The Payload · October 13 and 21 working editions, NEST and STRIKER; November 2 working draft reports STRIKER order and restructuring; figures require primary-source verification.",
+      "coverage": "Current core portfolio distinguished from historically marketed platforms. Company-reported commercial announcements and public filings; current availability of legacy products not independently verified. Historical funding including merger financing is not directly comparable with venture rounds.",
       "sources": [
         [
           "Listing and corporate headquarters",
@@ -326,6 +378,30 @@
         [
           "2025-07 — $30M funding round reported",
           "https://www.ynetnews.com/tech-and-digital/article/bjkpkuf8we"
+        ],
+        [
+          "November 2026 strategy and restructuring",
+          "https://xtend.me/letter-to-investors/"
+        ],
+        [
+          "SEC investor presentation and historical portfolio",
+          "https://www.sec.gov/Archives/edgar/data/2111860/000119312526253479/d161316d425.htm"
+        ],
+        [
+          "September 2026 U.S. program announcement",
+          "https://xtend.me/xtend-selected-as-gauntlet-ii-top-performer-in-1-billion-us-drone-dominance-program/"
+        ],
+        [
+          "November 2026 commercial order announcement",
+          "https://xtend.me/xtend-secures-235-million-middle-east-defense-order-for-xos-powered-scorpio-1000-systems-one-day-after-reporting-nine-month-revenue-above-full-year-2025/"
+        ],
+        [
+          "XOS ecosystem integration program",
+          "https://xtend.me/certified/"
+        ],
+        [
+          "Official contact and international operations",
+          "https://xtend.me/contact/"
         ]
       ],
       "employeeSource": "https://www.calcalist.co.il/calcalistech/article/skjjhqutgg",
@@ -361,6 +437,21 @@
           "date": "2025-07",
           "title": "$30M funding round reported",
           "url": "https://www.ynetnews.com/tech-and-digital/article/bjkpkuf8we"
+        },
+        {
+          "date": "2026-09-16",
+          "title": "U.S. Drone Dominance program milestone announced",
+          "url": "https://xtend.me/xtend-selected-as-gauntlet-ii-top-performer-in-1-billion-us-drone-dominance-program/"
+        },
+        {
+          "date": "2026-11",
+          "title": "Investor letter outlines software-focused strategy and restructuring",
+          "url": "https://xtend.me/letter-to-investors/"
+        },
+        {
+          "date": "2026-11",
+          "title": "$2.35M Middle East customer order announced",
+          "url": "https://xtend.me/xtend-secures-235-million-middle-east-defense-order-for-xos-powered-scorpio-1000-systems-one-day-after-reporting-nine-month-revenue-above-full-year-2025/"
         }
       ],
       "logoSource": "https://www.uvidtech.com/",
@@ -388,15 +479,30 @@
           "leadership": "roles recorded; current status requires review",
           "capital": "events recorded; full round reconciliation pending",
           "workforce": "source recorded",
-          "offerings": "recorded; individual source audit pending",
+          "offerings": "Current core and historical products distinguished using company letter and SEC presentation",
           "relationships": "claim-level source audit pending",
           "certifications": "not yet assessed",
-          "liveUI": "not tested"
+          "liveUI": "Not tested"
         }
       },
       "logo": "https://www.uvidtech.com/sites/uvid2020/files/2024-10/Xtend1.png",
       "logoStatus": "XTEND Defense branded exhibitor logo; parent corporate wordmark and live loading pending verification",
-      "logoBackground": "#ffffff"
+      "logoBackground": "#ffffff",
+      "contact": {
+        "email": "info@xtend.me",
+        "url": "https://xtend.me/contact/"
+      },
+      "offeringDetails": {
+        "XOS": {
+          "overview": "Company's software platform connecting robotic systems and operators; central to its announced software-led business strategy.",
+          "sources": [
+            [
+              "Investor letter",
+              "https://xtend.me/letter-to-investors/"
+            ]
+          ]
+        }
+      }
     },
     {
       "id": "axon-vision",
@@ -76909,6 +77015,257 @@
         "Research reconciliation"
       ],
       "coverage": "Relationship stub; full profile pending."
+    },
+    {
+      "id": "wonder-robotics",
+      "name": "Wonder Robotics",
+      "country": "IL",
+      "origin": "Israel · 2020 incorporation/founding reported by Finder; company LinkedIn gives 2021",
+      "category": "Drones",
+      "ownership": "Privately held",
+      "summary": "Israeli-founded drone autonomy software and sensor technology company specializing in vision-based navigation, landing safety, and reduced operator workload across unmanned aviation applications.",
+      "website": "https://www.wonderbotics.com/",
+      "offices": [
+        [
+          "Israel presence",
+          "IL",
+          "Central District, Israel",
+          "Exact current office address unverified"
+        ],
+        [
+          "Reported US presence",
+          "US",
+          "Syracuse, New York",
+          "Exact current office address unverified"
+        ]
+      ],
+      "products": [
+        [
+          "WonderLand",
+          "Vision-based autonomous landing and safety system",
+          "Air Vehicles",
+          "Hardware and software",
+          "https://www.wonderbotics.com/wonderland/"
+        ],
+        [
+          "HoverSafe",
+          "Positioning and landing safety for tethered drone systems",
+          "Air Vehicles",
+          "Hardware and software",
+          "https://www.wonderbotics.com/hoversafe/"
+        ],
+        [
+          "OptiPilot",
+          "Drone autonomy offering",
+          "Air Vehicles",
+          "Hardware and software",
+          "https://www.wonderbotics.com/optipilot/"
+        ]
+      ],
+      "funding": "US$4M seed announced July 2022; subsequent cumulative total unverified",
+      "employees": "11–50 · Finder profile range",
+      "employeeSource": "https://finder.startupnationcentral.org/company_page/wonder-robotics?section=business",
+      "investors": [
+        "Elron Ventures",
+        "Besadno Investment Group",
+        "BuiltUp Ventures (BUV)"
+      ],
+      "founders": [
+        "Idan Shimon",
+        "Or Epstein"
+      ],
+      "founderDetails": [
+        {
+          "name": "Idan Shimon",
+          "title": "Co-founder and CEO",
+          "url": "https://finder.startupnationcentral.org/company_page/wonder-robotics?section=business"
+        },
+        {
+          "name": "Or Epstein",
+          "title": "Co-founder and CBO",
+          "url": "https://theorg.com/org/wonder-robotics/person/or-epstein"
+        }
+      ],
+      "customers": [],
+      "coverage": "Research profile · 2026-12-14. Company reports BAE Systems hosted it at Farnborough through MassChallenge UK 2026; this does not establish a customer or procurement relationship. Named customers and certifications not verified.",
+      "sources": [
+        [
+          "Official website",
+          "https://www.wonderbotics.com/"
+        ],
+        [
+          "WonderLand",
+          "https://www.wonderbotics.com/wonderland/"
+        ],
+        [
+          "HoverSafe",
+          "https://www.wonderbotics.com/hoversafe/"
+        ],
+        [
+          "OptiPilot",
+          "https://www.wonderbotics.com/optipilot/"
+        ],
+        [
+          "Funding and named investors",
+          "https://finder.startupnationcentral.org/company_page/wonder-robotics?section=lifecycle"
+        ],
+        [
+          "Founding and workforce",
+          "https://finder.startupnationcentral.org/company_page/wonder-robotics?section=business"
+        ],
+        [
+          "Company announcements",
+          "https://www.linkedin.com/company/wonder-robotics/"
+        ],
+        [
+          "Reported office locations",
+          "https://saudi.dealroom.co/companies/wonder_robotics_ltd"
+        ],
+        [
+          "Contact",
+          "https://www.wonderbotics.com/contact-us/"
+        ],
+        [
+          "Published general email",
+          "https://www.crunchbase.com/organization/wonder-robotics"
+        ]
+      ],
+      "events": [
+        {
+          "date": "2022-07",
+          "title": "$4M seed round reported",
+          "url": "https://finder.startupnationcentral.org/company_page/wonder-robotics?section=lifecycle"
+        },
+        {
+          "date": "2026",
+          "title": "Company reports Farnborough participation with BAE Systems through MassChallenge UK",
+          "url": "https://www.linkedin.com/company/wonder-robotics/"
+        }
+      ],
+      "linkedin": "https://www.linkedin.com/company/wonder-robotics/",
+      "contact": {
+        "email": "info@wonderbotics.com",
+        "url": "https://www.wonderbotics.com/contact-us/"
+      },
+      "tags": [
+        "Company",
+        "Dual-use",
+        "Research reconciliation"
+      ],
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "Recorded; founding year differs across sources",
+          "branding": "Logo asset pending",
+          "leadership": "Founder roles recorded",
+          "capital": "Seed round recorded",
+          "workforce": "Reported range",
+          "offerings": "Official product pages recorded",
+          "relationships": "Named investors recorded; customer contracts unverified",
+          "certifications": "Not verified",
+          "liveUI": "Not tested"
+        }
+      },
+      "relationshipLinks": [
+        {
+          "field": "investors",
+          "label": "Elron Ventures",
+          "targetId": "elron-ventures"
+        },
+        {
+          "field": "investors",
+          "label": "Besadno Investment Group",
+          "targetId": "besadno-investment-group"
+        },
+        {
+          "field": "investors",
+          "label": "BuiltUp Ventures (BUV)",
+          "targetId": "builtup-ventures"
+        }
+      ]
+    },
+    {
+      "id": "elron-ventures",
+      "name": "Elron Ventures",
+      "country": "",
+      "origin": "Unverified",
+      "category": "Venture Capital",
+      "ownership": "Unverified",
+      "summary": "Investor named in Wonder Robotics seed funding report.",
+      "website": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "sources": [
+        [
+          "Reported investment",
+          "https://finder.startupnationcentral.org/company_page/wonder-robotics?section=lifecycle"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "besadno-investment-group",
+      "name": "Besadno Investment Group",
+      "country": "",
+      "origin": "Unverified",
+      "category": "Venture Capital",
+      "ownership": "Unverified",
+      "summary": "Investor named in Wonder Robotics seed funding report.",
+      "website": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "sources": [
+        [
+          "Reported investment",
+          "https://finder.startupnationcentral.org/company_page/wonder-robotics?section=lifecycle"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
+    },
+    {
+      "id": "builtup-ventures",
+      "name": "BuiltUp Ventures (BUV)",
+      "country": "",
+      "origin": "Unverified",
+      "category": "Venture Capital",
+      "ownership": "Unverified",
+      "summary": "Investor named in Wonder Robotics seed funding report.",
+      "website": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "sources": [
+        [
+          "Reported investment",
+          "https://finder.startupnationcentral.org/company_page/wonder-robotics?section=lifecycle"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ]
     }
   ],
   "marketResearchTiers": {
