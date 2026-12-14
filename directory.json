@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 36,
+  "revision": 37,
   "companies": [
     {
       "id": "d-fend",
@@ -74907,6 +74907,86 @@
         "Research reconciliation"
       ],
       "parentCompanyId": "israel-ministry-of-defense"
+    },
+    {
+      "id": "attis-aviation",
+      "name": "Attis Aviation",
+      "country": "IL",
+      "origin": "Caesarea, Israel · November 2021 · company registration no. 516477643",
+      "category": "Drones",
+      "ownership": "Privately held · Attis Investments Group affiliation reported; precise equity and parent relationship unverified",
+      "summary": "Israeli unmanned aviation company combining proprietary aircraft development with engineering, certification assistance, flight testing, training and operational services. Its flagship ROC VTOL aircraft marks an expansion from services into proprietary products. CEO Mark Koltun; chairman and CFO Yoram Soffer. Company reports Israeli civil air operator certification.",
+      "website": "https://www.attis-aviation.com/",
+      "logo": "",
+      "offices": [
+        [
+          "Corporate HQ",
+          "IL",
+          "Caesarea, Israel",
+          "10 HaShita Street"
+        ]
+      ],
+      "products": [
+        [
+          "ROC VTOL UAS",
+          "Flagship proprietary unmanned aircraft marketed for civilian and defense aviation",
+          "Air Vehicles",
+          "Hardware"
+        ],
+        [
+          "UAS engineering and development",
+          "Engineering services for unmanned aviation projects",
+          "Air Vehicles",
+          "Services"
+        ],
+        [
+          "Flight testing and certification assistance",
+          "Aviation testing and certification support",
+          "Air Vehicles",
+          "Services"
+        ],
+        [
+          "Pilot training and operational services",
+          "Unmanned aviation training and operations",
+          "Air Vehicles",
+          "Services"
+        ]
+      ],
+      "funding": "US$1.1M reported pre-seed, January 2022 (Startup Nation Central); seed fundraising reported November 2025; closing and subsequent rounds unverified.",
+      "employees": "9 reported November 2025; current headcount unverified",
+      "investors": [],
+      "founders": [
+        "Yoram Soffer",
+        "Zahi Ben Ari",
+        "Omer Dahan",
+        "Mark Koltun"
+      ],
+      "customers": [],
+      "coverage": "Research profile · 2026-12-14. November 2021 founding; January 2022 reported pre-seed; June 2024 Globes product-development coverage; July 2024 reported addition of adviser Brig. Gen. (res.) Neri Horoviz; November 2025 public ROC unveiling and reported ConceptX European manufacturing memorandum of understanding (not a confirmed production contract); 2026 reported continued testing and UVID participation. Attis Investments Ltd. is a reported corporate affiliate, not a confirmed round investor. Israel Innovation Authority support/recipient listing is distinct from equity investment. Private investor names and named customers remain unverified. Editorial questions: services versus proprietary product revenue; ConceptX agreement progress; seed round status; ownership structure; commercial maturity; current headcount; future product portfolio; commercial differentiation. Earlier milestones and funding figures require direct article-level source reconciliation before editorial publication.",
+      "sources": [
+        [
+          "Official company website and product/service information",
+          "https://www.attis-aviation.com/"
+        ],
+        [
+          "Company LinkedIn",
+          "https://www.linkedin.com/company/attis-aviation/"
+        ],
+        [
+          "Israel Innovation Authority company record (registry identifier)",
+          "https://innovationisrael.org.il/en/importWinner/516477643/"
+        ],
+        [
+          "Startup Nation Central company directory (funding research lead)",
+          "https://finder.startupnationcentral.org/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Israel",
+        "Dual-use",
+        "Research reconciliation"
+      ]
     }
   ],
   "marketResearchTiers": {
