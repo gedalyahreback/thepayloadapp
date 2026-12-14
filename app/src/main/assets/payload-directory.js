@@ -184,6 +184,23 @@ function renderInvestmentHistory(c) {
   const link = id => { const company = companies().find(x => x.id === id); return company ? '<a href="#'+encodeURIComponent(id)+'">'+html(company.name)+'</a>' : html(id); };
   return '<section aria-label="Investment history"><h2 class="section-label">Investment History</h2>'+rounds.map(r => '<div class="tile"><strong>'+link(r.investeeId)+'</strong> · '+html(r.roundType)+' · '+profileDate(r.date)+'<p>'+html(r.amount === null ? "Amount undisclosed" : r.currency+" "+r.amount.toLocaleString())+' · '+html(r.status)+'</p><p>'+r.investors.map(i => link(i.companyId)+" ("+html(i.role)+")").join(", ")+'</p>'+r.sources.filter(s=>safeUrl(s[1])).map(s=>'<a href="'+html(safeUrl(s[1]))+'" target="_blank" rel="noopener noreferrer">'+html(s[0])+'</a>').join(" · ")+'</div>').join("")+'</section>';
 }
+function reportedRelationships(c, group) {
+  const rows = [];
+  for (const source of group) {
+    if (!Array.isArray(source.organizationLinks)) continue;
+    for (const edge of source.organizationLinks) {
+      if (!edge || (source.id !== c.id && edge.id !== c.id)) continue;
+      const org = source.id === c.id ? group.find(item => item.id === edge.id) : source;
+      if (!org || !safeUrl(edge.url)) continue;
+      const role = edge.role === "manufacturingPartner" ? "Manufacturing partner"
+        : edge.role === "customerOrPartner" ? (source.id === c.id ? "Customer or partner" : "Vendor or partner") + " · role unspecified" : "";
+      if (!role) continue;
+      rows.push(`<li><a class="relationship-link" href="#${encodeURIComponent(org.id)}">${html(org.name)}</a> — ${role} · ${external(edge.url,source.name+" ↗")}</li>`);
+    }
+  }
+  return rows.length ? `<section aria-label="Reported business relationships"><h2 class="section-label">${c.organizationLinks?.length ? "Customers &amp; Partners" : "Vendors &amp; Partners"}</h2><div class="tile"><ul class="stat-list">${rows.join("")}</ul></div></section>` : "";
+}
+
 function renderProfile(c) {
   const site = safeUrl(c.website);
   const initials = c.name.split(/[\s-]+/).slice(0,2).map(part => part[0]).join("").toUpperCase();
@@ -196,6 +213,7 @@ function renderProfile(c) {
   const subsidiaries = group.filter(item => item.parentCompanyId === c.id).sort((a,b) => a.name.localeCompare(b.name));
   const companyLink = item => `<a href="#${encodeURIComponent(item.id)}">${html(item.name)}</a>`;
   const relationshipPanel = `
+    ${reportedRelationships(c,group)}
     <section aria-label="Corporate relationships">
       <h2 class="section-label">Corporate Relationships</h2>
       <div class="detail-grid">
