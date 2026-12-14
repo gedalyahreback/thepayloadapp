@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 39,
+  "revision": 40,
   "companies": [
     {
       "id": "d-fend",
@@ -75188,7 +75188,30 @@
             ]
           ]
         }
-      }
+      },
+      "employeeSource": "https://www.calcalistech.com/ctechnews/article/b1pktwwj11x",
+      "founderDetails": [
+        {
+          "name": "Yoram Soffer",
+          "title": "Chairman & CFO",
+          "url": "https://www.attis-aviation.com/copy-of-zahi-ben-ari"
+        },
+        {
+          "name": "Zahi Ben Ari",
+          "title": "COO (reported November 2025)",
+          "url": "https://www.calcalistech.com/ctechnews/article/b1pktwwj11x"
+        },
+        {
+          "name": "Omer Dahan",
+          "title": "Chief Flight Operations Officer",
+          "url": "https://finder.startupnationcentral.org/company_page/attis-aviation?section=news"
+        },
+        {
+          "name": "Mark Koltun",
+          "title": "CEO",
+          "url": "https://www.calcalistech.com/ctechnews/article/b1pktwwj11x"
+        }
+      ]
     }
   ],
   "marketResearchTiers": {
