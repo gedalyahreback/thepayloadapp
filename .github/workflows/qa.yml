@@ -14,5 +14,18 @@ jobs:
       - run: node --check app/src/main/assets/payload-directory.js
       - run: cp directory.json /tmp/payload-directory.json
       - run: PAYLOAD_CLIENT_FILE=app/src/main/assets/payload-directory.js PAYLOAD_FEED_FILE=/tmp/payload-directory.json node --test tests/directory-sync.test.mjs
-      - run: java -version
+      - name: Select JDK 17
+        shell: bash
+        run: |
+          test -x "${JAVA_HOME_17_X64:?JDK 17 missing}/bin/java"
+          echo "JAVA_HOME=$JAVA_HOME_17_X64" >> "$GITHUB_ENV"
+          echo "$JAVA_HOME_17_X64/bin" >> "$GITHUB_PATH"
+      - name: Verify JDK and Android SDK
+        shell: bash
+        run: |
+          java -version
+          java -XshowSettings:properties -version 2>&1 | grep -E 'java.specification.version = 17      - run: bash gradlew --no-daemon :app:assembleDebug :app:lintDebug :app:testDebugUnitTest
+
+          sdkmanager --install "platforms;android-35" "build-tools;35.0.0"
+          test -f "${ANDROID_HOME:?Android SDK missing}/platforms/android-35/android.jar"
       - run: bash gradlew --no-daemon :app:assembleDebug :app:lintDebug :app:testDebugUnitTest
