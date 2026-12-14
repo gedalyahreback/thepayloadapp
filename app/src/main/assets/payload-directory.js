@@ -127,6 +127,19 @@ const unknown = "No verified public figure";
 const statList = items => Array.isArray(items) && items.length
   ? `<ol class="stat-list">${items.map(item => `<li>${html(item)}</li>`).join("")}</ol>`
   : "No named entries verified";
+const profileMonths = "𝙹𝙰𝙽 𝙵𝙴𝙱 𝙼𝙰𝚁 𝙰𝙿𝚁 𝙼𝙰𝚈 𝙹𝚄𝙽 𝙹𝚄𝙻 𝙰𝚄𝙶 𝚂𝙴𝙿 𝙾𝙲𝚃 𝙽𝙾𝚅 𝙳𝙴𝙲".split(" ");
+function profileDate(value) {
+  if (typeof value !== "string") return html(value);
+  const match = /^(\d{4})-(0[1-9]|1[0-2])(-(?:0[1-9]|[12]\d|3[01]))?$/.exec(value);
+  if (!match) return html(value);
+  const [,year,month,day=""] = match;
+  const label = year+"-"+profileMonths[Number(month)-1]+day;
+  return `<time datetime="${value}" aria-label="${label.normalize("NFKC")}" style="white-space:nowrap">${label}</time>`;
+}
+function fundingTimeline(events) {
+  const rows = (Array.isArray(events) ? events : []).filter(e => e && typeof e.date === "string" && /funding|fundrais|pre-seed|seed round|investment round/i.test(e.title || "") && safeUrl(e.url));
+  return rows.length ? `<ol>${rows.map(e=>`<li>${profileDate(e.date)} · ${external(e.url,e.title)}</li>`).join("")}</ol>` : "";
+}
 const external = (url, label) => `<a href="${html(safeUrl(url))}" target="_blank" rel="noopener noreferrer">${html(label)} ↗</a>`;
 function mappableOffices(companies) {
   return companies.flatMap(company => (company.offices || [])
@@ -169,7 +182,7 @@ function renderInvestmentHistory(c) {
   const rounds = investmentRounds.filter(r => r.investeeId === c.id || r.investors.some(i => i.companyId === c.id)).sort((a,b) => b.date.localeCompare(a.date));
   if (!rounds.length) return "";
   const link = id => { const company = companies().find(x => x.id === id); return company ? '<a href="#'+encodeURIComponent(id)+'">'+html(company.name)+'</a>' : html(id); };
-  return '<section aria-label="Investment history"><h2 class="section-label">Investment History</h2>'+rounds.map(r => '<div class="tile"><strong>'+link(r.investeeId)+'</strong> · '+html(r.roundType)+' · '+html(r.date)+'<p>'+html(r.amount === null ? "Amount undisclosed" : r.currency+" "+r.amount.toLocaleString())+' · '+html(r.status)+'</p><p>'+r.investors.map(i => link(i.companyId)+" ("+html(i.role)+")").join(", ")+'</p>'+r.sources.filter(s=>safeUrl(s[1])).map(s=>'<a href="'+html(safeUrl(s[1]))+'" target="_blank" rel="noopener noreferrer">'+html(s[0])+'</a>').join(" · ")+'</div>').join("")+'</section>';
+  return '<section aria-label="Investment history"><h2 class="section-label">Investment History</h2>'+rounds.map(r => '<div class="tile"><strong>'+link(r.investeeId)+'</strong> · '+html(r.roundType)+' · '+profileDate(r.date)+'<p>'+html(r.amount === null ? "Amount undisclosed" : r.currency+" "+r.amount.toLocaleString())+' · '+html(r.status)+'</p><p>'+r.investors.map(i => link(i.companyId)+" ("+html(i.role)+")").join(", ")+'</p>'+r.sources.filter(s=>safeUrl(s[1])).map(s=>'<a href="'+html(safeUrl(s[1]))+'" target="_blank" rel="noopener noreferrer">'+html(s[0])+'</a>').join(" · ")+'</div>').join("")+'</section>';
 }
 function renderProfile(c) {
   const site = safeUrl(c.website);
@@ -229,7 +242,7 @@ function renderProfile(c) {
       <p id="profile-product-status" class="small" role="status"></p>
     </section>
     <section aria-label="Company statistics"><h2 class="section-label">Company Stats</h2><dl class="detail-grid company-stats">
-      ${stat("Money Raised", html(c.funding || unknown))}
+      ${stat("Money Raised", html(c.funding || unknown) + fundingTimeline(c.events))}
       ${stat("Employees", html(c.employees || unknown))}
       ${stat("Known Investors", statList(c.investors))}
       ${stat("Founders", statList(c.founders))}
