@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 53,
+  "revision": 54,
   "companies": [
     {
       "id": "d-fend",
@@ -77343,7 +77343,7 @@
         "status": "partial",
         "checks": {
           "identity": "Recorded; founding year differs across sources",
-          "branding": "Logo asset pending",
+          "branding": "User-supplied logo committed to website; live rendering not verified",
           "leadership": "Founder roles recorded",
           "capital": "Seed round recorded",
           "workforce": "Reported range",
@@ -77369,7 +77369,10 @@
           "label": "BuiltUp Ventures (BUV)",
           "targetId": "builtup-ventures"
         }
-      ]
+      ],
+      "logo": "https://thepayload.app/tracker/logos/wonder-robotics.webp",
+      "logoBackground": "#f5ede7",
+      "logoStatus": "User-supplied logo committed to website; live rendering not verified"
     },
     {
       "id": "elron-ventures",
