@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 42,
+  "revision": 43,
   "companies": [
     {
       "id": "d-fend",
@@ -58,7 +58,7 @@
           "Software"
         ]
       ],
-      "funding": "US$65M disclosed funding tracked before acquisition · Oct 2026 estimate",
+      "funding": "Reported cumulative funding differs by source: $67M as of Dec 2024 per Vertex; prior directory estimate $65M. Acquisition excluded.",
       "employees": "201–500 · company LinkedIn range",
       "investors": [
         "Israel Growth Partners",
@@ -115,6 +115,14 @@
         [
           "Founder roles",
           "https://www.ynetnews.com/business/article/s16kxosxzx"
+        ],
+        [
+          "$28M Series B funding",
+          "https://finder.startupnationcentral.org/company_page/d-fend?section=financials"
+        ],
+        [
+          "Investor-reported cumulative funding and headcount",
+          "https://www.vertexventures.co.il/news/d-fend-raises-31-million-to-combat-rising-drone-threats/"
         ]
       ],
       "employeeSource": "https://il.linkedin.com/company/d-fend-solutions",
@@ -146,9 +154,48 @@
           "date": "2026-08-20",
           "title": "Motorola Solutions completed $1.5B acquisition (not funding)",
           "url": "https://www.motorolasolutions.com/newsroom/press-releases/motorola-solutions-completes-acquisition-of-dfend-solutions.html"
+        },
+        {
+          "date": "2019-09",
+          "title": "$28M Series B funding",
+          "url": "https://finder.startupnationcentral.org/company_page/d-fend?section=financials"
         }
       ],
-      "logoSource": "https://d-fendsolutions.com/newsroom/media-kit/"
+      "logoSource": "https://d-fendsolutions.com/newsroom/media-kit/",
+      "investorDetails": [
+        {
+          "name": "Claridge Israel",
+          "url": "https://finder.startupnationcentral.org/company_page/d-fend?section=financials"
+        },
+        {
+          "name": "Vertex Ventures Israel",
+          "url": "https://finder.startupnationcentral.org/company_page/d-fend?section=financials"
+        },
+        {
+          "name": "Israel Growth Partners",
+          "url": "https://d-fendsolutions.com/press_releases/d-fend-solutions-raises-31m-to-fortify-cyber-counter-drone-technology-and-market-leadership/"
+        },
+        {
+          "name": "Vertex Growth",
+          "url": "https://d-fendsolutions.com/press_releases/d-fend-solutions-raises-31m-to-fortify-cyber-counter-drone-technology-and-market-leadership/"
+        }
+      ],
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "recorded",
+          "branding": "URL recorded; visual verification pending",
+          "leadership": "roles recorded; current status requires review",
+          "capital": "events recorded; full round reconciliation pending",
+          "workforce": "source recorded",
+          "offerings": "recorded; individual source audit pending",
+          "relationships": "claim-level source audit pending",
+          "certifications": "not yet assessed",
+          "liveUI": "not tested"
+        }
+      }
     },
     {
       "id": "xtend",
@@ -200,7 +247,8 @@
         "NFX",
         "TAU Ventures",
         "Clal-Tech",
-        "Protego Ventures"
+        "Protego Ventures",
+        "Union Tech Ventures"
       ],
       "founders": [
         "Aviv Shapira",
@@ -288,7 +336,37 @@
           "url": "https://www.ynetnews.com/tech-and-digital/article/bjkpkuf8we"
         }
       ],
-      "logoSource": "https://brandfetch.com/xtend.me"
+      "logoSource": "https://brandfetch.com/xtend.me",
+      "investorDetails": [
+        {
+          "name": "Chartered Group",
+          "url": "https://finder.startupnationcentral.org/company_page/xtend?section=business"
+        },
+        {
+          "name": "Clal-Tech",
+          "url": "https://finder.startupnationcentral.org/company_page/xtend?section=business"
+        },
+        {
+          "name": "Union Tech Ventures",
+          "url": "https://finder.startupnationcentral.org/company_page/xtend?section=business"
+        }
+      ],
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "recorded",
+          "branding": "image URL unresolved",
+          "leadership": "roles recorded; current status requires review",
+          "capital": "events recorded; full round reconciliation pending",
+          "workforce": "source recorded",
+          "offerings": "recorded; individual source audit pending",
+          "relationships": "claim-level source audit pending",
+          "certifications": "not yet assessed",
+          "liveUI": "not tested"
+        }
+      }
     },
     {
       "id": "axon-vision",
@@ -370,7 +448,23 @@
           "url": "https://innovationisrael.org.il/en/importWinner/515697936/"
         }
       ],
-      "logoSource": "https://www.axon-vision.com/"
+      "logoSource": "https://www.axon-vision.com/",
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "recorded",
+          "branding": "image URL unresolved",
+          "leadership": "roles recorded; current status requires review",
+          "capital": "events incomplete",
+          "workforce": "source recorded",
+          "offerings": "recorded; individual source audit pending",
+          "relationships": "claim-level source audit pending",
+          "certifications": "not yet assessed",
+          "liveUI": "not tested"
+        }
+      }
     },
     {
       "id": "thirdeye",
@@ -458,7 +552,23 @@
           "url": "https://finder.startupnationcentral.org/company_page/thirdeye-systems?section=team"
         }
       ],
-      "logoSource": "https://unmannedmagazine.com/companies/thirdeye-systems/"
+      "logoSource": "https://unmannedmagazine.com/companies/thirdeye-systems/",
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "recorded",
+          "branding": "image URL unresolved",
+          "leadership": "roles recorded; current status requires review",
+          "capital": "events recorded; full round reconciliation pending",
+          "workforce": "source recorded",
+          "offerings": "recorded; individual source audit pending",
+          "relationships": "claim-level source audit pending",
+          "certifications": "not yet assessed",
+          "liveUI": "not tested"
+        }
+      }
     },
     {
       "id": "parazero",
@@ -574,7 +684,23 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1916241/000121390026034382/ea028344202ex99-1.htm"
         }
       ],
-      "logoSource": "https://parazero.com/investor-relations/"
+      "logoSource": "https://parazero.com/investor-relations/",
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "recorded",
+          "branding": "image URL unresolved",
+          "leadership": "roles incomplete",
+          "capital": "events recorded; full round reconciliation pending",
+          "workforce": "source recorded",
+          "offerings": "recorded; individual source audit pending",
+          "relationships": "claim-level source audit pending",
+          "certifications": "not yet assessed",
+          "liveUI": "not tested"
+        }
+      }
     },
     {
       "id": "high-lander",
@@ -657,6 +783,10 @@
         [
           "2026-10-19 — $30M cumulative funding announced (not a single round)",
           "https://www.prnewswire.com/news-releases/high-lander-announces-it-has-reached-a-total-of-30-million-in-funding-302912395.html"
+        ],
+        [
+          "$16M additional funding reported; $30M cumulative",
+          "https://www.calcalistech.com/ctechnews/article/rkjonj7nge"
         ]
       ],
       "employeeSource": "https://www.linkedin.com/company/high-lander",
@@ -678,9 +808,36 @@
           "date": "2026-10-19",
           "title": "$30M cumulative funding announced (not a single round)",
           "url": "https://www.prnewswire.com/news-releases/high-lander-announces-it-has-reached-a-total-of-30-million-in-funding-302912395.html"
+        },
+        {
+          "date": "2026-10-19",
+          "title": "$16M additional funding reported; $30M cumulative",
+          "url": "https://www.calcalistech.com/ctechnews/article/rkjonj7nge"
         }
       ],
-      "logoSource": "https://www.highlander.io/"
+      "logoSource": "https://www.highlander.io/",
+      "investorDetails": [
+        {
+          "name": "EDGE Group",
+          "url": "https://www.calcalistech.com/ctechnews/article/rkjonj7nge"
+        }
+      ],
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "recorded",
+          "branding": "image URL unresolved",
+          "leadership": "roles recorded; current status requires review",
+          "capital": "events recorded; full round reconciliation pending",
+          "workforce": "source recorded",
+          "offerings": "recorded; individual source audit pending",
+          "relationships": "claim-level source audit pending",
+          "certifications": "not yet assessed",
+          "liveUI": "not tested"
+        }
+      }
     },
     {
       "id": "elsight",
@@ -772,7 +929,23 @@
           "url": "https://www.elsight.com/about-us/"
         }
       ],
-      "logoSource": "https://brandfetch.com/elsight.com"
+      "logoSource": "https://brandfetch.com/elsight.com",
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "recorded",
+          "branding": "image URL unresolved",
+          "leadership": "roles recorded; current status requires review",
+          "capital": "events incomplete",
+          "workforce": "source recorded",
+          "offerings": "recorded; individual source audit pending",
+          "relationships": "claim-level source audit pending",
+          "certifications": "not yet assessed",
+          "liveUI": "not tested"
+        }
+      }
     },
     {
       "id": "kela",
@@ -804,7 +977,10 @@
         "Stripes",
         "D1 Capital Partners",
         "Sequoia Capital",
-        "Lux Capital"
+        "Lux Capital",
+        "In-Q-Tel",
+        "Bill Ackman",
+        "Eric Schmidt"
       ],
       "founders": [
         "Alon Dror",
@@ -882,7 +1058,49 @@
         }
       ],
       "logoSource": "https://www.luxcapital.com/companies/kela-technologies",
-      "logo": "https://res.cloudinary.com/dvujqu8pe/image/upload/h_80%2Cf_auto/Companies/kela-technologies-logo"
+      "logo": "https://res.cloudinary.com/dvujqu8pe/image/upload/h_80%2Cf_auto/Companies/kela-technologies-logo",
+      "investorDetails": [
+        {
+          "name": "In-Q-Tel",
+          "url": "https://www.calcalistech.com/ctechnews/article/ryokqhuagx"
+        },
+        {
+          "name": "Bill Ackman",
+          "url": "https://www.calcalistech.com/ctechnews/article/ryokqhuagx"
+        },
+        {
+          "name": "Eric Schmidt",
+          "url": "https://www.calcalistech.com/ctechnews/article/ryokqhuagx"
+        },
+        {
+          "name": "D1 Capital Partners",
+          "url": "https://www.calcalistech.com/ctechnews/article/ryokqhuagx"
+        },
+        {
+          "name": "Sequoia Capital",
+          "url": "https://www.calcalistech.com/ctechnews/article/ryokqhuagx"
+        },
+        {
+          "name": "Lux Capital",
+          "url": "https://www.calcalistech.com/ctechnews/article/ryokqhuagx"
+        }
+      ],
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "recorded",
+          "branding": "URL recorded; visual verification pending",
+          "leadership": "roles recorded; current status requires review",
+          "capital": "events recorded; full round reconciliation pending",
+          "workforce": "source recorded",
+          "offerings": "recorded; individual source audit pending",
+          "relationships": "claim-level source audit pending",
+          "certifications": "not yet assessed",
+          "liveUI": "not tested"
+        }
+      }
     },
     {
       "id": "aitan",
@@ -969,7 +1187,23 @@
           "url": "https://www.ynetnews.com/tech-and-digital/article/skpgor000gl"
         }
       ],
-      "logoSource": "https://www.israeldronenation.com/en/company/aitan/"
+      "logoSource": "https://www.israeldronenation.com/en/company/aitan/",
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "recorded",
+          "branding": "image URL unresolved",
+          "leadership": "roles incomplete",
+          "capital": "events recorded; full round reconciliation pending",
+          "workforce": "source recorded",
+          "offerings": "recorded; individual source audit pending",
+          "relationships": "claim-level source audit pending",
+          "certifications": "not yet assessed",
+          "liveUI": "not tested"
+        }
+      }
     },
     {
       "id": "airobotics",
@@ -1087,7 +1321,23 @@
       ],
       "logoSource": "https://commons.wikimedia.org/wiki/File:Airobotics_logo.png",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Airobotics_logo.png",
-      "logoStatus": "Historical company logo (2017); current branding not verified"
+      "logoStatus": "Historical company logo (2017); current branding not verified",
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "recorded",
+          "branding": "URL recorded; visual verification pending",
+          "leadership": "roles recorded; current status requires review",
+          "capital": "events recorded; full round reconciliation pending",
+          "workforce": "source recorded",
+          "offerings": "recorded; individual source audit pending",
+          "relationships": "claim-level source audit pending",
+          "certifications": "not yet assessed",
+          "liveUI": "not tested"
+        }
+      }
     },
     {
       "id": "skyfall",
@@ -1164,7 +1414,23 @@
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
         ]
       ],
-      "logoSource": "https://bavovna.ai/manufactures/skyfall/"
+      "logoSource": "https://bavovna.ai/manufactures/skyfall/",
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "recorded",
+          "branding": "URL recorded; visual verification pending",
+          "leadership": "roles incomplete",
+          "capital": "events incomplete",
+          "workforce": "source or count incomplete",
+          "offerings": "recorded; individual source audit pending",
+          "relationships": "claim-level source audit pending",
+          "certifications": "not yet assessed",
+          "liveUI": "not tested"
+        }
+      }
     },
     {
       "id": "buntar",
@@ -1197,7 +1463,7 @@
         ]
       ],
       "funding": "US$30M total · company announcement, Oct 2026",
-      "employees": "11–50 · company profile range",
+      "employees": "Hundreds of employees reported October 2026; exact count unknown",
       "investors": [
         "Freedom Fund VC",
         "Gardar Venture Capital",
@@ -1247,7 +1513,7 @@
           "https://defencebuilder.com/news/buntar-aerospace-ceo-ivan-kaunov-joins-db-accelerator-batch-4.0-as-a-1-1-mentor"
         ]
       ],
-      "employeeSource": "https://www.linkedin.com/company/buntar-aerospace",
+      "employeeSource": "https://www.axios.com/2026/10/07/ukrainian-defense-tech-buntar-drone",
       "linkedin": "https://www.linkedin.com/company/buntar-aerospace",
       "founderDetails": [
         {
@@ -1273,7 +1539,29 @@
           "url": "https://www.estvca.ee/news/iron-wolf-capital-joins-buntar-aerospace-s-usd16-million-funding-round"
         }
       ],
-      "logoSource": "https://aventure.vc/companies/buntar-aerospace-kyiv-ua/website"
+      "logoSource": "https://aventure.vc/companies/buntar-aerospace-kyiv-ua/website",
+      "investorDetails": [
+        {
+          "name": "Freedom Fund VC",
+          "url": "https://www.axios.com/2026/10/07/ukrainian-defense-tech-buntar-drone"
+        }
+      ],
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "recorded",
+          "branding": "image URL unresolved",
+          "leadership": "roles recorded; current status requires review",
+          "capital": "events recorded; full round reconciliation pending",
+          "workforce": "source recorded",
+          "offerings": "recorded; individual source audit pending",
+          "relationships": "claim-level source audit pending",
+          "certifications": "not yet assessed",
+          "liveUI": "not tested"
+        }
+      }
     },
     {
       "id": "sine",
@@ -75538,7 +75826,23 @@
           "url": "https://www.attis-aviation.com/"
         }
       ],
-      "logoSource": "https://theorg.com/org/attis-aviation"
+      "logoSource": "https://theorg.com/org/attis-aviation",
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "identity": "recorded",
+          "branding": "image URL unresolved",
+          "leadership": "roles recorded; current status requires review",
+          "capital": "events recorded; full round reconciliation pending",
+          "workforce": "source recorded",
+          "offerings": "recorded; individual source audit pending",
+          "relationships": "claim-level source audit pending",
+          "certifications": "recorded; scope review pending",
+          "liveUI": "not tested"
+        }
+      }
     }
   ],
   "marketResearchTiers": {
