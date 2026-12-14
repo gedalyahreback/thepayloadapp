@@ -185,7 +185,7 @@ function renderProfile(c) {
       <h2 class="section-label">Corporate Relationships</h2>
       <div class="detail-grid">
         ${stat("Parent Company", parent ? companyLink(parent) : "No parent verified")}
-        ${stat("Subsidiaries / Operating Companies", subsidiaries.length ? subsidiaries.map(companyLink).join("<br>") : "None documented")}
+        ${stat("Subsidiaries / Operating Companies / Affiliations", [...subsidiaries.map(companyLink), ...(Array.isArray(c.affiliations) ? c.affiliations.filter(a=>a && typeof a.name==="string").map(a=>{const match=group.find(x=>x.id!==c.id&&(x.id===a.companyId||x.name.toLowerCase()===a.name.toLowerCase()));return (match?companyLink(match):html(a.name))+" — "+html(a.type||"Affiliation")+(safeUrl(a.url)?" · "+external(a.url,"Source"):"");}):[])].join("<br>") || "None documented")}
       </div>
       ${c.id === "ondas-autonomous-systems" ? '<p class="small">Operating group, not necessarily the immediate legal owner of every company. See Ondas SEC filings.</p>' : ""}
     </section>`;
