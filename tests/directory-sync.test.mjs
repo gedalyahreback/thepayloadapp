@@ -2,7 +2,7 @@ import {readFileSync} from "node:fs";
 import vm from "node:vm";
 import assert from "node:assert/strict";
 import test from "node:test";
-const source = readFileSync(process.argv[2] || "public/tracker/payload-directory.js","utf8");
+const source = readFileSync(process.env.PAYLOAD_CLIENT_FILE || "public/tracker/payload-directory.js","utf8");
 const extract=(start,end)=>{const a=source.indexOf(start),b=source.indexOf(end,a);assert(a>=0&&b>a);return source.slice(a,b)};
 const validator=extract("function validDirectory(","function directoryStatus(");
 const countries=extract("const countryCodes = [","const countries = ");
@@ -20,4 +20,4 @@ test("valid new revision applies and persists",async()=>{const h=harness();await
 test("storage failure cannot prevent valid online update",async()=>{const h=harness(feed,{quota:true});await h.run();assert.equal(h.results().applied,37);assert.equal(h.results().writes,0);assert.match(h.results().status,/offline cache unavailable/)});
 test("stale and invalid updates preserve current revision",async()=>{for(const data of [{...feed,revision:35},{...feed,companies:[company,company]}]){const h=harness(data);await h.run();assert.equal(h.results().applied,36);assert.equal(h.results().writes,0);assert.match(h.results().status,/Update unavailable/)}});
 test("offline does not fetch or replace cache",async()=>{const h=harness(feed,{offline:true});await h.run();assert.equal(h.results().requests,0);assert.equal(h.results().applied,36)});
-test("canonical feed contract when provided",()=>{const path=process.env.PAYLOAD_FEED_FILE;if(!path)return;const d=JSON.parse(readFileSync(path,"utf8"));assert(harness().context.validDirectory(d));assert(d.revision>=37);assert(d.companies.some(c=>c.id==="attis-aviation"));const ids=new Set(d.companies.map(c=>c.id));for(const c of d.companies)if(c.parentCompanyId)assert(ids.has(c.parentCompanyId),"dangling parent: "+c.id)});
+test("canonical feed contract", {skip:!process.env.PAYLOAD_FEED_FILE},()=>{const path=process.env.PAYLOAD_FEED_FILE;const d=JSON.parse(readFileSync(path,"utf8"));assert(harness().context.validDirectory(d));assert(d.revision>=37);assert(d.companies.some(c=>c.id==="attis-aviation"));const ids=new Set(d.companies.map(c=>c.id));for(const c of d.companies)if(c.parentCompanyId)assert(ids.has(c.parentCompanyId),"dangling parent: "+c.id)});
