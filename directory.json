@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 41,
+  "revision": 42,
   "companies": [
     {
       "id": "d-fend",
@@ -147,7 +147,8 @@
           "title": "Motorola Solutions completed $1.5B acquisition (not funding)",
           "url": "https://www.motorolasolutions.com/newsroom/press-releases/motorola-solutions-completes-acquisition-of-dfend-solutions.html"
         }
-      ]
+      ],
+      "logoSource": "https://d-fendsolutions.com/newsroom/media-kit/"
     },
     {
       "id": "xtend",
@@ -286,7 +287,8 @@
           "title": "$30M funding round reported",
           "url": "https://www.ynetnews.com/tech-and-digital/article/bjkpkuf8we"
         }
-      ]
+      ],
+      "logoSource": "https://brandfetch.com/xtend.me"
     },
     {
       "id": "axon-vision",
@@ -367,7 +369,8 @@
           "title": "CTO and co-founder (authority listing)",
           "url": "https://innovationisrael.org.il/en/importWinner/515697936/"
         }
-      ]
+      ],
+      "logoSource": "https://www.axon-vision.com/"
     },
     {
       "id": "thirdeye",
@@ -454,7 +457,8 @@
           "title": "EDGE stake investment reported; timing and closing history require reconciliation",
           "url": "https://finder.startupnationcentral.org/company_page/thirdeye-systems?section=team"
         }
-      ]
+      ],
+      "logoSource": "https://unmannedmagazine.com/companies/thirdeye-systems/"
     },
     {
       "id": "parazero",
@@ -569,7 +573,8 @@
           "title": "Approximately $7.5M gross proceeds from registered direct offerings reported",
           "url": "https://www.sec.gov/Archives/edgar/data/1916241/000121390026034382/ea028344202ex99-1.htm"
         }
-      ]
+      ],
+      "logoSource": "https://parazero.com/investor-relations/"
     },
     {
       "id": "high-lander",
@@ -593,13 +598,15 @@
           "Vega UTM",
           "Uncrewed traffic management",
           "Airspace & Fleet Management",
-          "Software"
+          "Software",
+          "https://www.highlander.io/"
         ],
         [
           "Orion DFM",
           "Drone fleet management",
           "Airspace & Fleet Management",
-          "Software"
+          "Software",
+          "https://www.highlander.io/"
         ],
         [
           "Andromeda",
@@ -672,7 +679,8 @@
           "title": "$30M cumulative funding announced (not a single round)",
           "url": "https://www.prnewswire.com/news-releases/high-lander-announces-it-has-reached-a-total-of-30-million-in-funding-302912395.html"
         }
-      ]
+      ],
+      "logoSource": "https://www.highlander.io/"
     },
     {
       "id": "elsight",
@@ -696,7 +704,8 @@
           "Halo",
           "Connectivity platform that combines available cellular, satellite and radio links",
           "Navigation & Communications",
-          "Hardware"
+          "Hardware",
+          "https://www.elsight.com/"
         ],
         [
           "Halo / Mayhem 10 integration",
@@ -704,6 +713,13 @@
           "Navigation & Communications",
           "Hardware",
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
+        ],
+        [
+          "AllSight",
+          "Connectivity management platform",
+          "Navigation & Communications",
+          "Software",
+          "https://www.elsight.com/"
         ]
       ],
       "funding": "US$60.52M across reported financings · Finder estimate",
@@ -755,7 +771,8 @@
           "title": "Co-founder and CTO",
           "url": "https://www.elsight.com/about-us/"
         }
-      ]
+      ],
+      "logoSource": "https://brandfetch.com/elsight.com"
     },
     {
       "id": "kela",
@@ -765,7 +782,7 @@
       "category": "Command & Control",
       "ownership": "Private",
       "summary": "Builds command-and-control software that integrates sensors and other defense systems.",
-      "website": "https://kelasys.com/",
+      "website": "https://kela.io/",
       "offices": [
         [
           "Corporate HQ",
@@ -863,7 +880,9 @@
           "title": "$200M funding round reported",
           "url": "https://www.calcalist.co.il/calcalistech/article/bkbbeqdczl"
         }
-      ]
+      ],
+      "logoSource": "https://www.luxcapital.com/companies/kela-technologies",
+      "logo": "https://res.cloudinary.com/dvujqu8pe/image/upload/h_80%2Cf_auto/Companies/kela-technologies-logo"
     },
     {
       "id": "aitan",
@@ -949,7 +968,8 @@
           "title": "$54M cumulative funding reported",
           "url": "https://www.ynetnews.com/tech-and-digital/article/skpgor000gl"
         }
-      ]
+      ],
+      "logoSource": "https://www.israeldronenation.com/en/company/aitan/"
     },
     {
       "id": "airobotics",
@@ -1064,7 +1084,10 @@
           "title": "Ondas acquisition completed (not funding)",
           "url": "https://ir.ondas.com/press-releases/detail/108/ondas-holdings-completes-acquisition-of-airobotics"
         }
-      ]
+      ],
+      "logoSource": "https://commons.wikimedia.org/wiki/File:Airobotics_logo.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Airobotics_logo.png",
+      "logoStatus": "Historical company logo (2017); current branding not verified"
     },
     {
       "id": "skyfall",
@@ -1140,7 +1163,8 @@
           "Product coverage",
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
         ]
-      ]
+      ],
+      "logoSource": "https://bavovna.ai/manufactures/skyfall/"
     },
     {
       "id": "buntar",
@@ -1248,7 +1272,8 @@
           "title": "$16M funding round",
           "url": "https://www.estvca.ee/news/iron-wolf-capital-joins-buntar-aerospace-s-usd16-million-funding-round"
         }
-      ]
+      ],
+      "logoSource": "https://aventure.vc/companies/buntar-aerospace-kyiv-ua/website"
     },
     {
       "id": "sine",
@@ -75495,24 +75520,25 @@
         {
           "name": "Yoram Soffer",
           "title": "Chairman & CFO",
-          "url": "https://www.attis-aviation.com/copy-of-zahi-ben-ari"
+          "url": "https://www.attis-aviation.com/"
         },
         {
           "name": "Zahi Ben Ari",
-          "title": "COO (reported November 2025)",
-          "url": "https://www.calcalistech.com/ctechnews/article/b1pktwwj11x"
+          "title": "COO",
+          "url": "https://www.attis-aviation.com/"
         },
         {
           "name": "Omer Dahan",
           "title": "Chief Flight Operations Officer",
-          "url": "https://finder.startupnationcentral.org/company_page/attis-aviation?section=news"
+          "url": "https://www.attis-aviation.com/"
         },
         {
           "name": "Mark Koltun",
           "title": "CEO",
-          "url": "https://www.calcalistech.com/ctechnews/article/b1pktwwj11x"
+          "url": "https://www.attis-aviation.com/"
         }
-      ]
+      ],
+      "logoSource": "https://theorg.com/org/attis-aviation"
     }
   ],
   "marketResearchTiers": {
