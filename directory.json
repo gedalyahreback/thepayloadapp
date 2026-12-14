@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 40,
+  "revision": 41,
   "companies": [
     {
       "id": "d-fend",
@@ -111,7 +111,42 @@
         [
           "U.S. Secret Service purchase order",
           "https://www.highergov.com/contract/70US0924P70092004/"
+        ],
+        [
+          "Founder roles",
+          "https://www.ynetnews.com/business/article/s16kxosxzx"
         ]
+      ],
+      "employeeSource": "https://il.linkedin.com/company/d-fend-solutions",
+      "linkedin": "https://il.linkedin.com/company/d-fend-solutions",
+      "founderDetails": [
+        {
+          "name": "Zohar Halachmi",
+          "title": "Co-founder, chairman and CEO",
+          "url": "https://www.ynetnews.com/business/article/s16kxosxzx"
+        },
+        {
+          "name": "Assaf Monsa",
+          "title": "Co-founder, CTO and EVP R&D (reported)",
+          "url": "https://www.ynetnews.com/business/article/s16kxosxzx"
+        },
+        {
+          "name": "Yaniv Benbenisti",
+          "title": "Co-founder, president and chief product officer (reported)",
+          "url": "https://www.ynetnews.com/business/article/s16kxosxzx"
+        }
+      ],
+      "events": [
+        {
+          "date": "2024-12-04",
+          "title": "$31M initial closing of investment round",
+          "url": "https://d-fendsolutions.com/press_releases/d-fend-solutions-raises-31m-to-fortify-cyber-counter-drone-technology-and-market-leadership/"
+        },
+        {
+          "date": "2026-08-20",
+          "title": "Motorola Solutions completed $1.5B acquisition (not funding)",
+          "url": "https://www.motorolasolutions.com/newsroom/press-releases/motorola-solutions-completes-acquisition-of-dfend-solutions.html"
+        }
       ]
     },
     {
@@ -207,7 +242,50 @@
         [
           "Funding including merger",
           "https://www.globes.co.il/news/article.aspx?did=1001554538"
+        ],
+        [
+          "2024-05-10 — $40M Series B",
+          "https://www.prnewswire.com/il/news-releases/xtend-secures-40m-to-redefine-robotics-with-ai-powered-common-sense-302141704.html"
+        ],
+        [
+          "2025-07 — $30M funding round reported",
+          "https://www.ynetnews.com/tech-and-digital/article/bjkpkuf8we"
         ]
+      ],
+      "employeeSource": "https://www.calcalist.co.il/calcalistech/article/skjjhqutgg",
+      "founderDetails": [
+        {
+          "name": "Aviv Shapira",
+          "title": "Co-founder and CEO",
+          "url": "https://www.prnewswire.com/il/news-releases/xtend-secures-40m-to-redefine-robotics-with-ai-powered-common-sense-302141704.html"
+        },
+        {
+          "name": "Matteo Shapira",
+          "title": "Co-founder and CXO",
+          "url": "https://www.prnewswire.com/il/news-releases/xtend-secures-40m-to-redefine-robotics-with-ai-powered-common-sense-302141704.html"
+        },
+        {
+          "name": "Rubi Liani",
+          "title": "Co-founder and CTO (2024 announcement)",
+          "url": "https://www.prnewswire.com/il/news-releases/xtend-secures-40m-to-redefine-robotics-with-ai-powered-common-sense-302141704.html"
+        },
+        {
+          "name": "Adir Tubi",
+          "title": "Co-founder and CQO (2024 announcement)",
+          "url": "https://www.prnewswire.com/il/news-releases/xtend-secures-40m-to-redefine-robotics-with-ai-powered-common-sense-302141704.html"
+        }
+      ],
+      "events": [
+        {
+          "date": "2024-05-10",
+          "title": "$40M Series B",
+          "url": "https://www.prnewswire.com/il/news-releases/xtend-secures-40m-to-redefine-robotics-with-ai-powered-common-sense-302141704.html"
+        },
+        {
+          "date": "2025-07",
+          "title": "$30M funding round reported",
+          "url": "https://www.ynetnews.com/tech-and-digital/article/bjkpkuf8we"
+        }
       ]
     },
     {
@@ -281,6 +359,14 @@
           "Company size and ForceField",
           "https://finder.startupnationcentral.org/company_page/axon-vision?section=business"
         ]
+      ],
+      "employeeSource": "https://finder.startupnationcentral.org/company_page/axon-vision?section=business",
+      "founderDetails": [
+        {
+          "name": "Ido Rozenberg",
+          "title": "CTO and co-founder (authority listing)",
+          "url": "https://innovationisrael.org.il/en/importWinner/515697936/"
+        }
       ]
     },
     {
@@ -338,7 +424,36 @@
         [
           "Employee data",
           "https://stockanalysis.com/quote/tlv/THES/employees/"
+        ],
+        [
+          "2025-01 — EDGE stake investment reported; timing and closing history require reconciliation",
+          "https://finder.startupnationcentral.org/company_page/thirdeye-systems?section=team"
         ]
+      ],
+      "employeeSource": "https://stockanalysis.com/quote/tlv/THES/employees/",
+      "founderDetails": [
+        {
+          "name": "Lior Segal",
+          "title": "Co-founder and CEO",
+          "url": "https://finder.startupnationcentral.org/company_page/thirdeye-systems?section=team"
+        },
+        {
+          "name": "Yoel Motola",
+          "title": "Co-founder",
+          "url": "https://finder.startupnationcentral.org/company_page/thirdeye-systems?section=team"
+        },
+        {
+          "name": "Gil Barak",
+          "title": "Co-founder",
+          "url": "https://finder.startupnationcentral.org/company_page/thirdeye-systems?section=team"
+        }
+      ],
+      "events": [
+        {
+          "date": "2025-01",
+          "title": "EDGE stake investment reported; timing and closing history require reconciliation",
+          "url": "https://finder.startupnationcentral.org/company_page/thirdeye-systems?section=team"
+        }
       ]
     },
     {
@@ -392,7 +507,7 @@
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
         ]
       ],
-      "funding": "US$5.3M gross across two 2025 registered offerings · lifetime total unverified",
+      "funding": "US$5.3M gross across two 2025 registered offerings; approximately $7.5M in 2026 registered direct offerings reported in SEC exhibit; lifetime total unverified.",
       "employees": "22 full-time · Mar 2026 filing",
       "investors": [],
       "founders": [
@@ -436,7 +551,24 @@
         [
           "Product coverage",
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
+        ],
+        [
+          "2026 — Approximately $7.5M gross proceeds from registered direct offerings reported",
+          "https://www.sec.gov/Archives/edgar/data/1916241/000121390026034382/ea028344202ex99-1.htm"
         ]
+      ],
+      "employeeSource": "https://www.sec.gov/Archives/edgar/data/1916241/000121390026034376/ea0282637-20f_parazero.htm",
+      "events": [
+        {
+          "date": "2025",
+          "title": "$5.3M gross proceeds from two registered offerings (historical aggregate)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1916241/000121390026034376/ea0282637-20f_parazero.htm"
+        },
+        {
+          "date": "2026",
+          "title": "Approximately $7.5M gross proceeds from registered direct offerings reported",
+          "url": "https://www.sec.gov/Archives/edgar/data/1916241/000121390026034382/ea028344202ex99-1.htm"
+        }
       ]
     },
     {
@@ -514,7 +646,32 @@
         [
           "Product coverage",
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
+        ],
+        [
+          "2026-10-19 — $30M cumulative funding announced (not a single round)",
+          "https://www.prnewswire.com/news-releases/high-lander-announces-it-has-reached-a-total-of-30-million-in-funding-302912395.html"
         ]
+      ],
+      "employeeSource": "https://www.linkedin.com/company/high-lander",
+      "linkedin": "https://www.linkedin.com/company/high-lander",
+      "founderDetails": [
+        {
+          "name": "Alon Abelson",
+          "title": "CEO and co-founder",
+          "url": "https://innovationisrael.org.il/en/importWinner/515916930/"
+        },
+        {
+          "name": "Ido Yahalomi",
+          "title": "Co-CTO and co-founder (authority listing)",
+          "url": "https://innovationisrael.org.il/en/importWinner/515916930/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-19",
+          "title": "$30M cumulative funding announced (not a single round)",
+          "url": "https://www.prnewswire.com/news-releases/high-lander-announces-it-has-reached-a-total-of-30-million-in-funding-302912395.html"
+        }
       ]
     },
     {
@@ -585,6 +742,19 @@
           "Product coverage",
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
         ]
+      ],
+      "employeeSource": "https://finder.startupnationcentral.org/company_page/elsight?section=news",
+      "founderDetails": [
+        {
+          "name": "Nir Gabay",
+          "title": "Co-founder",
+          "url": "https://www.elsight.com/about-us/"
+        },
+        {
+          "name": "Roee Kashi",
+          "title": "Co-founder and CTO",
+          "url": "https://www.elsight.com/about-us/"
+        }
       ]
     },
     {
@@ -645,7 +815,54 @@
         [
           "Named government tender",
           "https://www.calcalistech.com/ctechnews/article/byjpzaxnfe"
+        ],
+        [
+          "2024-2025 — $100M raised in first year (reported cumulative)",
+          "https://www.calcalistech.com/ctechnews/article/ryokqhuagx"
+        ],
+        [
+          "2026-05 — $200M funding round reported",
+          "https://www.calcalist.co.il/calcalistech/article/bkbbeqdczl"
+        ],
+        [
+          "Founder roles",
+          "https://en.globes.co.il/en/article-4-Kela-Technologies-An-integrated-defense-platform-1001545976"
         ]
+      ],
+      "employeeSource": "https://en.globes.co.il/en/article-israeli-defense-tech-co-kela-raising-200m-at-12b-valuation-1001542138",
+      "founderDetails": [
+        {
+          "name": "Alon Dror",
+          "title": "Co-founder",
+          "url": "https://en.globes.co.il/en/article-4-Kela-Technologies-An-integrated-defense-platform-1001545976"
+        },
+        {
+          "name": "Hamutal Meridor",
+          "title": "Co-founder",
+          "url": "https://en.globes.co.il/en/article-4-Kela-Technologies-An-integrated-defense-platform-1001545976"
+        },
+        {
+          "name": "Omer Bar-Ilan",
+          "title": "Co-founder, VP R&D (reported)",
+          "url": "https://en.globes.co.il/en/article-4-Kela-Technologies-An-integrated-defense-platform-1001545976"
+        },
+        {
+          "name": "Jason Manne",
+          "title": "Co-founder, head of Product (reported)",
+          "url": "https://en.globes.co.il/en/article-4-Kela-Technologies-An-integrated-defense-platform-1001545976"
+        }
+      ],
+      "events": [
+        {
+          "date": "2024-2025",
+          "title": "$100M raised in first year (reported cumulative)",
+          "url": "https://www.calcalistech.com/ctechnews/article/ryokqhuagx"
+        },
+        {
+          "date": "2026-05",
+          "title": "$200M funding round reported",
+          "url": "https://www.calcalist.co.il/calcalistech/article/bkbbeqdczl"
+        }
       ]
     },
     {
@@ -672,7 +889,7 @@
           "Software"
         ]
       ],
-      "funding": "US$41M announced round · Sep 2026",
+      "funding": "$54M cumulative reported December 2026; includes reported $41M round. Predecessor and current leadership distinguished.",
       "employees": "7 at the time of the eyesAtop acquisition, per Ynet · current count unverified",
       "investors": [
         "Deep33",
@@ -710,7 +927,28 @@
         [
           "Official site",
           "https://aitansystems.com/"
+        ],
+        [
+          "2026-12 — $54M cumulative funding reported",
+          "https://www.ynetnews.com/tech-and-digital/article/skpgor000gl"
+        ],
+        [
+          "Current co-CEOs and cumulative funding",
+          "https://www.ynetnews.com/tech-and-digital/article/skpgor000gl"
         ]
+      ],
+      "employeeSource": "https://www.ynetnews.com/tech-and-digital/article/hja7h3dufg",
+      "events": [
+        {
+          "date": "2026",
+          "title": "$41M significant funding round reported",
+          "url": "https://www.calcalistech.com/ctechnews/article/b1dz1kbdme"
+        },
+        {
+          "date": "2026-12",
+          "title": "$54M cumulative funding reported",
+          "url": "https://www.ynetnews.com/tech-and-digital/article/skpgor000gl"
+        }
       ]
     },
     {
@@ -791,9 +1029,42 @@
         [
           "Product coverage",
           "https://ir.ondas.com/press-releases/detail/340/ondas-receives-purchase-order-for-next-generation-tactical"
+        ],
+        [
+          "2023-01-23 — Ondas acquisition completed (not funding)",
+          "https://ir.ondas.com/press-releases/detail/108/ondas-holdings-completes-acquisition-of-airobotics"
+        ],
+        [
+          "Founder roles",
+          "https://innovationisrael.org.il/en/importWinner/515118263/"
         ]
       ],
-      "parentCompanyId": "ondas-autonomous-systems"
+      "parentCompanyId": "ondas-autonomous-systems",
+      "employeeSource": "https://www.calcalistech.com/ctech/articles/0,7340,L-3748764,00.html",
+      "founderDetails": [
+        {
+          "name": "Ran Krauss",
+          "title": "Co-founder",
+          "url": "https://innovationisrael.org.il/en/importWinner/515118263/"
+        },
+        {
+          "name": "Meir Kliner",
+          "title": "Co-founder; general manager in authority listing",
+          "url": "https://innovationisrael.org.il/en/importWinner/515118263/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2018-10",
+          "title": "$101M cumulative historical funding reported",
+          "url": "https://www.calcalistech.com/ctech/articles/0,7340,L-3748764,00.html"
+        },
+        {
+          "date": "2023-01-23",
+          "title": "Ondas acquisition completed (not funding)",
+          "url": "https://ir.ondas.com/press-releases/detail/108/ondas-holdings-completes-acquisition-of-airobotics"
+        }
+      ]
     },
     {
       "id": "skyfall",
@@ -946,7 +1217,37 @@
         [
           "Company interview",
           "https://ain.ua/2026/12/08/buntar-aerospace-moze-zapustiti-spilne-vyrobnictvo-z-jevropeiskim-partnerom-diznavsia-ain/"
+        ],
+        [
+          "Founder roles",
+          "https://defencebuilder.com/news/buntar-aerospace-ceo-ivan-kaunov-joins-db-accelerator-batch-4.0-as-a-1-1-mentor"
         ]
+      ],
+      "employeeSource": "https://www.linkedin.com/company/buntar-aerospace",
+      "linkedin": "https://www.linkedin.com/company/buntar-aerospace",
+      "founderDetails": [
+        {
+          "name": "Ivan Kaunov",
+          "title": "Co-founder and CEO",
+          "url": "https://defencebuilder.com/news/buntar-aerospace-ceo-ivan-kaunov-joins-db-accelerator-batch-4.0-as-a-1-1-mentor"
+        },
+        {
+          "name": "Bohdan Sas",
+          "title": "Co-founder",
+          "url": "https://defencebuilder.com/news/buntar-aerospace-ceo-ivan-kaunov-joins-db-accelerator-batch-4.0-as-a-1-1-mentor"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-03",
+          "title": "$10.4M funding round",
+          "url": "https://www.axios.com/2026/10/07/ukrainian-defense-tech-buntar-drone"
+        },
+        {
+          "date": "2026-10-06",
+          "title": "$16M funding round",
+          "url": "https://www.estvca.ee/news/iron-wolf-capital-joins-buntar-aerospace-s-usd16-million-funding-round"
+        }
       ]
     },
     {
