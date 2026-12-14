@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 48,
+  "revision": 49,
   "companies": [
     {
       "id": "d-fend",
@@ -761,14 +761,14 @@
           "Uncrewed traffic management",
           "Airspace & Fleet Management",
           "Software",
-          "https://www.highlander.io/"
+          "https://www.highlander.io/vega"
         ],
         [
           "Orion DFM",
           "Drone fleet management",
           "Airspace & Fleet Management",
           "Software",
-          "https://www.highlander.io/"
+          "https://www.highlander.io/orion"
         ],
         [
           "Andromeda",
@@ -776,6 +776,13 @@
           "Command & Intelligence Software",
           "Software",
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
+        ],
+        [
+          "Vega CIS",
+          "Common information service for airspace geo-awareness and information sharing",
+          "Airspace & Fleet Management",
+          "Software",
+          "https://www.highlander.io/post/high-lander-launches-vega-cis-a-common-information-service-providing-geo-awareness-management-and-d"
         ]
       ],
       "funding": "US$30M total · company announcement, Oct 2026",
@@ -792,7 +799,8 @@
       ],
       "customers": [
         "Israel Government Companies Authority (Vega initiative)",
-        "Israel Innovation Authority (Vega initiative)"
+        "Israel Innovation Authority (Vega initiative)",
+        "UAV Latam"
       ],
       "coverage": "The Payload · October 21 working edition, financing and Andromeda",
       "sources": [
@@ -823,6 +831,34 @@
         [
           "$16M additional funding reported; $30M cumulative",
           "https://www.calcalistech.com/ctechnews/article/rkjonj7nge"
+        ],
+        [
+          "Vega UTM",
+          "https://www.highlander.io/vega"
+        ],
+        [
+          "Orion DFM",
+          "https://www.highlander.io/orion"
+        ],
+        [
+          "Vega CIS",
+          "https://www.highlander.io/post/high-lander-launches-vega-cis-a-common-information-service-providing-geo-awareness-management-and-d"
+        ],
+        [
+          "DJI ecosystem partnership",
+          "https://www.highlander.io/post/june-2024-news-roundup-a-month-of-upgrades"
+        ],
+        [
+          "BODA distribution agreement",
+          "https://www.highlander.io/post/high-lander-signs-partnership-with-local-distributor-boda-to-introduce-drone-fleet-management-and-ut"
+        ],
+        [
+          "UAV Latam deployment",
+          "https://www.highlander.io/post/high-lander-partners-with-uav-latam-to-provide-drone-fleet-management-throughout-latin-america"
+        ],
+        [
+          "Speedbird Aero project",
+          "https://www.highlander.io/post/july-news-roundup-from-south-korea-to-munich-1"
         ]
       ],
       "employeeSource": "https://www.linkedin.com/company/high-lander",
@@ -868,14 +904,71 @@
           "leadership": "roles recorded; current status requires review",
           "capital": "events recorded; full round reconciliation pending",
           "workforce": "source recorded",
-          "offerings": "recorded; individual source audit pending",
-          "relationships": "claim-level source audit pending",
+          "offerings": "Official product sources added; full technical audit pending",
+          "relationships": "Named public relationships added; complete reconciliation pending",
           "certifications": "not yet assessed",
           "liveUI": "not tested"
         }
       },
       "logo": "https://www.atc-network.com/Upload/Editor/High%20Lander%20Aviation/Highlander_Original.PNG",
-      "logoStatus": "Published logo visually identified; current branding and live load pending"
+      "logoStatus": "Published logo visually identified; current branding and live load pending",
+      "offeringDetails": {
+        "Vega UTM": {
+          "overview": "Uncrewed traffic management platform for shared low-altitude airspace.",
+          "sources": [
+            [
+              "Official product page",
+              "https://www.highlander.io/vega"
+            ]
+          ]
+        },
+        "Orion DFM": {
+          "overview": "Drone fleet operations management platform, including integrations with automated docking systems.",
+          "sources": [
+            [
+              "Official product page",
+              "https://www.highlander.io/orion"
+            ],
+            [
+              "DJI Dock 2 integration",
+              "https://www.highlander.io/post/june-2024-news-roundup-a-month-of-upgrades"
+            ]
+          ]
+        },
+        "Vega CIS": {
+          "overview": "Common information service for exchanging airspace and geographic information.",
+          "sources": [
+            [
+              "Company announcement",
+              "https://www.highlander.io/post/high-lander-launches-vega-cis-a-common-information-service-providing-geo-awareness-management-and-d"
+            ]
+          ]
+        }
+      },
+      "organizationLinks": [
+        {
+          "id": "dji",
+          "role": "partner",
+          "url": "https://www.highlander.io/post/june-2024-news-roundup-a-month-of-upgrades"
+        },
+        {
+          "id": "boda-korea",
+          "role": "partner",
+          "url": "https://www.highlander.io/post/high-lander-signs-partnership-with-local-distributor-boda-to-introduce-drone-fleet-management-and-ut"
+        },
+        {
+          "id": "br-speedbird-aero",
+          "role": "partner",
+          "url": "https://www.highlander.io/post/july-news-roundup-from-south-korea-to-munich-1"
+        }
+      ],
+      "relationshipLinks": [
+        {
+          "field": "customers",
+          "label": "UAV Latam",
+          "targetId": "uav-latam"
+        }
+      ]
     },
     {
       "id": "elsight",
@@ -1265,13 +1358,15 @@
           "Optimus",
           "Autonomous drone-in-a-box system",
           "Air Vehicles",
-          "Hardware"
+          "Hardware",
+          "https://www.airoboticsdrones.com/optimus/"
         ],
         [
           "Iron Drone",
           "Autonomous counter-drone interceptor",
           "Counter-Drone Systems",
-          "Hardware"
+          "Hardware",
+          "https://www.airoboticsdrones.com/iron-drone/"
         ],
         [
           "Digital Bat",
@@ -1329,6 +1424,18 @@
         [
           "Founder roles",
           "https://innovationisrael.org.il/en/importWinner/515118263/"
+        ],
+        [
+          "Optimus official product",
+          "https://www.airoboticsdrones.com/optimus/"
+        ],
+        [
+          "Iron Drone official product",
+          "https://www.airoboticsdrones.com/iron-drone/"
+        ],
+        [
+          "Company history and acquisition",
+          "https://www.airoboticsdrones.com/company/"
         ]
       ],
       "parentCompanyId": "ondas-autonomous-systems",
@@ -1370,12 +1477,48 @@
           "leadership": "roles recorded; current status requires review",
           "capital": "events recorded; full round reconciliation pending",
           "workforce": "source recorded",
-          "offerings": "recorded; individual source audit pending",
-          "relationships": "claim-level source audit pending",
+          "offerings": "Official product sources added; full technical audit pending",
+          "relationships": "Named public relationships added; complete reconciliation pending",
           "certifications": "not yet assessed",
           "liveUI": "not tested"
         }
-      }
+      },
+      "offeringDetails": {
+        "Optimus": {
+          "overview": "Automated drone-in-a-box platform for persistent aerial operations, inspection, and public safety.",
+          "sources": [
+            [
+              "Official product page",
+              "https://www.airoboticsdrones.com/optimus/"
+            ]
+          ]
+        },
+        "Iron Drone": {
+          "overview": "Autonomous counter-UAS product.",
+          "sources": [
+            [
+              "Official product page",
+              "https://www.airoboticsdrones.com/iron-drone/"
+            ]
+          ]
+        },
+        "Digital Bat": {
+          "overview": "Development and integration role reported by parent group Ondas.",
+          "sources": [
+            [
+              "Ondas announcement",
+              "https://ir.ondas.com/press-releases/detail/340/ondas-receives-purchase-order-for-next-generation-tactical"
+            ]
+          ]
+        }
+      },
+      "relationshipLinks": [
+        {
+          "field": "customers",
+          "label": "Intel (first commercial customer, per Airobotics)",
+          "targetId": "intel"
+        }
+      ]
     },
     {
       "id": "skyfall",
@@ -1955,7 +2098,7 @@
       "origin": "Israel",
       "category": "Airspace Management",
       "ownership": "Ownership unverified",
-      "summary": "Develops software for coordinating drone traffic and managing shared airspace.",
+      "summary": "Israeli airspace management software company focused on coordinating low-altitude airspace and uncrewed traffic for civil aviation and critical infrastructure.",
       "website": "https://www.airwayz.co/",
       "offices": [
         [
@@ -1963,6 +2106,18 @@
           "IL",
           "Tel Aviv, Israel",
           "3 Hanechoshet St."
+        ],
+        [
+          "US affiliated entity",
+          "US",
+          "Lexington, Massachusetts",
+          "81 Kendall Road"
+        ],
+        [
+          "Netherlands affiliated entity",
+          "NL",
+          "Amstelveen",
+          "Gondel 1"
         ]
       ],
       "products": [
@@ -1970,14 +2125,28 @@
           "OVERWATCH",
           "Airspace command-and-control software",
           "Airspace & Fleet Management",
-          "Software"
+          "Software",
+          "https://www.airwayz.co/"
+        ],
+        [
+          "Dynamic UTM",
+          "Uncrewed traffic management software; historical named offering",
+          "Airspace & Fleet Management",
+          "Software",
+          "https://www.airwayz.co/newsroom/press-releases/dynamic-utm-new-version"
         ]
       ],
-      "funding": null,
-      "employees": null,
+      "funding": "Three funding rounds reported by Finder; total amount not independently verified.",
+      "employees": "11–50 · Crunchbase range; exact current count unverified",
       "investors": [],
-      "founders": [],
-      "customers": [],
+      "founders": [
+        "Eyal Zor",
+        "Yair Yosef"
+      ],
+      "customers": [
+        "Port of Rotterdam (deployment)",
+        "Ashdod Port (pilot)"
+      ],
       "coverage": "Public company and investment sources reviewed for the tracker",
       "sources": [
         [
@@ -1991,8 +2160,123 @@
         [
           "Israel Innovation Authority profile",
           "https://innovationisrael.org.il/en/importWinner/516010386/"
+        ],
+        [
+          "Company and funding history",
+          "https://finder.startupnationcentral.org/company_page/airwayz-drones"
+        ],
+        [
+          "Affiliated entities and addresses",
+          "https://www.airwayz.co/privacy-policy"
+        ],
+        [
+          "Dynamic UTM announcement",
+          "https://www.airwayz.co/newsroom/press-releases/dynamic-utm-new-version"
+        ],
+        [
+          "MySky ECO joint venture",
+          "https://www.airwayz.co/newsroom/press-releases/mysky-eco-jv"
+        ],
+        [
+          "Ashdod Port pilot",
+          "https://www.airwayz.co/newsroom/press-releases/ashdod-port-pilot"
+        ],
+        [
+          "National Drone Initiative",
+          "https://www.airwayz.co/newsroom/press-releases/indi3-national-drone-initiative"
+        ],
+        [
+          "Company-reported technology partnership",
+          "https://www.airwayz.co/newsroom/press-releases/tenna-partnership"
+        ],
+        [
+          "Workforce range",
+          "https://www.crunchbase.com/organization/airwayz-drones"
         ]
-      ]
+      ],
+      "founderDetails": [
+        {
+          "name": "Eyal Zor",
+          "title": "CEO and co-founder",
+          "url": "https://innovationisrael.org.il/en/importWinner/516010386/"
+        },
+        {
+          "name": "Yair Yosef",
+          "title": "Co-founder and CPO (2025 announcement)",
+          "url": "https://www.airwayz.co/newsroom/press-releases/dynamic-utm-new-version"
+        }
+      ],
+      "employeeSource": "https://www.crunchbase.com/organization/airwayz-drones",
+      "linkedin": "https://www.linkedin.com/company/airwayz",
+      "offeringDetails": {
+        "OVERWATCH": {
+          "overview": "Airspace governance and coordination software.",
+          "sources": [
+            [
+              "Official website",
+              "https://www.airwayz.co/"
+            ]
+          ]
+        },
+        "Dynamic UTM": {
+          "overview": "Software for coordinating uncrewed aircraft traffic; relationship to current OVERWATCH branding not fully established.",
+          "sources": [
+            [
+              "Company announcement",
+              "https://www.airwayz.co/newsroom/press-releases/dynamic-utm-new-version"
+            ]
+          ]
+        }
+      },
+      "relationshipLinks": [
+        {
+          "field": "customers",
+          "label": "Port of Rotterdam (deployment)",
+          "targetId": "port-of-rotterdam"
+        },
+        {
+          "field": "customers",
+          "label": "Ashdod Port (pilot)",
+          "targetId": "ashdod-port"
+        }
+      ],
+      "organizationLinks": [
+        {
+          "id": "mysky-eco",
+          "role": "partner",
+          "url": "https://www.airwayz.co/newsroom/press-releases/mysky-eco-jv"
+        },
+        {
+          "id": "sentrycs",
+          "role": "partner",
+          "url": "https://www.airwayz.co/newsroom/press-releases/ashdod-port-pilot"
+        },
+        {
+          "id": "flightops",
+          "role": "partner",
+          "url": "https://www.airwayz.co/newsroom/press-releases/ashdod-port-pilot"
+        },
+        {
+          "id": "propeller-drones",
+          "role": "partner",
+          "url": "https://www.airwayz.co/newsroom/press-releases/ashdod-port-pilot"
+        },
+        {
+          "id": "dynamic-infrastructure",
+          "role": "partner",
+          "url": "https://www.airwayz.co/newsroom/press-releases/ashdod-port-pilot"
+        }
+      ],
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-14",
+        "status": "partial",
+        "checks": {
+          "offerings": "Official product sources added; full technical audit pending",
+          "relationships": "Named public relationships added; complete reconciliation pending",
+          "liveUI": "not tested"
+        }
+      }
     },
     {
       "id": "aerotor",
@@ -76373,6 +76657,258 @@
         ]
       ],
       "tags": []
+    },
+    {
+      "id": "boda-korea",
+      "name": "BODA",
+      "country": "KR",
+      "origin": "Unverified",
+      "category": "Airspace Management",
+      "ownership": "Unverified",
+      "summary": "Drone services and distribution firm.",
+      "website": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "sources": [
+        [
+          "Documented relationship",
+          "https://www.highlander.io/post/high-lander-signs-partnership-with-local-distributor-boda-to-introduce-drone-fleet-management-and-ut"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ],
+      "coverage": "Relationship stub; full profile pending."
+    },
+    {
+      "id": "uav-latam",
+      "name": "UAV Latam",
+      "country": "",
+      "origin": "Unverified",
+      "category": "Airspace Management",
+      "ownership": "Unverified",
+      "summary": "Drone services group active in Latin America.",
+      "website": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "sources": [
+        [
+          "Documented relationship",
+          "https://www.highlander.io/post/high-lander-partners-with-uav-latam-to-provide-drone-fleet-management-throughout-latin-america"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ],
+      "coverage": "Relationship stub; full profile pending."
+    },
+    {
+      "id": "intel",
+      "name": "Intel",
+      "country": "US",
+      "origin": "Unverified",
+      "category": "Industrial Suppliers",
+      "ownership": "Unverified",
+      "summary": "Semiconductor and computing company.",
+      "website": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "sources": [
+        [
+          "Documented relationship",
+          "https://www.airoboticsdrones.com/company/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ],
+      "coverage": "Relationship stub; full profile pending."
+    },
+    {
+      "id": "port-of-rotterdam",
+      "name": "Port of Rotterdam",
+      "country": "NL",
+      "origin": "Unverified",
+      "category": "Infrastructure",
+      "ownership": "Unverified",
+      "summary": "Port authority and operator.",
+      "website": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "sources": [
+        [
+          "Documented relationship",
+          "https://www.airwayz.co/"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ],
+      "coverage": "Relationship stub; full profile pending."
+    },
+    {
+      "id": "ashdod-port",
+      "name": "Ashdod Port",
+      "country": "IL",
+      "origin": "Unverified",
+      "category": "Infrastructure",
+      "ownership": "Unverified",
+      "summary": "Israeli commercial port.",
+      "website": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "sources": [
+        [
+          "Documented relationship",
+          "https://www.airwayz.co/newsroom/press-releases/ashdod-port-pilot"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ],
+      "coverage": "Relationship stub; full profile pending."
+    },
+    {
+      "id": "mysky-eco",
+      "name": "MySky ECO",
+      "country": "US",
+      "origin": "Unverified",
+      "category": "Drones",
+      "ownership": "Unverified",
+      "summary": "Aviation company; joint venture announced with Airwayz.",
+      "website": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "sources": [
+        [
+          "Documented relationship",
+          "https://www.airwayz.co/newsroom/press-releases/mysky-eco-jv"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ],
+      "coverage": "Relationship stub; full profile pending."
+    },
+    {
+      "id": "flightops",
+      "name": "FlightOps",
+      "country": "IL",
+      "origin": "Unverified",
+      "category": "Airspace Management",
+      "ownership": "Unverified",
+      "summary": "Participant in reported Ashdod Port pilot; full profile pending.",
+      "website": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "sources": [
+        [
+          "Documented relationship",
+          "https://www.airwayz.co/newsroom/press-releases/ashdod-port-pilot"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ],
+      "coverage": "Relationship stub; full profile pending."
+    },
+    {
+      "id": "propeller-drones",
+      "name": "Propeller Drones",
+      "country": "IL",
+      "origin": "Unverified",
+      "category": "Airspace Management",
+      "ownership": "Unverified",
+      "summary": "Participant in reported Ashdod Port pilot; full profile pending.",
+      "website": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "sources": [
+        [
+          "Documented relationship",
+          "https://www.airwayz.co/newsroom/press-releases/ashdod-port-pilot"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ],
+      "coverage": "Relationship stub; full profile pending."
+    },
+    {
+      "id": "dynamic-infrastructure",
+      "name": "Dynamic Infrastructure",
+      "country": "IL",
+      "origin": "Unverified",
+      "category": "Airspace Management",
+      "ownership": "Unverified",
+      "summary": "Participant in reported Ashdod Port pilot; full profile pending.",
+      "website": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "sources": [
+        [
+          "Documented relationship",
+          "https://www.airwayz.co/newsroom/press-releases/ashdod-port-pilot"
+        ]
+      ],
+      "tags": [
+        "Organization",
+        "Research reconciliation"
+      ],
+      "coverage": "Relationship stub; full profile pending."
     }
   ],
   "marketResearchTiers": {
