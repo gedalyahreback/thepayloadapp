@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 54,
+  "revision": 55,
   "companies": [
     {
       "id": "d-fend",
@@ -1983,7 +1983,7 @@
       "origin": "Ukrainian origins · 2023; U.S. incorporation",
       "category": "Command & Control",
       "ownership": "Public · Nasdaq: SWMR",
-      "summary": "Builds software for coordinating multiple uncrewed systems.",
+      "summary": "Ukrainian-founded, US-listed autonomy software developer specializing in coordinated operations across multiple unmanned systems; operates from the United States and Ukraine.",
       "website": "https://swarmer.com/",
       "offices": [
         [
@@ -2045,6 +2045,10 @@
         [
           "IPO close",
           "https://www.sec.gov/Archives/edgar/data/2092574/000110465926031244/tm2529424d17_ex99-2.htm"
+        ],
+        [
+          "Company investor information",
+          "https://investors.swarmer.com/"
         ]
       ]
     },
@@ -4054,7 +4058,7 @@
       "origin": "Ukraine",
       "category": "Command & Control",
       "ownership": "Ukrainian Ministry of Defence · government defense technology development center (not a commercial company)",
-      "summary": "Ukrainian Ministry of Defence development center responsible for DELTA, an integrated battlefield-management digital ecosystem. Germany signed a letter of intent on 24 November 2026 to cooperate on DELTA development, implementation and use; this is not a commercial sale or a confirmed deployment in Germany.",
+      "summary": "Ukrainian Ministry of Defence technology-development organization behind the DELTA digital military ecosystem and Avengers Labs AI development platform. A 24 November 2026 German-Ukrainian letter of intent addressed future DELTA cooperation and access; it did not establish a completed German deployment or commercial sale.",
       "website": "https://mod.gov.ua/en",
       "products": [
         [
@@ -4063,6 +4067,13 @@
           "Command & Intelligence Software",
           "Software",
           "https://mod.gov.ua/en/news/delta-combat-system-germany-first"
+        ],
+        [
+          "Avengers Labs",
+          "Government-developed platform supporting development and training of AI models for unmanned systems.",
+          "Command & Intelligence Software",
+          "Software",
+          "https://mod.gov.ua/en/news/shahed-interception-ai-brave1-avengers-labs"
         ]
       ],
       "coverage": "The Payload · 25 November 2026 directory update; DELTA partnership with Germany.",
@@ -4074,6 +4085,10 @@
         [
           "Government of Ukraine DELTA announcement",
           "https://www.kmu.gov.ua/en/news/nimechchyna-stane-pershoiu-krainoiu-iakii-ukraina-nadast-dostup-do-delta"
+        ],
+        [
+          "MoD on Avengers Labs",
+          "https://mod.gov.ua/en/news/shahed-interception-ai-brave1-avengers-labs"
         ]
       ],
       "offices": [],
@@ -4465,16 +4480,17 @@
       "country": "UA",
       "origin": "Ukraine",
       "category": "Counter-Drones",
-      "ownership": "Ownership details pending review",
-      "summary": "Ukrainian developer of experimental laser counter-UAS technology",
-      "website": "",
+      "ownership": "Private · Ukraine",
+      "summary": "Ukrainian defense technology company developing infrastructure-protection systems, including the Blysk laser-based counter-UAS system; operational claims remain company- and official-attributed.",
+      "website": "https://carminesky.com/",
       "offices": [],
       "products": [
         [
           "Blysk",
-          "Product identified in coverage; details pending review",
+          "Laser-based counter-UAS system; fielding and interception claims reported in November 2026.",
           "Counter-Drone Systems",
-          "Hardware"
+          "Hardware",
+          "https://militarnyi.com/en/news/blysk-anti-drone-laser-system-enters-combat-duty-in-kyiv-carmine-sky-says/"
         ]
       ],
       "funding": null,
@@ -4487,6 +4503,14 @@
         [
           "Editorial provenance — Payload working drafts (claims require verification)",
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
+        ],
+        [
+          "Official company website",
+          "https://carminesky.com/"
+        ],
+        [
+          "Blysk reported deployment",
+          "https://militarnyi.com/en/news/blysk-anti-drone-laser-system-enters-combat-duty-in-kyiv-carmine-sky-says/"
         ]
       ]
     },
@@ -4811,11 +4835,33 @@
       "country": "UA",
       "origin": "Ukraine",
       "category": "Drones",
-      "ownership": "Ownership details pending review",
-      "summary": "Ukrainian unmanned aircraft manufacturer",
-      "website": "",
+      "ownership": "Private · Ukraine",
+      "summary": "Ukrainian manufacturer of FP-series unmanned aircraft and missile systems. Product families are presented on its official website.",
+      "website": "https://firepoint.technology/en/",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "FP-1",
+          "Fixed-wing unmanned aircraft in Fire Point's FP series.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://firepoint.technology/en/"
+        ],
+        [
+          "FP-2",
+          "Fixed-wing unmanned aircraft in Fire Point's FP series.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://firepoint.technology/en/"
+        ],
+        [
+          "FP-5 Flamingo",
+          "Company-branded cruise missile system; distinct from its UAV portfolio.",
+          "Fire Control & Payloads",
+          "Hardware",
+          "https://firepoint.technology/en/"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
@@ -4826,6 +4872,10 @@
         [
           "Editorial provenance — Payload working drafts (claims require verification)",
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
+        ],
+        [
+          "Official company product portfolio",
+          "https://firepoint.technology/en/"
         ]
       ]
     },
@@ -4835,16 +4885,24 @@
       "country": "UA",
       "origin": "Ukraine",
       "category": "Drones",
-      "ownership": "Ownership details pending review",
-      "summary": "Long-endurance reconnaissance UAVs",
+      "ownership": "Private · Ukraine",
+      "summary": "Ukrainian unmanned aircraft manufacturer producing Raybird reconnaissance systems and the newer Stormbird platform; also publishes civil applications for aerial monitoring.",
       "website": "https://skyeton.com/",
       "offices": [],
       "products": [
         [
           "Raybird",
-          "Product identified in coverage; details pending review",
+          "Long-endurance fixed-wing reconnaissance UAS, also marketed for infrastructure and maritime surveillance.",
           "Unmanned Systems",
-          "Hardware"
+          "Hardware",
+          "https://skyeton.com/raybird/"
+        ],
+        [
+          "Stormbird",
+          "Fixed-wing UAS introduced publicly in October 2026.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://skyeton.com/news/skyeton-unveils-stormbird/"
         ]
       ],
       "funding": null,
@@ -4861,6 +4919,14 @@
         [
           "Company website — URL supplied for review",
           "https://skyeton.com/"
+        ],
+        [
+          "Official Raybird profile",
+          "https://skyeton.com/raybird/"
+        ],
+        [
+          "Official Stormbird announcement",
+          "https://skyeton.com/news/skyeton-unveils-stormbird/"
         ]
       ]
     },
@@ -5697,18 +5763,35 @@
       "country": "UA",
       "origin": "Ukraine",
       "category": "Drones",
-      "ownership": "Pending verification",
-      "summary": "Unmanned aircraft; preliminary directory listing, specialization and legal entity pending verification.",
-      "website": "",
+      "ownership": "Private · Ukraine",
+      "summary": "Ukrainian unmanned aircraft developer behind the GOR reconnaissance UAS, showcased at international industry events; has publicly announced cooperation with Auterion.",
+      "website": "https://airlogix.io/en",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "GOR",
+          "Reconnaissance unmanned aircraft system.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://airlogix.io/en/gor"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
       "customers": [],
       "coverage": "The Payload · November 25 Ukrainian ecosystem research shortlist; not yet independently verified",
-      "sources": []
+      "sources": [
+        [
+          "Official GOR product page",
+          "https://airlogix.io/en/gor"
+        ],
+        [
+          "Company Auterion joint-venture announcement",
+          "https://airlogix.io/en/news/auterion-and-airlogix-establish-a-joint-venture"
+        ]
+      ]
     },
     {
       "id": "vyriy",
@@ -5716,11 +5799,47 @@
       "country": "UA",
       "origin": "Ukraine",
       "category": "Drones",
-      "ownership": "Pending verification",
-      "summary": "UAV manufacturing; preliminary directory listing, specialization and legal entity pending verification.",
-      "website": "",
+      "ownership": "Private · Ukraine",
+      "summary": "Ukrainian defense technology manufacturer with public product lines covering multicopter UAVs, fixed-wing aircraft and communications equipment.",
+      "website": "https://vyriy.com/en/",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "Vyriy 10",
+          "Multicopter unmanned aircraft.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://vyriy.com/en/"
+        ],
+        [
+          "Vyriy 15",
+          "Multicopter unmanned aircraft.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://vyriy.com/en/"
+        ],
+        [
+          "Slavic",
+          "Reconnaissance multicopter.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://vyriy.com/en/products/slavic"
+        ],
+        [
+          "Sokil",
+          "Fixed-wing unmanned aircraft.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://vyriy.com/en/products/sokil"
+        ],
+        [
+          "Baybak",
+          "Communications product in the company's published lineup.",
+          "Navigation & Communications",
+          "Hardware",
+          "https://vyriy.com/en/"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
@@ -5731,6 +5850,14 @@
         [
           "Industrial support and NOCTIS cooperation",
           "https://www.saab.com/newsroom/press-releases/2026/saab-and-noctis-collaborate-to-explore-counter-uas-opportunities"
+        ],
+        [
+          "Official company portfolio",
+          "https://vyriy.com/en/"
+        ],
+        [
+          "Company profile",
+          "https://vyriy.com/en/about"
         ]
       ]
     },
@@ -5740,11 +5867,26 @@
       "country": "UA",
       "origin": "Ukraine",
       "category": "Drones",
-      "ownership": "Pending verification",
-      "summary": "UAV manufacturing; preliminary directory listing, specialization and legal entity pending verification.",
-      "website": "",
+      "ownership": "Private · Ukraine",
+      "summary": "Ukrainian unmanned systems developer operating under the General Cherry / General Chereshnya name, with multicopter, interceptor and fixed-wing product lines.",
+      "website": "https://gencherry.com/en",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "Khmarynka",
+          "Fixed-wing unmanned aircraft publicly introduced in December 2026.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://gencherry.com/en/about-us"
+        ],
+        [
+          "General Cherry Digital Ground Station AIR",
+          "Digital ground-control station for UAV operations.",
+          "Command & Intelligence Software",
+          "Hardware",
+          "https://gencherry.com/en/products/general-cherry-digital-ground-station-air"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
@@ -5755,6 +5897,18 @@
         [
           "Industry reporting",
           "https://militarnyi.com/uk/news/general-chereshnya-vyviv-na-rynok-hmarynka/"
+        ],
+        [
+          "Official company background",
+          "https://gencherry.com/en/about-us"
+        ],
+        [
+          "Official ground station profile",
+          "https://gencherry.com/en/products/general-cherry-digital-ground-station-air"
+        ],
+        [
+          "December Khmarynka reporting",
+          "https://militarnyi.com/en/news/analog-of-molniya-2-general-cherry-launches-khmarynka-strike-uav/"
         ]
       ]
     },
@@ -5764,18 +5918,49 @@
       "country": "UA",
       "origin": "Ukraine",
       "category": "Drones",
-      "ownership": "Pending verification",
-      "summary": "Aerial robotics; preliminary directory listing, specialization and legal entity pending verification.",
-      "website": "",
+      "ownership": "Private · Ukraine",
+      "summary": "Ukrainian aerial and ground robotics manufacturer; publicly documented work includes Linza aerial platforms, Zoom reconnaissance systems and Buria robotic systems. Linked to German-Ukrainian manufacturing venture Quantum Frontline Industries.",
+      "website": "https://www.frontline-robotics.tech/en",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "Linza 3.0",
+          "Multifunctional aerial robotic platform.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://www.frontline-robotics.tech/en"
+        ],
+        [
+          "Zoom",
+          "Reconnaissance unmanned aircraft.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://www.frontline-robotics.tech/en"
+        ],
+        [
+          "Buria",
+          "Robotic remote weapon station.",
+          "Ground & Maritime Vehicles",
+          "Hardware",
+          "https://www.frontline-robotics.tech/en"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
       "customers": [],
       "coverage": "The Payload · November 25 Ukrainian ecosystem research shortlist; not yet independently verified",
-      "sources": []
+      "sources": [
+        [
+          "Official company portfolio",
+          "https://www.frontline-robotics.tech/en"
+        ],
+        [
+          "German-Ukrainian industrial venture",
+          "https://www.quantum-frontline-industries.com/"
+        ]
+      ]
     },
     {
       "id": "taf-industries",
@@ -5783,18 +5968,42 @@
       "country": "UA",
       "origin": "Ukraine",
       "category": "Drones",
-      "ownership": "Pending verification",
-      "summary": "UAV manufacturing; preliminary directory listing, specialization and legal entity pending verification.",
-      "website": "",
+      "ownership": "Private · Ukraine",
+      "summary": "Ukrainian defense technology manufacturer with Kolibri UAV systems and other robotic and electronic technology lines. Public announcements describe industrial partnerships with European companies.",
+      "website": "https://taf-ua.com/",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "Kolibri 10",
+          "Kolibri-family unmanned aircraft.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://taf-ua.com/"
+        ],
+        [
+          "Kolibri 10-O",
+          "Fiber-optic Kolibri-family unmanned aircraft.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://taf-ua.com/en/product-category/optic-fiber-fpv-en/"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
       "customers": [],
       "coverage": "The Payload · November 25 Ukrainian ecosystem research shortlist; not yet independently verified",
-      "sources": []
+      "sources": [
+        [
+          "Official company website",
+          "https://taf-ua.com/"
+        ],
+        [
+          "Official Kolibri fiber-optic catalog",
+          "https://taf-ua.com/en/product-category/optic-fiber-fpv-en/"
+        ]
+      ]
     },
     {
       "id": "athlon-avia",
@@ -5802,18 +6011,35 @@
       "country": "UA",
       "origin": "Ukraine",
       "category": "Drones",
-      "ownership": "Pending verification",
-      "summary": "Aerial reconnaissance; preliminary directory listing, specialization and legal entity pending verification.",
-      "website": "",
+      "ownership": "Private · Ukraine",
+      "summary": "Ukrainian unmanned aircraft manufacturer known for its A1-CM Furia aerial reconnaissance system; the company reports development and support of unmanned platforms since 2014.",
+      "website": "https://athlonavia.com/en/",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "A1-CM Furia",
+          "Fixed-wing reconnaissance unmanned aerial system.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://athlonavia.com/en/"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
       "customers": [],
       "coverage": "The Payload · November 25 Ukrainian ecosystem research shortlist; not yet independently verified",
-      "sources": []
+      "sources": [
+        [
+          "Official product and company overview",
+          "https://athlonavia.com/en/"
+        ],
+        [
+          "Official company background",
+          "https://athlonavia.com/en/about-the-company/"
+        ]
+      ]
     },
     {
       "id": "deviro",
@@ -5821,18 +6047,49 @@
       "country": "UA",
       "origin": "Ukraine",
       "category": "Drones",
-      "ownership": "Pending verification",
-      "summary": "Aerial reconnaissance; preliminary directory listing, specialization and legal entity pending verification.",
-      "website": "",
+      "ownership": "Private · Ukraine",
+      "summary": "Ukrainian unmanned aircraft developer and manufacturer known for Leleka reconnaissance systems and the Bulava platform. Direct site access should be rechecked.",
+      "website": "https://deviro.ua/",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "Leleka-100",
+          "Reconnaissance unmanned aerial system.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://www.pravda.com.ua/eng/news/2026/06/27/8041363/"
+        ],
+        [
+          "Leleka LR",
+          "Longer-range reconnaissance unmanned aircraft.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://defencetech.community/marketplace/12"
+        ],
+        [
+          "Bulava",
+          "Unmanned aircraft platform described in Ukrainian industry reporting.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://www.pravda.com.ua/eng/news/2026/06/27/8041363/"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
       "customers": [],
       "coverage": "The Payload · November 25 Ukrainian ecosystem research shortlist; not yet independently verified",
-      "sources": []
+      "sources": [
+        [
+          "Ukrainska Pravda on company platforms",
+          "https://www.pravda.com.ua/eng/news/2026/06/27/8041363/"
+        ],
+        [
+          "Company profile and product overview",
+          "https://defence.ginc.org/industry/deviro/"
+        ]
+      ]
     },
     {
       "id": "ukrspecsystems",
@@ -5840,18 +6097,56 @@
       "country": "UA",
       "origin": "Ukraine",
       "category": "Drones",
-      "ownership": "Pending verification",
-      "summary": "Unmanned aircraft; preliminary directory listing, specialization and legal entity pending verification.",
-      "website": "",
+      "ownership": "Private · Ukraine",
+      "summary": "Ukrainian aerospace developer producing SHARK, MINI SHARK and PD-2 reconnaissance systems and supporting UAV sensor/payload technologies, with documented civilian monitoring applications.",
+      "website": "https://ukrspecsystems.com/",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "SHARK",
+          "Fixed-wing reconnaissance UAV system.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://ukrspecsystems.com/drones"
+        ],
+        [
+          "SHARK-M",
+          "Updated SHARK unmanned aerial system.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://ukrspecsystems.com/drones/shark-m-uas"
+        ],
+        [
+          "MINI SHARK",
+          "Tactical reconnaissance UAV system.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://ukrspecsystems.com/drones"
+        ],
+        [
+          "PD-2",
+          "Fixed-wing UAS with reconnaissance and civil monitoring applications.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://ukrspecsystems.com/drones"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
       "customers": [],
       "coverage": "The Payload · November 25 Ukrainian ecosystem research shortlist; not yet independently verified",
-      "sources": []
+      "sources": [
+        [
+          "Official UAV portfolio",
+          "https://ukrspecsystems.com/drones"
+        ],
+        [
+          "Official civil applications",
+          "https://ukrspecsystems.com/pd-2-uas-applications"
+        ]
+      ]
     },
     {
       "id": "wild-hornets",
@@ -5859,18 +6154,49 @@
       "country": "UA",
       "origin": "Ukraine",
       "category": "Drones",
-      "ownership": "Pending verification",
-      "summary": "UAV development; preliminary directory listing, specialization and legal entity pending verification.",
-      "website": "",
+      "ownership": "Private · Ukraine",
+      "summary": "Ukrainian unmanned systems manufacturer known for Wild Hornet and Queen Hornet UAV platforms, the STING interceptor and associated ground-control equipment.",
+      "website": "https://wildhornets.com/en/",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "Queen Hornet",
+          "Large multifunctional FPV unmanned aircraft platform.",
+          "Unmanned Systems",
+          "Hardware",
+          "https://wildhornets.com/en/queen-hornet-17-inch-fpv-drone"
+        ],
+        [
+          "STING",
+          "Interceptor UAV product.",
+          "Counter-Drone Systems",
+          "Hardware",
+          "https://wildhornets.com/en/who-we-are"
+        ],
+        [
+          "Wild Hornet Digital Ground Station",
+          "Digital UAV ground-control system.",
+          "Navigation & Communications",
+          "Hardware",
+          "https://wildhornets.com/en/digital-ground-control-stations"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
       "customers": [],
       "coverage": "The Payload · November 25 Ukrainian ecosystem research shortlist; not yet independently verified",
-      "sources": []
+      "sources": [
+        [
+          "Official company overview",
+          "https://wildhornets.com/en/who-we-are"
+        ],
+        [
+          "Official company product information",
+          "https://wildhornets.com/en/frequently-asked-questions"
+        ]
+      ]
     },
     {
       "id": "norda-dynamics",
