@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 56,
+  "revision": 57,
   "companies": [
     {
       "id": "d-fend",
@@ -6765,30 +6765,149 @@
       "id": "regulus-cyber",
       "name": "Regulus",
       "country": "IL",
-      "origin": "Israel",
+      "origin": "Israel · 2016",
       "category": "Counter-Drones",
       "ownership": "Private",
-      "summary": "Develops counter-unmanned-aircraft systems and positioning-signal security technologies for defense and infrastructure protection.",
+      "summary": "Israeli counter-unmanned-systems developer offering an integrated detect-to-defeat portfolio: Ring electronic countermeasures (GNSS spoofing, passive RF detection and jamming), vendor-agnostic LeC2 command-and-control software, and a DART kinetic interceptor advertised as coming soon. Manufacturer-reported performance and combat claims are not independently verified.",
       "website": "https://regulus.com/",
-      "logo": "",
-      "offices": [],
-      "products": [],
-      "funding": null,
+      "logo": "https://static.wixstatic.com/media/ef9f33_97de2d3fc99b432795f0a5fc7086c68bf000.jpg/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_auto/ef9f33_97de2d3fc99b432795f0a5fc7086c68bf000.jpg",
+      "offices": [
+        [
+          "Headquarters",
+          "IL",
+          "Haifa, Israel",
+          "Street address not publicly established"
+        ]
+      ],
+      "products": [
+        [
+          "Ring 3",
+          "GNSS spoofing across GPS, GLONASS, Galileo and BeiDou; maker-stated 1.5 km range",
+          "Counter-Drone Systems",
+          "Hardware",
+          "https://regulus.com/products/ring-series"
+        ],
+        [
+          "Ring 4",
+          "Ring 3 plus passive RF detection and AI threat classification",
+          "Counter-Drone Systems",
+          "Hardware",
+          "https://regulus.com/products/ring-series"
+        ],
+        [
+          "Ring 5",
+          "Ring 4 plus multi-band RF jamming for FPV and non-GNSS systems",
+          "Counter-Drone Systems",
+          "Hardware",
+          "https://regulus.com/products/ring-series"
+        ],
+        [
+          "Ring XLR",
+          "Optional RF amplifier add-on for extended GNSS spoofing standoff",
+          "Counter-Drone Systems",
+          "Hardware",
+          "https://regulus.com/products/ring-series"
+        ],
+        [
+          "LeC2",
+          "Web-based, vendor-agnostic counter-UAS command and control; integrates sensors, effectors and response playbooks",
+          "Command & Intelligence Software",
+          "Software",
+          "https://regulus.com/products/lec2"
+        ],
+        [
+          "DART",
+          "Kinetic counter-UAS interceptor; manufacturer labels coming soon, not confirmed commercially available",
+          "Counter-Drone Systems",
+          "Hardware",
+          "https://regulus.com/products/dart"
+        ]
+      ],
+      "funding": "$6.3M financing announced in 2018; current cumulative funding not reconciled.",
       "employees": null,
-      "investors": [],
-      "founders": [],
+      "investors": [
+        "Sierra Ventures (reported 2019)",
+        "Canaan Partners Israel (reported 2019)",
+        "Technion (reported 2019)",
+        "F2 Capital (reported 2019)"
+      ],
+      "founders": [
+        "Yonatan Zur",
+        "Yoav Zangvil"
+      ],
       "customers": [],
-      "coverage": "The Payload · November 2026 verified public company profile",
+      "coverage": "The Payload · researched December 15, 2026. Products and maturity grounded in official company pages; manufacturer performance claims are not independently audited. LeC2 lists compatibility with third-party counter-UAS platforms; do not infer formal commercial partnerships or customers from integration claims.",
       "sources": [
         [
-          "Company website",
+          "Ring product configurations and Ring XLR",
+          "https://regulus.com/products/ring-series"
+        ],
+        [
+          "LeC2 command-and-control platform",
+          "https://regulus.com/products/lec2"
+        ],
+        [
+          "DART roadmap status (coming soon)",
+          "https://regulus.com/products/dart"
+        ],
+        [
+          "Company evolution and operator support",
           "https://regulus.com/about"
         ],
         [
-          "Industry activity",
-          "https://regulus.com/technology"
+          "Public contact emails and headquarters",
+          "https://regulus.com/contact"
+        ],
+        [
+          "Company-hosted logo and official portfolio",
+          "https://regulus.com/"
+        ],
+        [
+          "Founders and 2016 establishment",
+          "https://en.globes.co.il/en/article-8-startups-to-compete-in-globes-ey-journey-conference-pitch-1001206656"
+        ],
+        [
+          "2018 financing",
+          "https://en.globes.co.il/en/article-israeli-cybersecurity-co-regulus-cyber-raises-63m-1001234003"
+        ],
+        [
+          "2019 backers",
+          "https://www.prnewswire.com/il/news-releases/regulus-cyber-announces-breakthrough-software-based-cybersecurity-solution-against-hacking-navigation-systems-300917143.html"
+        ],
+        [
+          "Nofar Ronen — Head of Marketing (LinkedIn profile)",
+          "https://il.linkedin.com/in/nofar-ronen"
+        ],
+        [
+          "Ori Naor — SVP Business Development (LinkedIn profile)",
+          "https://il.linkedin.com/in/orienaor"
         ]
-      ]
+      ],
+      "logoSource": "https://regulus.com/",
+      "logoBackground": "#000000",
+      "logoStatus": "Current company-hosted Regulus wordmark; live Payload UI display not yet tested",
+      "contact": {
+        "email": "info@regulus.com",
+        "salesEmail": "sales@regulus.com",
+        "url": "https://regulus.com/contact"
+      },
+      "linkedin": "https://il.linkedin.com/company/regulus-c-uxs",
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-15",
+        "status": "partial",
+        "checks": {
+          "identity": "Official web presence, Haifa HQ and founders sourced",
+          "branding": "Official site-hosted logo URL recorded; live image loading untested",
+          "leadership": "Nofar Ronen Head of Marketing; Ori Naor senior business development; direct LinkedIn profiles returned; titles cross-checked against public sources",
+          "capital": "Only historic 2018 fundraising verified; current totals not inferred",
+          "workforce": "Current employee count not verified",
+          "offerings": "Ring 3/4/5, XLR, LeC2 and DART marked upcoming; product maker claims attributed",
+          "relationships": "Do not treat LeC2-compatible vendors as confirmed customers or formal partners",
+          "certifications": "IP67 and MIL-STD are manufacturer-reported, not audited here",
+          "liveUI": "Not tested"
+        }
+      }
     },
     {
       "id": "flytrex",
