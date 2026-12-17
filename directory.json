@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 60,
+  "revision": 61,
   "companies": [
     {
       "id": "d-fend",
@@ -2634,7 +2634,27 @@
         [
           "Munich base and financing",
           "https://www.reuters.com/business/aerospace-defense/europes-helsing-raises-18-billion-valuing-defence-group-18-billion-2026-07-13/"
+        ],
+        [
+          "URANOS KI program overview",
+          "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki"
+        ],
+        [
+          "URANOS KI industry participants",
+          "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        ],
+        [
+          "December 2026 program reporting",
+          "https://www.hartpunkt.de/uranos-ki-bundeswehrvideo-zeigt-details-zu-den-genutzten-systemen-und-sensoren-des-ki-gestuetzten-aufklaerungsverbundes/"
         ]
+      ],
+      "affiliations": [
+        {
+          "name": "URANOS KI",
+          "companyId": "uranos-ki",
+          "type": "Program participation",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        }
       ]
     },
     {
@@ -2687,7 +2707,31 @@
         [
           "Joint venture announcement",
           "https://quantum-systems.com/news/termit-unmanned-ground-vehicles-germany/"
+        ],
+        [
+          "URANOS KI program overview",
+          "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki"
+        ],
+        [
+          "URANOS KI industry participants",
+          "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        ],
+        [
+          "December 2026 program reporting",
+          "https://www.hartpunkt.de/uranos-ki-bundeswehrvideo-zeigt-details-zu-den-genutzten-systemen-und-sensoren-des-ki-gestuetzten-aufklaerungsverbundes/"
+        ],
+        [
+          "Airbus cooperation announcement",
+          "https://www.airbus.com/en/newsroom/press-releases/2025-06-strengthening-europes-sovereignty-airbus-and-quantum-systems-work-on-ecosystem-for-aerial"
         ]
+      ],
+      "affiliations": [
+        {
+          "name": "URANOS KI",
+          "companyId": "uranos-ki",
+          "type": "Program participation",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        }
       ]
     },
     {
@@ -2750,7 +2794,27 @@
         [
           "Founders, financing and deployments",
           "https://www.arx-robotics.com/investors"
+        ],
+        [
+          "URANOS KI program overview",
+          "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki"
+        ],
+        [
+          "URANOS KI industry participants",
+          "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        ],
+        [
+          "December 2026 program reporting",
+          "https://www.hartpunkt.de/uranos-ki-bundeswehrvideo-zeigt-details-zu-den-genutzten-systemen-und-sensoren-des-ki-gestuetzten-aufklaerungsverbundes/"
         ]
+      ],
+      "affiliations": [
+        {
+          "name": "URANOS KI",
+          "companyId": "uranos-ki",
+          "type": "Program participation",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        }
       ]
     },
     {
@@ -76996,11 +77060,31 @@
         [
           "URANOS KI — December 14, 2026; cited official publication",
           "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki/erprobung-2026-6176982"
+        ],
+        [
+          "URANOS KI program overview",
+          "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki"
+        ],
+        [
+          "URANOS KI industry participants",
+          "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        ],
+        [
+          "December 2026 program reporting",
+          "https://www.hartpunkt.de/uranos-ki-bundeswehrvideo-zeigt-details-zu-den-genutzten-systemen-und-sensoren-des-ki-gestuetzten-aufklaerungsverbundes/"
         ]
       ],
       "tags": [
         "Organization",
         "Research reconciliation"
+      ],
+      "affiliations": [
+        {
+          "name": "URANOS KI",
+          "companyId": "uranos-ki",
+          "type": "Development program",
+          "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki"
+        }
       ]
     },
     {
@@ -79509,6 +79593,185 @@
       ],
       "tags": [
         "Organization"
+      ]
+    },
+    {
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "id": "airbus",
+      "name": "Airbus SE",
+      "country": "NL",
+      "origin": "European multinational · Netherlands registered office",
+      "category": "Aerospace",
+      "organizationType": "Commercial company",
+      "ownership": "Publicly listed company",
+      "summary": "European aerospace group operating in commercial aircraft, helicopters, defense and space.",
+      "website": "https://www.airbus.com/",
+      "sources": [
+        [
+          "Official company website",
+          "https://www.airbus.com/"
+        ],
+        [
+          "Airbus Defence and Space strategic cooperation with Quantum Systems",
+          "https://www.airbus.com/en/newsroom/press-releases/2025-06-strengthening-europes-sovereignty-airbus-and-quantum-systems-work-on-ecosystem-for-aerial"
+        ]
+      ],
+      "coverage": "December 17, 2026: initial company profile.",
+      "tags": [
+        "Company"
+      ],
+      "affiliations": [
+        {
+          "name": "Airbus Defence and Space",
+          "companyId": "airbus-defence-and-space",
+          "type": "Airbus business division",
+          "url": "https://www.airbus.com/en/newsroom/press-releases/2025-06-strengthening-europes-sovereignty-airbus-and-quantum-systems-work-on-ecosystem-for-aerial"
+        }
+      ]
+    },
+    {
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "id": "airbus-defence-and-space",
+      "name": "Airbus Defence and Space",
+      "country": "DE",
+      "origin": "European multinational · Germany",
+      "category": "Aerospace",
+      "organizationType": "Commercial company",
+      "ownership": "Airbus division",
+      "parentCompanyId": "airbus",
+      "summary": "Airbus defense and space business. Public reporting identifies it as a lead participant in one of the two competing URANOS KI development teams.",
+      "website": "https://www.airbus.com/",
+      "sources": [
+        [
+          "Airbus and Quantum Systems cooperation announcement",
+          "https://www.airbus.com/en/newsroom/press-releases/2025-06-strengthening-europes-sovereignty-airbus-and-quantum-systems-work-on-ecosystem-for-aerial"
+        ],
+        [
+          "Bundeswehr program overview",
+          "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki"
+        ],
+        [
+          "December 14, 2026 trial update",
+          "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki/erprobung-2026-6176982"
+        ],
+        [
+          "December 2026 industry participation reporting",
+          "https://www.hartpunkt.de/uranos-ki-bundeswehrvideo-zeigt-details-zu-den-genutzten-systemen-und-sensoren-des-ki-gestuetzten-aufklaerungsverbundes/"
+        ],
+        [
+          "November 2025 competing teams reporting",
+          "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        ],
+        [
+          "December 2025 procurement approval reporting",
+          "https://www.hartpunkt.de/bundestag-billigt-elf-weitere-beschaffungsvorlagen-fuer-die-bundeswehr/"
+        ]
+      ],
+      "coverage": "December 17, 2026: initial profile; specific legal subsidiary ownership details not inferred.",
+      "tags": [
+        "Company",
+        "Defense and space"
+      ],
+      "affiliations": [
+        {
+          "name": "URANOS KI",
+          "companyId": "uranos-ki",
+          "type": "Program participation",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        }
+      ]
+    },
+    {
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "id": "uranos-ki",
+      "name": "URANOS KI",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Defense Programs",
+      "organizationType": "Program",
+      "ownership": "German military development and procurement program",
+      "summary": "Bundeswehr AI-enabled reconnaissance development and procurement program combining aerial and ground unmanned systems. Parliamentary procurement approval was reported in December 2025. The Bundeswehr reported integrated trials in autumn 2026 and plans further trials in 2027. Competing industry teams are led by Airbus Defence and Space with Quantum Systems, and Helsing with ARX Robotics (reported industry participation). Final selection, operational status and aggregate contract value are not independently confirmed.",
+      "website": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki",
+      "sources": [
+        [
+          "Bundeswehr program overview",
+          "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki"
+        ],
+        [
+          "December 14, 2026 trial update",
+          "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki/erprobung-2026-6176982"
+        ],
+        [
+          "December 2026 industry participation reporting",
+          "https://www.hartpunkt.de/uranos-ki-bundeswehrvideo-zeigt-details-zu-den-genutzten-systemen-und-sensoren-des-ki-gestuetzten-aufklaerungsverbundes/"
+        ],
+        [
+          "November 2025 competing teams reporting",
+          "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        ],
+        [
+          "December 2025 procurement approval reporting",
+          "https://www.hartpunkt.de/bundestag-billigt-elf-weitere-beschaffungsvorlagen-fuer-die-bundeswehr/"
+        ]
+      ],
+      "coverage": "December 17, 2026: program profile; public industrial and procurement context.",
+      "tags": [
+        "Program",
+        "Government program",
+        "Development and procurement"
+      ],
+      "affiliations": [
+        {
+          "name": "Airbus Defence and Space",
+          "companyId": "airbus-defence-and-space",
+          "type": "Development participant — Airbus team",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        },
+        {
+          "name": "Quantum Systems",
+          "companyId": "quantum-systems",
+          "type": "Development participant — Airbus team",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        },
+        {
+          "name": "Helsing",
+          "companyId": "helsing",
+          "type": "Development participant — Helsing team",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        },
+        {
+          "name": "ARX Robotics",
+          "companyId": "arx-robotics",
+          "type": "Reported development participant — Helsing team",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-airbus-und-helsing-konkurrieren-um-ki-projekt-der-bundeswehr/100174744.html"
+        },
+        {
+          "name": "Bundeswehr",
+          "companyId": "bundeswehr",
+          "type": "Program sponsor / military authority",
+          "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki"
+        }
       ]
     }
   ],
