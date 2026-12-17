@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 58,
+  "revision": 59,
   "companies": [
     {
       "id": "d-fend",
@@ -4392,8 +4392,10 @@
       "employees": null,
       "investors": [],
       "founders": [],
-      "customers": [],
-      "coverage": "Product-first enrichment · 2026-12-17. Official product or portfolio sources linked per offering. Public commercial overviews only; no performance specifications. Full corporate ownership chain, affiliates, joint ventures, commercial contracts and investment holdings remain a separate research pass.",
+      "customers": [
+        "Israel Ministry of Defense"
+      ],
+      "coverage": "Product and initial relationship enrichment · 2026-12-17. Offerings sourced to public company material; corporate/affiliate stakes dated to FY2025 disclosures or later named sources. Commercial partnerships and announced proposals distinguished from closed ownership changes. Further corporate genealogy, customer contract audit, investment transaction mapping, leadership and workforce research remain outstanding.",
       "sources": [
         [
           "Editorial provenance — Payload working drafts (claims require verification)",
@@ -4426,28 +4428,190 @@
         [
           "Logo image provenance",
           "https://www.rp-mespro.de/"
+        ],
+        [
+          "Original corporate artwork used for locally hosted logo",
+          "https://rp-mespro.de/img/logos/israel-aerospace-industries.png"
+        ],
+        [
+          "FY2025 consolidated financial statements — Note 11 group holdings and investees",
+          "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
         ]
       ],
-      "logo": "https://rp-mespro.de/img/logos/israel-aerospace-industries.png",
+      "logo": "https://thepayload.app/tracker/logos/iai.png",
       "logoSource": "https://www.iai.co.il/media-kit/official-logos/",
-      "logoStatus": "Brand mark visually identified through image search and official logo archive; current remote logo load pending.",
-      "logoBackground": "#ffffff",
+      "logoStatus": "Published mark visually checked; bundled PNG verified loading on live tracker profile on 2026-12-17.",
+      "logoBackground": "#e5e5e5",
       "researchAudit": {
         "standardVersion": "1.0",
         "reviewed": "2026-12-17",
         "status": "partial",
         "checks": {
           "identity": "Official company sources reviewed",
-          "branding": "Brand mark visually identified through image search and official logo archive; current remote logo load pending.",
+          "branding": "Published mark visually checked; bundled PNG verified loading on live tracker profile on 2026-12-17.",
           "offerings": "21 public product and service records; source linked for each",
-          "relationships": "Ownership baseline; corporate, commercial and investment relationship mapping pending",
+          "relationships": "Initial corporate/affiliate pass: 28 explicitly typed, sourced connections, plus existing direct subsidiary links, 1 named customer(s), and 0 shareholder/investor label(s). Further claim-level research pending.",
           "capital": "Full audit pending",
           "workforce": "Pending",
           "leadership": "Pending",
           "certifications": "Pending",
-          "liveUI": "Not tested"
+          "liveUI": "Live web profile and logo loaded on revision 58; Android rendering not tested."
         }
-      }
+      },
+      "affiliations": [
+        {
+          "name": "ELTA Systems Ltd.",
+          "type": "100% subsidiary in FY2025. Merger into IAI approved October 2026; conditional completion anticipated by end of 2027 or later",
+          "url": "https://www.iai.co.il/press/elta-merger-moves-forward/"
+        },
+        {
+          "name": "IAI North America Inc.",
+          "type": "100% group holding as of 31 Dec 2025; immediate legal ownership not independently mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "Stark Aerospace Inc.",
+          "type": "100% group holding as of 31 Dec 2025; immediate legal ownership not independently mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "ELTA North America Inc.",
+          "type": "100% group holding as of 31 Dec 2025; immediate legal ownership not independently mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "I.A.I. ASIA Pte Ltd.",
+          "type": "100% group holding as of 31 Dec 2025; immediate legal ownership not independently mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "European Advanced Technology S.A.",
+          "type": "100% group holding as of 31 Dec 2025; immediate legal ownership not independently mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "Mardan Holdco Pte Ltd.",
+          "type": "100% group holding as of 31 Dec 2025; immediate legal ownership not independently mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "Israel Aerospace India Pte Ltd.",
+          "type": "100% group holding as of 31 Dec 2025; immediate legal ownership not independently mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "Israel Aerospace India Services Private Limited",
+          "type": "100% group holding as of 31 Dec 2025; immediate legal ownership not independently mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "Lardosa Investment B.V.",
+          "type": "100% group holding as of 31 Dec 2025; immediate legal ownership not independently mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "Hela Systems Private Limited",
+          "type": "100% group holding as of 31 Dec 2025; immediate legal ownership not independently mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "Flensburg Technology Systems GmbH",
+          "type": "50% equity/voting interest listed among principal subsidiaries at 31 Dec 2025; detailed control structure to be mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "Elcom Systems Private Limited",
+          "type": "65% equity/voting interest listed among principal subsidiaries at 31 Dec 2025; detailed control structure to be mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "BIA BEL IAI Aerosystems Private Limited",
+          "type": "60% equity/voting interest listed among principal subsidiaries at 31 Dec 2025; detailed control structure to be mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "Ziv-Av Technologies Ltd.",
+          "type": "50% equity/voting interest listed among principal subsidiaries at 31 Dec 2025; detailed control structure to be mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "Eltel Technologistics Ltd.",
+          "type": "50% equity/voting interest listed among principal subsidiaries at 31 Dec 2025; detailed control structure to be mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "Elbatech Ltd.",
+          "type": "50% equity/voting interest listed among principal subsidiaries at 31 Dec 2025; detailed control structure to be mapped",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "ImageSat International N.V. (ISI)",
+          "type": "31% associate, FY2025",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "TSG IT Advanced Systems Ltd.",
+          "type": "~37% associate after Oct 2025 private placement; previous ownership 43%",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "GroWings Robotx Ltd.",
+          "type": "45% associate; FY2025 includes approximately US$9M proportional investment in a US$20M round",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "Iron Brain Ltd.",
+          "type": "50% equity-accounted joint venture at FY2025; investment through ELTA in 2023 and 2024",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "M&B Conversions Ltd.",
+          "type": "50% equity-accounted aircraft-conversion joint venture, FY2025",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "NIART",
+          "type": "Equity-accounted warrants; no shares held at FY2025 reporting date",
+          "url": "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        },
+        {
+          "name": "Gulfstream Aerospace",
+          "type": "Commercial business jet engineering and manufacturing collaboration",
+          "url": "https://www.iai.co.il/product/aircraft-development/"
+        },
+        {
+          "name": "AerCap",
+          "type": "Commercial aircraft conversion program partner",
+          "url": "https://www.iai.co.il/press/iai-and-aercap-begin-first-boeing-777-300ersf-passenger-to-freighter-conversion/"
+        },
+        {
+          "name": "Ascent Aviation Services",
+          "type": "Commercial freighter conversion collaboration announced Oct 2026",
+          "url": "https://www.iai.co.il/press/boeing-777-300ersf-passenger-to-freighter-conversions-in-north-americ/"
+        },
+        {
+          "name": "World Star Aviation",
+          "type": "Commercial freighter conversion collaboration announced Oct 2026",
+          "url": "https://www.iai.co.il/press/boeing-777-300ersf-passenger-to-freighter-conversions-in-north-americ/"
+        },
+        {
+          "name": "Merlin",
+          "type": "Commercial cargo aircraft autonomy agreement announced June 2026",
+          "url": "https://www.iai.co.il/press/merlin-and-iai-sign-agreement/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2023-05-09",
+          "title": "Announced agreement to acquire Intracom Defense; 100% group holding confirmed FY2025",
+          "url": "https://www.iai.co.il/press/iai-has-acquired-greek-defence-company-intracom-defence/"
+        },
+        {
+          "date": "2026-10-28",
+          "title": "Board approved conditional merger of ELTA into IAI; completion subject to further approvals",
+          "url": "https://www.iai.co.il/press/elta-merger-moves-forward/"
+        }
+      ]
     },
     {
       "id": "rafael",
@@ -4577,8 +4741,10 @@
       "employees": null,
       "investors": [],
       "founders": [],
-      "customers": [],
-      "coverage": "Product-first enrichment · 2026-12-17. Official product or portfolio sources linked per offering. Public commercial overviews only; no performance specifications. Full corporate ownership chain, affiliates, joint ventures, commercial contracts and investment holdings remain a separate research pass.",
+      "customers": [
+        "Israel Ministry of Defense"
+      ],
+      "coverage": "Product and initial relationship enrichment · 2026-12-17. Offerings sourced to public company material; corporate/affiliate stakes dated to FY2025 disclosures or later named sources. Commercial partnerships and announced proposals distinguished from closed ownership changes. Further corporate genealogy, customer contract audit, investment transaction mapping, leadership and workforce research remain outstanding.",
       "sources": [
         [
           "Editorial provenance — Payload working drafts (claims require verification)",
@@ -4607,11 +4773,31 @@
         [
           "Logo image provenance",
           "https://www.dronefirms.com/company/rafael-advanced-defense-systems"
+        ],
+        [
+          "Original corporate artwork used for locally hosted logo",
+          "https://media.dronefirms.com/company/rafael-advanced-defense-systems/logo.jpg"
+        ],
+        [
+          "FY2025 government financial report — group ownership chart as at 31 Dec 2025",
+          "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        ],
+        [
+          "CONTROP interim financial statements (2026) — shareholder breakdown",
+          "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/controp_financial_report_2026-q3/he/companies_data_and_reports_controp_financial_report_2026-q3.pdf"
+        ],
+        [
+          "Elron 1 June 2026 filing — RDC shareholders and conditional investment plan",
+          "https://elronventures.com/wp-content/uploads/Approval-of-RDCs-principal-investment-plan-as-well-as-examination-of-the-possibility-of-issuing-bonds-andor-warrants-v2.pdf"
+        ],
+        [
+          "R2S joint venture company website",
+          "https://www.rraps.net/"
         ]
       ],
-      "logo": "https://media.dronefirms.com/company/rafael-advanced-defense-systems/logo.jpg",
+      "logo": "https://thepayload.app/tracker/logos/rafael.png",
       "logoSource": "https://www.dronefirms.com/company/rafael-advanced-defense-systems",
-      "logoStatus": "Published corporate logo visually identified through image search; live app load pending.",
+      "logoStatus": "Published mark visually checked; bundled PNG verified loading on live tracker profile on 2026-12-17.",
       "logoBackground": "#ffffff",
       "researchAudit": {
         "standardVersion": "1.0",
@@ -4619,16 +4805,169 @@
         "status": "partial",
         "checks": {
           "identity": "Official company sources reviewed",
-          "branding": "Published corporate logo visually identified through image search; live app load pending.",
+          "branding": "Published mark visually checked; bundled PNG verified loading on live tracker profile on 2026-12-17.",
           "offerings": "16 public product and service records; source linked for each",
-          "relationships": "Ownership baseline; corporate, commercial and investment relationship mapping pending",
+          "relationships": "Initial corporate/affiliate pass: 27 explicitly typed, sourced connections, plus existing direct subsidiary links, 1 named customer(s), and 0 shareholder/investor label(s). Further claim-level research pending.",
           "capital": "Full audit pending",
           "workforce": "Pending",
           "leadership": "Pending",
           "certifications": "Pending",
-          "liveUI": "Not tested"
+          "liveUI": "Live web profile and logo loaded on revision 58; Android rendering not tested."
         }
-      }
+      },
+      "affiliations": [
+        {
+          "name": "CONTROP Precision Technologies",
+          "type": "50% direct; remaining 50% held by wholly owned Aeronautics (2026 interim filing)",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/controp_financial_report_2026-q3/he/companies_data_and_reports_controp_financial_report_2026-q3.pdf",
+          "companyId": "controp-precision-technologies"
+        },
+        {
+          "name": "Rafael Development Corporation (RDC)",
+          "type": "49.9% owned by Rafael; 50.1% held by Elron, as reported June 2026",
+          "url": "https://elronventures.com/wp-content/uploads/Approval-of-RDCs-principal-investment-plan-as-well-as-examination-of-the-possibility-of-issuing-bonds-andor-warrants-v2.pdf"
+        },
+        {
+          "name": "Elron Ventures",
+          "type": "Co-investor in RDC; June 2026 filing confirms Elron 50.1%, Rafael 49.9%",
+          "url": "https://elronventures.com/wp-content/uploads/Approval-of-RDCs-principal-investment-plan-as-well-as-examination-of-the-possibility-of-issuing-bonds-andor-warrants-v2.pdf",
+          "companyId": "elron-ventures"
+        },
+        {
+          "name": "mPrest",
+          "type": "43.25% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Accubeat",
+          "type": "50% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "CIELO",
+          "type": "50% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "DSIT",
+          "type": "50% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Amarel",
+          "type": "50% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Mobile Group",
+          "type": "50% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "SemiConductor Devices (SCD)",
+          "type": "50% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Galel",
+          "type": "50% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Shafir",
+          "type": "49% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "JPI",
+          "type": "50% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Shilat",
+          "type": "48.3972% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Kanfit",
+          "type": "50% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Capital Nature",
+          "type": "7.44% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Rafael India",
+          "type": "100% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Rafael Australia",
+          "type": "100% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "KRAS",
+          "type": "49% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Rafael Emirates",
+          "type": "100% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "PVP",
+          "type": "100% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Prometheus",
+          "type": "50.1% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Rafael Latino",
+          "type": "100% group equity holding per FY2025 chart; legal entity/intermediate holder to be confirmed",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "Raytheon-Rafael Area Protection Systems (R2S)",
+          "type": "Joint venture; 47% Rafael group holding as of 31 Dec 2025",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "RTX",
+          "type": "Partner in R2S joint venture through Raytheon",
+          "url": "https://www.rraps.net/",
+          "companyId": "rtx"
+        },
+        {
+          "name": "Elbit Systems",
+          "type": "Co-investor in SCD joint venture, 50/50",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm",
+          "companyId": "elbit"
+        },
+        {
+          "name": "AL NASR Industries & Systems",
+          "type": "Announced intention to establish joint venture in Morocco, Dec 2026; closing not verified",
+          "url": "https://www.rafael.co.il/news/al-nasr-and-rafael-to-establish-joint-venture-for-defense-production-in-morocco/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2023-09-24",
+          "title": "Aeronautics became wholly owned by Rafael (CONTROP financial statements)",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/controp_financial_report_2026-q3/he/companies_data_and_reports_controp_financial_report_2026-q3.pdf"
+        },
+        {
+          "date": "2026-06-01",
+          "title": "Elron announced conditional RDC investment plan up to US$300M over ~3 years; not committed or deployed funding",
+          "url": "https://elronventures.com/wp-content/uploads/Approval-of-RDCs-principal-investment-plan-as-well-as-examination-of-the-possibility-of-issuing-bonds-andor-warrants-v2.pdf"
+        }
+      ]
     },
     {
       "id": "elbit",
@@ -4636,7 +4975,7 @@
       "country": "IL",
       "origin": "Israel",
       "category": "Drones",
-      "ownership": "Publicly traded Israeli company (NASDAQ and TASE; ESLT)",
+      "ownership": "Publicly listed (NASDAQ and TASE: ESLT); Federmann Enterprises held approximately 41.6% as of fiscal 2025",
       "summary": "Diversified Israeli aerospace and defense technology group. Its portfolio spans unmanned systems, avionics, communications and networking, electro-optics, training and simulation, cyber defense, land and maritime systems, and commercial aviation and engineering.",
       "website": "https://elbitsystems.com/",
       "offices": [],
@@ -4784,10 +5123,14 @@
       ],
       "funding": null,
       "employees": null,
-      "investors": [],
+      "investors": [
+        "Federmann Enterprises Ltd."
+      ],
       "founders": [],
-      "customers": [],
-      "coverage": "Product-first enrichment · 2026-12-17. Official product or portfolio sources linked per offering. Public commercial overviews only; no performance specifications. Full corporate ownership chain, affiliates, joint ventures, commercial contracts and investment holdings remain a separate research pass.",
+      "customers": [
+        "Israel Ministry of Defense"
+      ],
+      "coverage": "Product and initial relationship enrichment · 2026-12-17. Offerings sourced to public company material; corporate/affiliate stakes dated to FY2025 disclosures or later named sources. Commercial partnerships and announced proposals distinguished from closed ownership changes. Further corporate genealogy, customer contract audit, investment transaction mapping, leadership and workforce research remain outstanding.",
       "sources": [
         [
           "Editorial provenance — Payload working drafts (claims require verification)",
@@ -4816,28 +5159,140 @@
         [
           "Corporate logo (official website)",
           "https://www.elbitsystems.com/"
+        ],
+        [
+          "Original corporate artwork used for locally hosted logo",
+          "https://www.elbitsystems.com/sites/default/files/styles/new_box/public/2025-02/untitled_design.jpg.webp?itok=4QjCu9mO"
+        ],
+        [
+          "FY2025 Form 20-F — shareholder, subsidiaries, and affiliate disclosures",
+          "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm"
+        ],
+        [
+          "SCD company overview",
+          "https://www.scd-infrared.com/about-us/"
+        ],
+        [
+          "Adani FY2017–18 annual report — named JV",
+          "https://www.adanienterprises.com/-/media/Project/Enterprises/Investors/Investor-Downloads/Annual-Report/AR-FY18.pdf"
+        ],
+        [
+          "Israel MoD — announced contract award, 14 December 2026",
+          "https://www.elbitsystems.com/news/elbit-systems-awarded-approximately-500-million-contract-israel-mod-supply-advanced-defense"
         ]
       ],
-      "logo": "https://www.elbitsystems.com/sites/default/files/styles/new_box/public/2025-02/untitled_design.jpg.webp?itok=4QjCu9mO",
+      "logo": "https://thepayload.app/tracker/logos/elbit.png",
       "logoSource": "https://www.elbitsystems.com/",
-      "logoStatus": "Official company website image identified; live app verification pending.",
-      "logoBackground": "#ffffff",
+      "logoStatus": "Published mark visually checked; bundled PNG verified loading on live tracker profile on 2026-12-17.",
+      "logoBackground": "#0c2f8c",
       "researchAudit": {
         "standardVersion": "1.0",
         "reviewed": "2026-12-17",
         "status": "partial",
         "checks": {
           "identity": "Official company sources reviewed",
-          "branding": "Official company website image identified; live app verification pending.",
+          "branding": "Published mark visually checked; bundled PNG verified loading on live tracker profile on 2026-12-17.",
           "offerings": "20 public product and service records; source linked for each",
-          "relationships": "Ownership baseline; corporate, commercial and investment relationship mapping pending",
+          "relationships": "Initial corporate/affiliate pass: 14 explicitly typed, sourced connections, plus existing direct subsidiary links, 1 named customer(s), and 1 shareholder/investor label(s). Further claim-level research pending.",
           "capital": "Full audit pending",
           "workforce": "Pending",
           "leadership": "Pending",
           "certifications": "Pending",
-          "liveUI": "Not tested"
+          "liveUI": "Live web profile and logo loaded on revision 58; Android rendering not tested."
         }
-      }
+      },
+      "affiliations": [
+        {
+          "name": "Elbit Systems of America LLC",
+          "type": "Major wholly owned group subsidiary — FY2025 filing; intermediate legal owner may differ",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm"
+        },
+        {
+          "name": "Elbit Systems Electro-Optics Elop Ltd.",
+          "type": "Major wholly owned group subsidiary — FY2025 filing; intermediate legal owner may differ",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm"
+        },
+        {
+          "name": "Elbit Systems C4I and Cyber Ltd.",
+          "type": "Major wholly owned group subsidiary — FY2025 filing; intermediate legal owner may differ",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm"
+        },
+        {
+          "name": "Elbit Systems Land Ltd.",
+          "type": "Major wholly owned group subsidiary — FY2025 filing; intermediate legal owner may differ",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm"
+        },
+        {
+          "name": "IMI Systems Ltd.",
+          "type": "Major wholly owned group subsidiary — FY2025 filing; intermediate legal owner may differ",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm"
+        },
+        {
+          "name": "Elbit Systems UK",
+          "type": "Wholly owned since 31 December 2025 (remaining 49% acquired)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm"
+        },
+        {
+          "name": "SemiConductor Devices (SCD)",
+          "type": "Joint venture with Rafael; 50% interest, FY2025",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rafael_financial_report_2025_year/he/companies_data_and_reports_rafael_financial_report_2025_year.pdf"
+        },
+        {
+          "name": "RCEVS",
+          "type": "50% joint venture held through Elbit Systems of America with Collins Aerospace, FY2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm"
+        },
+        {
+          "name": "Collins Aerospace",
+          "type": "Commercial partner in RCEVS joint venture",
+          "url": "https://www.elbitsystems.com/air-space/aircraft-systems/helmet-mounted-display/joint-strike-fighter-f-35",
+          "companyId": "collins-aerospace"
+        },
+        {
+          "name": "Adani-Elbit Advanced Systems India",
+          "type": "Joint venture with Adani; 49% Elbit / 51% Adani as disclosed in relevant group filings; verify any later changes",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm",
+          "companyId": "in-adani-elbit-advanced-systems-india"
+        },
+        {
+          "name": "Atharva Advanced Systems and Technologies Ltd.",
+          "type": "2023 signed share subscription agreement for proposed 44% Elbit stake; completion not verified in this pass",
+          "url": "https://www.adanienterprises.com/-/media/Project/Enterprises/Investors/Corporate-Announcement/ElbitJV.pdf"
+        },
+        {
+          "name": "Kellogg Brown & Root Ltd.",
+          "type": "Partner in UK 50/50 equity-accounted venture via Elbit's UK subsidiary; FY2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm"
+        },
+        {
+          "name": "AL NASR Industries & Systems",
+          "type": "50/50 Moroccan joint holding company announced established 2 Dec 2026; proposed projects not commitments",
+          "url": "https://www.elbitsystems.com/news/elbit-systems-and-al-nasr-industries-systems-establish-joint-holding-company-morocco-expand"
+        },
+        {
+          "name": "Rafael Advanced Defense Systems",
+          "type": "Co-investor in SCD joint venture, 50/50",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm",
+          "companyId": "rafael"
+        }
+      ],
+      "events": [
+        {
+          "date": "2025-12-17",
+          "title": "Divested holdings in Robo-Team Holdings Ltd. (reported in FY2025 Form 20-F)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm"
+        },
+        {
+          "date": "2025-12-31",
+          "title": "Acquired remaining 49% of UK subsidiary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Established a jointly owned holding company with AL NASR (company announcement)",
+          "url": "https://www.elbitsystems.com/news/elbit-systems-and-al-nasr-industries-systems-establish-joint-holding-company-morocco-expand"
+        }
+      ]
     },
     {
       "id": "tsg",
@@ -6205,7 +6660,7 @@
       "country": "IL",
       "origin": "Israel",
       "category": "Counter-Drones",
-      "ownership": "Ownership details pending review",
+      "ownership": "Wholly owned Elbit Systems group subsidiary (FY2025 Form 20-F)",
       "summary": "Electronic warfare business within Elbit Systems; distinct operating entity",
       "website": "",
       "offices": [],
@@ -6215,13 +6670,18 @@
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "The Payload · October–November 2026 working editions · directory research pending",
+      "coverage": "The Payload · October–November 2026 working editions · directory research pending · Corporate relationship independently verified 2026-12-17.",
       "sources": [
         [
           "Editorial provenance — Payload working drafts (claims require verification)",
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
+        ],
+        [
+          "FY2025 Elbit Form 20-F — Elisra ownership",
+          "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm"
         ]
-      ]
+      ],
+      "parentCompanyId": "elbit"
     },
     {
       "id": "aeronautics",
@@ -6229,7 +6689,7 @@
       "country": "IL",
       "origin": "Israel",
       "category": "Drones",
-      "ownership": "Ownership details pending review",
+      "ownership": "100% owned by Rafael since 24 September 2023 (CONTROP 2026 financial statements)",
       "summary": "Unmanned reconnaissance aircraft manufacturer",
       "website": "https://aeronautics-sys.com/",
       "offices": [],
@@ -6246,7 +6706,7 @@
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "The Payload · October–November 2026 working editions · directory research pending",
+      "coverage": "The Payload · October–November 2026 working editions · directory research pending · Corporate relationship independently verified 2026-12-17.",
       "sources": [
         [
           "Editorial provenance — Payload working drafts (claims require verification)",
@@ -6255,8 +6715,13 @@
         [
           "Company website — URL supplied for review",
           "https://aeronautics-sys.com/"
+        ],
+        [
+          "CONTROP financial statements — parent ownership of Aeronautics",
+          "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/controp_financial_report_2026-q3/he/companies_data_and_reports_controp_financial_report_2026-q3.pdf"
         ]
-      ]
+      ],
+      "parentCompanyId": "rafael"
     },
     {
       "id": "airlogix",
@@ -7080,7 +7545,7 @@
       "country": "IL",
       "origin": "Israel",
       "category": "Drones",
-      "ownership": "Private",
+      "ownership": "Owned 50% directly by Rafael and 50% by Rafael-owned Aeronautics, per interim 2026 financial statements",
       "summary": "Develops electro-optical and infrared imaging systems, including stabilized airborne sensor payloads for unmanned aircraft.",
       "website": "https://www.controp.com/",
       "logo": "",
@@ -7091,7 +7556,7 @@
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "The Payload · November 2026 verified public company profile",
+      "coverage": "The Payload · November 2026 verified public company profile · Joint ownership verified 2026-12-17.",
       "sources": [
         [
           "Company website",
@@ -7100,7 +7565,25 @@
         [
           "Industry activity",
           "https://www.controp.com/domains/airborne/"
+        ],
+        [
+          "2026 interim filing — joint ownership",
+          "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/controp_financial_report_2026-q3/he/companies_data_and_reports_controp_financial_report_2026-q3.pdf"
         ]
+      ],
+      "affiliations": [
+        {
+          "name": "Rafael Advanced Defense Systems",
+          "type": "50% direct shareholder",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/controp_financial_report_2026-q3/he/companies_data_and_reports_controp_financial_report_2026-q3.pdf",
+          "companyId": "rafael"
+        },
+        {
+          "name": "Aeronautics",
+          "type": "50% direct shareholder; wholly Rafael-owned since 2023",
+          "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/controp_financial_report_2026-q3/he/companies_data_and_reports_controp_financial_report_2026-q3.pdf",
+          "companyId": "aeronautics"
+        }
       ]
     },
     {
@@ -54116,7 +54599,7 @@
       "country": "GR",
       "origin": "Unverified",
       "category": "Navigation & Communications",
-      "ownership": "Reported relationship: Israel Aerospace Industries; verify legal structure",
+      "ownership": "Wholly owned IAI group company (100% in FY2025 financial statements)",
       "summary": "Greek ecosystem candidate for navigation & communications; individual product and defense relevance subject to audit.",
       "website": "https://www.intracomdefense.com/",
       "logo": "",
@@ -54127,7 +54610,7 @@
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and relevance using Greek-language sources. Ecosystem links are discovery leads, not proof of membership.",
+      "coverage": "Provisional discovery candidate · 2026-11-30. Verify legal identity, origin, ownership, website and relevance using Greek-language sources. Ecosystem links are discovery leads, not proof of membership. · Corporate relationship independently verified 2026-12-17.",
       "sources": [
         [
           "Company or organization website candidate",
@@ -54136,6 +54619,14 @@
         [
           "Greek ecosystem discovery resource",
           "https://www.hasdig.com.gr/expertise/"
+        ],
+        [
+          "FY2025 IAI financial statements — 100% equity and voting rights",
+          "https://www.iai.co.il/wp-content/uploads/2026/04/IAI-FS-CONSOLIDATED-AND-SOLO-12.25.pdf"
+        ],
+        [
+          "IAI acquisition announcement, May 2023",
+          "https://www.iai.co.il/press/iai-has-acquired-greek-defence-company-intracom-defence/"
         ]
       ],
       "tags": [
