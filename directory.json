@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 57,
+  "revision": 58,
   "companies": [
     {
       "id": "d-fend",
@@ -4233,24 +4233,159 @@
       "id": "iai",
       "name": "Israel Aerospace Industries",
       "country": "IL",
-      "origin": "Israel",
+      "origin": "Israel · established 1953 as Bedek Aviation",
       "category": "Drones",
-      "ownership": "Ownership details pending review",
-      "summary": "State-owned aerospace and defense manufacturer",
+      "ownership": "Wholly owned by the State of Israel (2025 sustainability report)",
+      "summary": "Israel Aerospace Industries Ltd. is a government-owned aerospace and electronics manufacturer whose four principal operating groups cover aviation, military aircraft, systems/missiles/space, and ELTA electronics. Civil activities include business aviation, freighter conversion and MRO; space and unmanned aircraft are major product areas.",
       "website": "https://www.iai.co.il/",
       "offices": [],
       "products": [
         [
           "Heron",
-          "Product identified in coverage; details pending review",
-          "Unmanned Systems",
-          "Hardware"
+          "IAI's fixed-wing medium-altitude unmanned aircraft for aerial observation and reconnaissance.",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.iai.co.il/product/heron/"
         ],
         [
-          "Barak MX",
-          "Product identified in coverage; details pending review",
-          "Unmanned Systems",
-          "Hardware"
+          "BARAK MX",
+          "Integrated air and missile defense system family.",
+          "Weapons & Fire Control",
+          "Hardware",
+          "https://www.iai.co.il/product/barak-mx/"
+        ],
+        [
+          "Heron TP",
+          "Larger aircraft variant in the Heron family of unmanned aerial systems.",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.iai.co.il/product/heron-tp/"
+        ],
+        [
+          "Tactical Heron",
+          "A distinct aircraft platform in IAI's Heron family.",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.iai.co.il/product/tactical-heron/"
+        ],
+        [
+          "ELTA radar systems",
+          "Radar product family developed by IAI's ELTA electronics group.",
+          "Fire Control & Payloads",
+          "Hardware",
+          "https://www.iai.co.il/about/"
+        ],
+        [
+          "ELTA airborne early warning and control",
+          "Aircraft-mounted surveillance and airborne information systems offered by ELTA.",
+          "Command & Intelligence Software",
+          "Hardware",
+          "https://www.iai.co.il/about/"
+        ],
+        [
+          "ELTA counter-UAS systems",
+          "Systems for countering unauthorized unmanned aircraft, within the ELTA business.",
+          "Counter-Drone Systems",
+          "Hardware",
+          "https://www.iai.co.il/about/"
+        ],
+        [
+          "ELTA cyber solutions",
+          "Cybersecurity capabilities within IAI's electronics and intelligence business.",
+          "Command & Intelligence Software",
+          "Software",
+          "https://www.iai.co.il/about/"
+        ],
+        [
+          "Dror-1",
+          "Israeli national communications satellite developed by IAI.",
+          "Spacecraft & Onboard Hardware",
+          "Hardware",
+          "https://www.iai.co.il/product/dror-1/"
+        ],
+        [
+          "AMOS-4000",
+          "Modular geostationary satellite platform for communications services.",
+          "Spacecraft & Onboard Hardware",
+          "Hardware",
+          "https://heb.iai.co.il/product/amos-4000/"
+        ],
+        [
+          "TecSAR",
+          "Radar Earth observation spacecraft family.",
+          "Spacecraft & Onboard Hardware",
+          "Hardware",
+          "https://www.iai.co.il/product/tecsar/"
+        ],
+        [
+          "Optical observation satellites",
+          "Spacecraft and associated imaging systems for Earth observation.",
+          "Spacecraft & Onboard Hardware",
+          "Hardware",
+          "https://www.iai.co.il/solution/observation-satellites/"
+        ],
+        [
+          "Satellite ground control stations",
+          "Mission management and ground infrastructure for satellite operators.",
+          "Satellite Networks & Ground Services",
+          "Hardware",
+          "https://www.iai.co.il/solution/ground-control-stations/"
+        ],
+        [
+          "Space mission engineering",
+          "End-to-end satellite development, launch support, mission control, and space hardware engineering.",
+          "Satellite Networks & Ground Services",
+          "Service",
+          "https://www.iai.co.il/solution/space/"
+        ],
+        [
+          "B777-300ERSF BIG TWIN conversion",
+          "Passenger-to-freighter conversion program for commercial Boeing 777 aircraft.",
+          "Air Vehicles",
+          "Service",
+          "https://www.iai.co.il/solution/passenger-to-freighter-conversions/"
+        ],
+        [
+          "B767 passenger-to-freighter conversions",
+          "Conversion services for the Boeing 767 commercial freighter market.",
+          "Air Vehicles",
+          "Service",
+          "https://www.iai.co.il/solution/passenger-to-freighter-conversions/"
+        ],
+        [
+          "B737 passenger-to-freighter conversions",
+          "Commercial cargo conversion services for Boeing 737 aircraft.",
+          "Air Vehicles",
+          "Service",
+          "https://www.iai.co.il/solution/passenger-to-freighter-conversions/"
+        ],
+        [
+          "Gulfstream business jet manufacturing",
+          "IAI civil aircraft engineering and manufacturing in cooperation with Gulfstream, including the G150, G200 and G280 programs.",
+          "Air Vehicles",
+          "Service",
+          "https://www.iai.co.il/product/aircraft-development/"
+        ],
+        [
+          "Aviation MRO",
+          "Maintenance, repair, overhaul, and lifecycle services for commercial and military aviation customers.",
+          "Air Vehicles",
+          "Service",
+          "https://www.iai.co.il/group/aviation-group/"
+        ],
+        [
+          "Aircraft engineering and development",
+          "Aircraft design, development, testing, and certification services.",
+          "Air Vehicles",
+          "Service",
+          "https://www.iai.co.il/product/aircraft-development/"
+        ],
+        [
+          "Aerostructures",
+          "Aircraft assemblies and structural components manufactured by the Aviation Group.",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.iai.co.il/solution/aviation-solutions/"
         ]
       ],
       "funding": null,
@@ -4258,7 +4393,7 @@
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "The Payload · October–November 2026 working editions · directory research pending",
+      "coverage": "Product-first enrichment · 2026-12-17. Official product or portfolio sources linked per offering. Public commercial overviews only; no performance specifications. Full corporate ownership chain, affiliates, joint ventures, commercial contracts and investment holdings remain a separate research pass.",
       "sources": [
         [
           "Editorial provenance — Payload working drafts (claims require verification)",
@@ -4267,31 +4402,175 @@
         [
           "Company website — URL supplied for review",
           "https://www.iai.co.il/"
+        ],
+        [
+          "Company overview and operating groups",
+          "https://www.iai.co.il/about/"
+        ],
+        [
+          "Company history",
+          "https://www.iai.co.il/about/history/"
+        ],
+        [
+          "2025 sustainability report (ownership)",
+          "https://www.iai.co.il/wp-content/uploads/2026/04/IAI_Sustainability_Report_2025_English_31_3_26.pdf"
+        ],
+        [
+          "Official domains",
+          "https://www.iai.co.il/domains/"
+        ],
+        [
+          "Official logo archive",
+          "https://www.iai.co.il/media-kit/official-logos/"
+        ],
+        [
+          "Logo image provenance",
+          "https://www.rp-mespro.de/"
         ]
-      ]
+      ],
+      "logo": "https://rp-mespro.de/img/logos/israel-aerospace-industries.png",
+      "logoSource": "https://www.iai.co.il/media-kit/official-logos/",
+      "logoStatus": "Brand mark visually identified through image search and official logo archive; current remote logo load pending.",
+      "logoBackground": "#ffffff",
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-17",
+        "status": "partial",
+        "checks": {
+          "identity": "Official company sources reviewed",
+          "branding": "Brand mark visually identified through image search and official logo archive; current remote logo load pending.",
+          "offerings": "21 public product and service records; source linked for each",
+          "relationships": "Ownership baseline; corporate, commercial and investment relationship mapping pending",
+          "capital": "Full audit pending",
+          "workforce": "Pending",
+          "leadership": "Pending",
+          "certifications": "Pending",
+          "liveUI": "Not tested"
+        }
+      }
     },
     {
       "id": "rafael",
       "name": "Rafael Advanced Defense Systems",
       "country": "IL",
-      "origin": "Israel",
+      "origin": "Israel · established 1948",
       "category": "Counter-Drones",
-      "ownership": "Ownership details pending review",
-      "summary": "Israeli state-owned defense systems manufacturer",
+      "ownership": "Israeli government-owned company (2025 ESG report)",
+      "summary": "Rafael Advanced Defense Systems Ltd. develops defense technology across air and missile defense, land, aerospace, naval, intelligence and digital applications. The group's breadth includes protective systems, electro-optics, communications, aerospace components, and cyber technologies.",
       "website": "https://www.rafael.co.il/",
       "offices": [],
       "products": [
         [
           "Drone Dome",
-          "Product identified in coverage; details pending review",
+          "Integrated counter-unmanned aircraft system for protecting facilities and organizations.",
           "Counter-Drone Systems",
-          "Hardware"
+          "Hardware",
+          "https://www.rafael.co.il/solution/modular-counter-uas-solutions/"
         ],
         [
           "Iron Beam",
-          "Product identified in coverage; details pending review",
-          "Counter-Drone Systems",
-          "Hardware"
+          "Directed-energy air defense system in Rafael's protective systems portfolio.",
+          "Weapons & Fire Control",
+          "Hardware",
+          "https://www.rafael.co.il/system/iron-beam/"
+        ],
+        [
+          "Iron Dome",
+          "Air defense system family developed for protection against aerial threats.",
+          "Weapons & Fire Control",
+          "Hardware",
+          "https://www.rafael.co.il/system/iron-dome/"
+        ],
+        [
+          "David's Sling",
+          "Air and missile defense system within Rafael's layered defense portfolio.",
+          "Weapons & Fire Control",
+          "Hardware",
+          "https://www.rafael.co.il/system/medium-long-range-defense-davids-sling/"
+        ],
+        [
+          "C-Dome",
+          "Naval member of the Iron Dome air defense family.",
+          "Weapons & Fire Control",
+          "Hardware",
+          "https://www.rafael.co.il/system/c-dome/"
+        ],
+        [
+          "Trophy APS",
+          "Active protection system for armored vehicles.",
+          "Ground & Maritime Vehicles",
+          "Hardware",
+          "https://www.rafael.co.il/"
+        ],
+        [
+          "SPIKE",
+          "Family of defense missile systems marketed by Rafael.",
+          "Weapons & Fire Control",
+          "Hardware",
+          "https://www.rafael.co.il/"
+        ],
+        [
+          "SPICE",
+          "Airborne precision-guidance product family.",
+          "Weapons & Fire Control",
+          "Hardware",
+          "https://www.rafael.co.il/wp-content/uploads/2026/02/Refael_ESG2024_ENG_170226digital.pdf"
+        ],
+        [
+          "LITENING",
+          "Aircraft-mounted electro-optical pod product family.",
+          "Fire Control & Payloads",
+          "Hardware",
+          "https://www.rafael.co.il/system/litening/"
+        ],
+        [
+          "RECCELITE",
+          "Airborne reconnaissance and imaging system for government customers.",
+          "Fire Control & Payloads",
+          "Hardware",
+          "https://www.rafael.co.il/system/reccelite/"
+        ],
+        [
+          "TOPLITE",
+          "Stabilized electro-optical imaging system family.",
+          "Fire Control & Payloads",
+          "Hardware",
+          "https://www.rafael.co.il/wp-content/uploads/2024/03/TopLite-Family.pdf"
+        ],
+        [
+          "BNET",
+          "Software-defined digital radio and network product family.",
+          "Navigation & Communications",
+          "Hardware",
+          "https://www.rafael.co.il/wp-content/uploads/2024/09/Bnet-family-for-tactical-communications_compressed.pdf"
+        ],
+        [
+          "Optical components",
+          "Optical elements and assemblies produced by Rafael's optics center for electro-optical applications.",
+          "Fire Control & Payloads",
+          "Hardware",
+          "https://www.rafael.co.il/wp-content/uploads/2024/05/Optical-Components-Brochure.pdf"
+        ],
+        [
+          "Cyber solutions",
+          "Digital security technologies included in Rafael's intelligence and cyber portfolio.",
+          "Command & Intelligence Software",
+          "Software",
+          "https://www.rafael.co.il/technologies/"
+        ],
+        [
+          "Space technologies",
+          "Space-related systems engineering and specialized components within Rafael's aerospace portfolio.",
+          "Spacecraft & Onboard Hardware",
+          "Hardware",
+          "https://www.rafael.co.il/technologies/"
+        ],
+        [
+          "Advanced materials",
+          "Material science and advanced manufacturing technologies provided within Rafael's engineering portfolio.",
+          "Uncategorized",
+          "Hardware",
+          "https://www.rafael.co.il/technologies/"
         ]
       ],
       "funding": null,
@@ -4299,7 +4578,7 @@
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "The Payload · October–November 2026 working editions · directory research pending",
+      "coverage": "Product-first enrichment · 2026-12-17. Official product or portfolio sources linked per offering. Public commercial overviews only; no performance specifications. Full corporate ownership chain, affiliates, joint ventures, commercial contracts and investment holdings remain a separate research pass.",
       "sources": [
         [
           "Editorial provenance — Payload working drafts (claims require verification)",
@@ -4308,8 +4587,48 @@
         [
           "Company website — URL supplied for review",
           "https://www.rafael.co.il/"
+        ],
+        [
+          "Company story and founding",
+          "https://www.rafael.co.il/our-story/"
+        ],
+        [
+          "2025 ESG report (ownership and corporate scope)",
+          "https://www.rafael.co.il/wp-content/uploads/2026/11/Rafael_ENG_ESG2025_281026digital.pdf"
+        ],
+        [
+          "Official technology portfolio",
+          "https://www.rafael.co.il/technologies/"
+        ],
+        [
+          "Official systems overview",
+          "https://www.rafael.co.il/"
+        ],
+        [
+          "Logo image provenance",
+          "https://www.dronefirms.com/company/rafael-advanced-defense-systems"
         ]
-      ]
+      ],
+      "logo": "https://media.dronefirms.com/company/rafael-advanced-defense-systems/logo.jpg",
+      "logoSource": "https://www.dronefirms.com/company/rafael-advanced-defense-systems",
+      "logoStatus": "Published corporate logo visually identified through image search; live app load pending.",
+      "logoBackground": "#ffffff",
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-17",
+        "status": "partial",
+        "checks": {
+          "identity": "Official company sources reviewed",
+          "branding": "Published corporate logo visually identified through image search; live app load pending.",
+          "offerings": "16 public product and service records; source linked for each",
+          "relationships": "Ownership baseline; corporate, commercial and investment relationship mapping pending",
+          "capital": "Full audit pending",
+          "workforce": "Pending",
+          "leadership": "Pending",
+          "certifications": "Pending",
+          "liveUI": "Not tested"
+        }
+      }
     },
     {
       "id": "elbit",
@@ -4317,22 +4636,150 @@
       "country": "IL",
       "origin": "Israel",
       "category": "Drones",
-      "ownership": "Ownership details pending review",
-      "summary": "Public defense group with UAV and electronic warfare businesses",
+      "ownership": "Publicly traded Israeli company (NASDAQ and TASE; ESLT)",
+      "summary": "Diversified Israeli aerospace and defense technology group. Its portfolio spans unmanned systems, avionics, communications and networking, electro-optics, training and simulation, cyber defense, land and maritime systems, and commercial aviation and engineering.",
       "website": "https://elbitsystems.com/",
       "offices": [],
       "products": [
         [
           "Hermes 450",
-          "Product identified in coverage; details pending review",
-          "Unmanned Systems",
-          "Hardware"
+          "Established fixed-wing unmanned aircraft in the Hermes product family, marketed for aerial observation and reconnaissance.",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.elbitsystems.com/autonomous/aerial/tactical-uas/hermes-450"
         ],
         [
           "Hermes 900",
-          "Product identified in coverage; details pending review",
-          "Unmanned Systems",
-          "Hardware"
+          "Medium-altitude unmanned aircraft platform for long-duration aerial monitoring and maritime observation.",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.elbitsystems.com/autonomous/aerial/male-unmanned-aircraft-systems/hermes-900"
+        ],
+        [
+          "Hermes 650 SPARK",
+          "Additional fixed-wing aircraft in the Hermes UAS portfolio.",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.elbitsystems.com/unmanned/aerial/tactical-uas"
+        ],
+        [
+          "Skylark LEX",
+          "Portable miniature unmanned aircraft in the Skylark family.",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.elbitsystems.com/autonomous/aerial/elbit-systems-uavs"
+        ],
+        [
+          "DCoMPASS",
+          "Family of stabilized electro-optical imaging systems for airborne observation.",
+          "Fire Control & Payloads",
+          "Hardware",
+          "https://www.elbitsystems.com/air-space/airborne-c4isr/electro-optical-intelligence-systems/dcompass-solutions"
+        ],
+        [
+          "Avionics systems",
+          "Aircraft electronics, displays, and integrated cockpit systems for aviation customers.",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.elbitsystems.com/air-space/aircraft-systems/avionics"
+        ],
+        [
+          "Helmet-mounted display systems",
+          "Pilot-worn displays presenting flight and aircraft information in the pilot's field of view.",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.elbitsystems.com/air-space/aircraft-systems/helmet-mounted-display"
+        ],
+        [
+          "ClearVision",
+          "Enhanced flight vision suite for commercial aviation.",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.elbitsystems.com/clearvisiontm"
+        ],
+        [
+          "J-MUSIC",
+          "Aircraft self-protection product in Elbit's airborne protection portfolio.",
+          "Air Vehicles",
+          "Hardware",
+          "https://www.elbitsystems.com/air-space/airborne-self-protection/dircm-systems/j-music"
+        ],
+        [
+          "E-LynX",
+          "Software-defined radio family for government and institutional communications.",
+          "Navigation & Communications",
+          "Hardware",
+          "https://www.elbitsystems.com/news/elbit-systems-expands-its-e-lynxtm-sdr-family-new-unified-connectivity-capability-linking"
+        ],
+        [
+          "Radio and communications systems",
+          "Aircraft communications and digital connectivity products, including search-and-rescue communications.",
+          "Navigation & Communications",
+          "Hardware",
+          "https://www.elbitsystems.com/air-space/airborne-c4isr/radio-communications"
+        ],
+        [
+          "UAV simulators",
+          "Simulation software and equipment for unmanned-aircraft operator training.",
+          "Military Training & Simulation",
+          "Hardware",
+          "https://www.elbitsystems.com/autonomous/aerial/uav-simulators"
+        ],
+        [
+          "Mission Training Centers",
+          "Integrated simulation and training facilities for aviation organizations.",
+          "Military Training & Simulation",
+          "Service",
+          "https://www.elbitsystems.com/air-space/training-simulation/mission-training-centers"
+        ],
+        [
+          "Aerostructures",
+          "Manufacture of aircraft structures, assemblies, and components for aviation programs.",
+          "Air Vehicles",
+          "Service",
+          "https://www.elbitsystems.com/commercial"
+        ],
+        [
+          "Commercial medical instrumentation",
+          "Specialized instrumentation and engineering offerings within the firm's commercial portfolio.",
+          "Uncategorized",
+          "Hardware",
+          "https://www.elbitsystems.com/commercial"
+        ],
+        [
+          "Cyber defense solutions",
+          "Enterprise and infrastructure security services and software in the C4I and cyber business.",
+          "Command & Intelligence Software",
+          "Software",
+          "https://www.elbitsystems.com/segments"
+        ],
+        [
+          "Autonomous ground vehicles",
+          "Ground robotics and autonomous vehicle solutions offered by the autonomous systems business.",
+          "Ground & Maritime Vehicles",
+          "Hardware",
+          "https://www.elbitsystems.com/autonomous"
+        ],
+        [
+          "Unmanned surface vessels",
+          "Uncrewed maritime platforms in the autonomous systems portfolio.",
+          "Ground & Maritime Vehicles",
+          "Hardware",
+          "https://www.elbitsystems.com/autonomous"
+        ],
+        [
+          "Space electro-optics",
+          "Space-related imaging systems and electro-optical instrumentation.",
+          "Spacecraft & Onboard Hardware",
+          "Hardware",
+          "https://www.elbitsystems.com/sites/default/files/2025-05/elbitsystems_company_presentation_2025_0.pdf"
+        ],
+        [
+          "Land systems portfolio",
+          "Ground vehicle electronics and other equipment for defense organizations.",
+          "Ground & Maritime Vehicles",
+          "Hardware",
+          "https://www.elbitsystems.com/segments"
         ]
       ],
       "funding": null,
@@ -4340,7 +4787,7 @@
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "The Payload · October–November 2026 working editions · directory research pending",
+      "coverage": "Product-first enrichment · 2026-12-17. Official product or portfolio sources linked per offering. Public commercial overviews only; no performance specifications. Full corporate ownership chain, affiliates, joint ventures, commercial contracts and investment holdings remain a separate research pass.",
       "sources": [
         [
           "Editorial provenance — Payload working drafts (claims require verification)",
@@ -4349,8 +4796,48 @@
         [
           "Company website — URL supplied for review",
           "https://elbitsystems.com/"
+        ],
+        [
+          "Corporate portfolio and solutions",
+          "https://www.elbitsystems.com/segments"
+        ],
+        [
+          "Corporate presentation (2025)",
+          "https://www.elbitsystems.com/sites/default/files/2025-05/elbitsystems_company_presentation_2025_0.pdf"
+        ],
+        [
+          "Annual report / Form 20-F (2024)",
+          "https://www.elbitsystems.com/sites/default/files/2025-03/20032025e.pdf"
+        ],
+        [
+          "Commercial portfolio",
+          "https://www.elbitsystems.com/commercial"
+        ],
+        [
+          "Corporate logo (official website)",
+          "https://www.elbitsystems.com/"
         ]
-      ]
+      ],
+      "logo": "https://www.elbitsystems.com/sites/default/files/styles/new_box/public/2025-02/untitled_design.jpg.webp?itok=4QjCu9mO",
+      "logoSource": "https://www.elbitsystems.com/",
+      "logoStatus": "Official company website image identified; live app verification pending.",
+      "logoBackground": "#ffffff",
+      "researchAudit": {
+        "standardVersion": "1.0",
+        "reviewed": "2026-12-17",
+        "status": "partial",
+        "checks": {
+          "identity": "Official company sources reviewed",
+          "branding": "Official company website image identified; live app verification pending.",
+          "offerings": "20 public product and service records; source linked for each",
+          "relationships": "Ownership baseline; corporate, commercial and investment relationship mapping pending",
+          "capital": "Full audit pending",
+          "workforce": "Pending",
+          "leadership": "Pending",
+          "certifications": "Pending",
+          "liveUI": "Not tested"
+        }
+      }
     },
     {
       "id": "tsg",
