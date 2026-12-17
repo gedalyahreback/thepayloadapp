@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 61,
+  "revision": 62,
   "companies": [
     {
       "id": "d-fend",
@@ -5279,6 +5279,14 @@
         [
           "German parliamentary budget committee approval — December 16, 2026; cited reporting",
           "https://www.aa.com.tr/en/europe/germany-approves-75b-missile-deal-with-israels-elbit-systems/4162100"
+        ],
+        [
+          "December 17 Elbit corporate statement",
+          "https://www.prnewswire.com/news-releases/elbit-systems-surface-to-surface-missiles-selected-for-the-german-armed-forces-modernization-program-302970416.html"
+        ],
+        [
+          "Proposed procurement structure",
+          "https://www.calcalistech.com/ctechnews/article/sk8scxiexe"
         ]
       ],
       "logo": "https://thepayload.app/tracker/logos/elbit.png",
@@ -79772,6 +79780,39 @@
           "type": "Program sponsor / military authority",
           "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki"
         }
+      ]
+    },
+    {
+      "id": "diehl-defence",
+      "name": "Diehl Defence",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Weapons & Fire Control",
+      "organizationType": "Commercial company",
+      "ownership": "Diehl Group business",
+      "summary": "German defense manufacturer. December 2026 reporting identifies Diehl Defence as the prospective German production partner for Elbit's guided rocket procurement program; final framework terms are not independently confirmed.",
+      "website": "https://www.diehl.com/defence/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "sources": [
+        [
+          "Procurement approval and proposed German production framework",
+          "https://www.aa.com.tr/en/europe/germany-approves-75b-missile-deal-with-israels-elbit-systems/4162100"
+        ],
+        [
+          "Proposed procurement structure",
+          "https://www.calcalistech.com/ctechnews/article/sk8scxiexe"
+        ]
+      ],
+      "coverage": "December 17, 2026 · sourced initial profile",
+      "tags": [
+        "Company"
       ]
     }
   ],
