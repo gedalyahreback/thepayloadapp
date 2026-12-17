@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 59,
+  "revision": 60,
   "companies": [
     {
       "id": "d-fend",
@@ -123,6 +123,14 @@
         [
           "Investor-reported cumulative funding and headcount",
           "https://www.vertexventures.co.il/news/d-fend-raises-31-million-to-combat-rising-drone-threats/"
+        ],
+        [
+          "US Army IDIQ award — December 11, 2026",
+          "https://www.army.mil/article/297437/jiatf_401_awards_idiq_contract_to_d_fend_for_advanced_counter_uas_capabilities"
+        ],
+        [
+          "US Army announcement (alternate page)",
+          "https://www.army.mil/article-amp/297437/jiatf_401_awards_idiq_contract_to_d_fend_for_advanced_counter_uas_capabilities"
         ]
       ],
       "employeeSource": "https://il.linkedin.com/company/d-fend-solutions",
@@ -1699,6 +1707,18 @@
         [
           "Product coverage",
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
+        ],
+        [
+          "Danish production announcement — Dec 15, 2026",
+          "https://www.fmn.dk/da/nyheder/2026/ukrainsk-droneproducent-etablerer-sig-i-danmark/"
+        ],
+        [
+          "Reporting on Danish manufacturing expansion",
+          "https://www.defencenordic.com/article/view/1262335/vampire_drone_maker_brings_production_to_denmark"
+        ],
+        [
+          "Ukraine–Denmark production framework",
+          "https://mod.gov.ua/en/news/ukraine-and-denmark-have-signed-an-agreement-to-establish-ukrainian-defense-production-in-denmark"
         ]
       ],
       "logoSource": "https://bavovna.ai/manufactures/skyfall/",
@@ -3716,7 +3736,7 @@
       "country": "IL",
       "origin": "Israel",
       "category": "Weapons & Fire Control",
-      "ownership": "Private · ownership not verified here",
+      "ownership": "Subsidiary of SK Group",
       "summary": "Israeli small-arms and fire-control manufacturer; Arbel system has counter-drone applications.",
       "website": "https://iwi.net/",
       "offices": [
@@ -3751,6 +3771,18 @@
         [
           "Product coverage",
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
+        ],
+        [
+          "IWI corporate overview and SK Group relationship",
+          "https://iwi.net/about/about-iwi/"
+        ],
+        [
+          "Swarmly majority acquisition — December 16",
+          "https://cyprus-mail.com/2026/12/16/israeli-firm-takes-control-of-cypriot-drone-maker-swarmly"
+        ],
+        [
+          "Acquisition corroboration",
+          "https://unmannedmagazine.com/industry-news/iwi-swarmly-acquisition-cyprus-drone-maker/"
         ]
       ]
     },
@@ -5179,6 +5211,10 @@
         [
           "Israel MoD — announced contract award, 14 December 2026",
           "https://www.elbitsystems.com/news/elbit-systems-awarded-approximately-500-million-contract-israel-mod-supply-advanced-defense"
+        ],
+        [
+          "German parliamentary budget committee approval — December 16, 2026; cited reporting",
+          "https://www.aa.com.tr/en/europe/germany-approves-75b-missile-deal-with-israels-elbit-systems/4162100"
         ]
       ],
       "logo": "https://thepayload.app/tracker/logos/elbit.png",
@@ -5367,9 +5403,9 @@
       "country": "DE",
       "origin": "Germany",
       "category": "Drones",
-      "ownership": "Ownership details pending review",
-      "summary": "German-Ukrainian manufacturing joint venture; exact expansion figures pending verification",
-      "website": "",
+      "ownership": "Joint venture of Quantum Systems and Frontline Robotics",
+      "summary": "German-Ukrainian defense manufacturing joint venture formed by Quantum Systems and Frontline Robotics. The company reported completion of its first 10,000-drone production order in Germany in December 2026; production completion is distinct from verified delivery.",
+      "website": "https://www.quantum-frontline-industries.com/",
       "offices": [],
       "products": [],
       "funding": null,
@@ -5382,6 +5418,18 @@
         [
           "Editorial provenance — Payload working drafts (claims require verification)",
           "https://docs.google.com/document/d/1UTmm9EK_hHi3gBaLL4CYiUoTNNVAUdbtAN-zwq5EKow/edit"
+        ],
+        [
+          "Company overview and joint venture",
+          "https://www.quantum-frontline-industries.com/"
+        ],
+        [
+          "December 15 production milestone — cited in newsletter",
+          "https://militarnyi.com/en/news/linza-drones-for-ukraine-ahead-of-schedule/"
+        ],
+        [
+          "Production milestone — additional reporting",
+          "https://draftidf.co.il/news/qfi-completes-production-of-10000-drones-ahead-of-schedule/2187/"
         ]
       ]
     },
@@ -11937,7 +11985,7 @@
       "country": "CY",
       "origin": "Cyprus",
       "category": "Drones",
-      "ownership": "Unknown",
+      "ownership": "51% owned by Israel Weapon Industries (IWI), as announced December 16, 2026",
       "summary": "Unmanned aircraft developer.",
       "website": "https://www.swarmly.eu/",
       "logo": "",
@@ -11963,6 +12011,14 @@
         [
           "Additional source",
           "https://www.cyprus-mail.com/2024/06/28/cypriot-smes-take-part-in-major-defence-expo-in-paris"
+        ],
+        [
+          "IWI acquisition of 51% stake — December 16",
+          "https://cyprus-mail.com/2026/12/16/israeli-firm-takes-control-of-cypriot-drone-maker-swarmly"
+        ],
+        [
+          "Acquisition corroboration",
+          "https://unmannedmagazine.com/industry-news/iwi-swarmly-acquisition-cyprus-drone-maker/"
         ]
       ],
       "tags": [
@@ -76936,6 +76992,10 @@
         [
           "Research source",
           "https://www.bundeswehr.de/de/organisation/heer/aktuelles/lueneburg-aufbau-flugabwehr-6180470"
+        ],
+        [
+          "URANOS KI — December 14, 2026; cited official publication",
+          "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kuenstliche-intelligenz/uranos-ki/erprobung-2026-6176982"
         ]
       ],
       "tags": [
@@ -76994,6 +77054,10 @@
         [
           "Research source",
           "https://www.mnd.gov.tw/publication/88430"
+        ],
+        [
+          "December 15, 2026 drone procurement reporting",
+          "https://focustaiwan.tw/politics/202612150019"
         ]
       ],
       "tags": [
@@ -79227,6 +79291,224 @@
           "Historical investor information",
           "https://finder.startupnationcentral.org/company_page/percepto"
         ]
+      ]
+    },
+    {
+      "id": "motorola-solutions",
+      "name": "Motorola Solutions",
+      "country": "US",
+      "origin": "United States",
+      "category": "Navigation & Communications",
+      "ownership": "Public · NYSE: MSI",
+      "summary": "Public safety and enterprise communications and security technology company. Completed acquisition of D-Fend Solutions on August 20, 2026.",
+      "website": "https://www.motorolasolutions.com/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · December 17, 2026 edition. Initial source-linked profile; unverified fields intentionally blank.",
+      "sources": [
+        [
+          "Acquisition completion",
+          "https://www.motorolasolutions.com/newsroom/press-releases/motorola-solutions-completes-acquisition-of-dfend-solutions.html"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Parent company"
+      ]
+    },
+    {
+      "id": "sk-group",
+      "name": "SK Group",
+      "country": "IL",
+      "origin": "Israel",
+      "category": "Corporate Investment",
+      "ownership": "Private holding company",
+      "summary": "Israeli defense and industrial holding group. Its subsidiary IWI announced acquisition of a 51% stake in Swarmly on December 16, 2026.",
+      "website": "https://sk-g.net/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · December 17, 2026 edition. Initial source-linked profile; unverified fields intentionally blank.",
+      "sources": [
+        [
+          "Official group overview",
+          "https://sk-g.net/"
+        ],
+        [
+          "IWI–Swarmly acquisition",
+          "https://cyprus-mail.com/2026/12/16/israeli-firm-takes-control-of-cypriot-drone-maker-swarmly"
+        ],
+        [
+          "Acquisition corroboration",
+          "https://unmannedmagazine.com/industry-news/iwi-swarmly-acquisition-cyprus-drone-maker/"
+        ]
+      ],
+      "tags": [
+        "Company",
+        "Parent company"
+      ]
+    },
+    {
+      "id": "denmark-ministry-of-defence",
+      "name": "Denmark Ministry of Defence",
+      "country": "DK",
+      "origin": "Denmark",
+      "category": "Government & Public Organizations",
+      "ownership": "Government ministry",
+      "summary": "Danish ministry responsible for defense policy. Announced Skyfall's planned establishment in Denmark under Build with Ukraine in December 2026.",
+      "website": "https://www.fmn.dk/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · December 17, 2026 edition. Initial source-linked profile; unverified fields intentionally blank.",
+      "sources": [
+        [
+          "Skyfall announcement",
+          "https://www.fmn.dk/da/nyheder/2026/ukrainsk-droneproducent-etablerer-sig-i-danmark/"
+        ],
+        [
+          "Ukraine–Denmark agreement",
+          "https://mod.gov.ua/en/news/ukraine-and-denmark-have-signed-an-agreement-to-establish-ukrainian-defense-production-in-denmark"
+        ],
+        [
+          "Additional reporting",
+          "https://www.defencenordic.com/article/view/1262335/vampire_drone_maker_brings_production_to_denmark"
+        ]
+      ],
+      "tags": [
+        "Organization"
+      ]
+    },
+    {
+      "id": "us-army",
+      "name": "United States Army",
+      "country": "US",
+      "origin": "United States",
+      "category": "Government & Public Organizations",
+      "ownership": "Government military organization",
+      "summary": "Land service of the United States armed forces. Published the December 11, 2026 D-Fend contract announcement.",
+      "website": "https://www.army.mil/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · December 17, 2026 edition. Initial source-linked profile; unverified fields intentionally blank.",
+      "sources": [
+        [
+          "D-Fend award",
+          "https://www.army.mil/article/297437/jiatf_401_awards_idiq_contract_to_d_fend_for_advanced_counter_uas_capabilities"
+        ],
+        [
+          "Alternate official announcement",
+          "https://www.army.mil/article-amp/297437/jiatf_401_awards_idiq_contract_to_d_fend_for_advanced_counter_uas_capabilities"
+        ]
+      ],
+      "tags": [
+        "Organization"
+      ]
+    },
+    {
+      "id": "german-bundestag-budget-committee",
+      "name": "German Bundestag Budget Committee",
+      "country": "DE",
+      "origin": "Germany",
+      "category": "Government & Public Organizations",
+      "ownership": "Parliamentary committee",
+      "summary": "Committee of the German federal parliament responsible for budget matters, including consideration of defense expenditures.",
+      "website": "https://www.bundestag.de/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · December 17, 2026 edition. Initial source-linked profile; unverified fields intentionally blank.",
+      "sources": [
+        [
+          "December 16 defense package — cited reporting",
+          "https://www.aa.com.tr/en/europe/germany-approves-75b-missile-deal-with-israels-elbit-systems/4162100"
+        ]
+      ],
+      "tags": [
+        "Organization"
+      ]
+    },
+    {
+      "id": "european-parliament",
+      "name": "European Parliament",
+      "country": "",
+      "origin": "European Union",
+      "category": "Government & Public Organizations",
+      "ownership": "European Union institution",
+      "summary": "European Union legislative institution; its research service publishes policy briefings, including analysis of Ukrainian defense industrial development.",
+      "website": "https://www.europarl.europa.eu/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · December 17, 2026 edition. Initial source-linked profile; unverified fields intentionally blank.",
+      "sources": [
+        [
+          "2026 defense industry research briefing",
+          "https://research.europarl.europa.eu/EPRS_BRI%282026%29797050"
+        ]
+      ],
+      "tags": [
+        "Organization"
+      ]
+    },
+    {
+      "id": "international-energy-agency",
+      "name": "International Energy Agency",
+      "country": "",
+      "origin": "International organization",
+      "category": "Government & Public Organizations",
+      "ownership": "Intergovernmental organization",
+      "summary": "Energy policy and research organization that publishes analysis of critical minerals and industrial supply chains.",
+      "website": "https://www.iea.org/",
+      "logo": "",
+      "offices": [],
+      "products": [],
+      "funding": null,
+      "employees": null,
+      "investors": [],
+      "founders": [],
+      "customers": [],
+      "coverage": "The Payload · December 17, 2026 edition. Initial source-linked profile; unverified fields intentionally blank.",
+      "sources": [
+        [
+          "Global Critical Minerals Outlook 2026",
+          "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"
+        ]
+      ],
+      "tags": [
+        "Organization"
       ]
     }
   ],
