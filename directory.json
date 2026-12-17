@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 62,
+  "revision": 63,
   "companies": [
     {
       "id": "d-fend",
@@ -9593,17 +9593,17 @@
       "name": "Skudo OÜ",
       "country": "EE",
       "origin": "Estonia · 2019",
-      "ownership": "Private",
-      "summary": "Hardware-based cybersecurity and secure communications for UAVs, space and embedded systems.",
+      "ownership": "Private Estonian company",
+      "summary": "Develops hardware-rooted data security and embedded communications technology for unmanned systems and spacecraft. Direct UAS applications are documented by Estonia's defence export directory.",
       "website": "https://www.skudo.tech/",
       "employees": "2–10 · LinkedIn",
       "sources": [
         [
-          "Official website",
+          "Company and technology",
           "https://www.skudo.tech/"
         ],
         [
-          "Estonian defense directory",
+          "Official Estonia defence profile",
           "https://estonia.ee/defence/companies/skudo"
         ],
         [
@@ -9613,24 +9613,58 @@
       ],
       "category": "UAS Cybersecurity",
       "logo": "",
-      "offices": [],
-      "products": [],
+      "offices": [
+        [
+          "HQ",
+          "EE",
+          "Tallinn, Estonia"
+        ]
+      ],
+      "products": [
+        [
+          "FPGA Hardware Security Module",
+          "Embedded cryptographic security and trusted key management",
+          "Cybersecurity",
+          "Hardware",
+          "https://estonia.ee/defence/companies/skudo"
+        ],
+        [
+          "Secure embedded communications",
+          "Custom communication security for UAV and space platforms",
+          "Cybersecurity",
+          "Hardware",
+          "https://www.skudo.tech/"
+        ]
+      ],
       "funding": null,
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "Public product relevance verified; funding and ownership enrichment pending where unknown."
+      "coverage": "Profile enrichment · 2026-12-17. Direct UAS application verified; company lists European research programmes and ESA contracts. Funding and customer-specific deployment not independently established. Missing or unverified fields left blank.",
+      "tags": [
+        "Company",
+        "Profile audited",
+        "Documented UAS relevance"
+      ]
     },
     {
       "id": "metalware",
       "name": "Metalware",
-      "country": "",
-      "origin": "Country pending verification",
-      "ownership": "Unknown",
-      "summary": "Embedded firmware security and reliability testing platform with explicit drone industry applications.",
+      "country": "US",
+      "origin": "United States · 2023",
+      "ownership": "Privately held · Y Combinator S23",
+      "summary": "AI-assisted firmware security and reliability testing for embedded devices across aerospace, industrial equipment and other cyber-physical systems; the company explicitly demonstrates a drone example.",
       "website": "https://www.metalware.com/",
       "employees": null,
       "sources": [
+        [
+          "Company profile",
+          "https://www.metalware.com/company/"
+        ],
+        [
+          "Y Combinator profile",
+          "https://www.ycombinator.com/companies/metalware"
+        ],
         [
           "Official website",
           "https://www.metalware.com/"
@@ -9642,13 +9676,37 @@
       ],
       "category": "UAS Cybersecurity",
       "logo": "",
-      "offices": [],
-      "products": [],
+      "offices": [
+        [
+          "HQ",
+          "US",
+          "San Francisco, California, US"
+        ]
+      ],
+      "products": [
+        [
+          "Metalware firmware testing platform",
+          "Automated embedded firmware analysis and security validation before deployment",
+          "Cybersecurity",
+          "Software",
+          "https://www.metalware.com/"
+        ]
+      ],
       "funding": null,
-      "investors": [],
-      "founders": [],
+      "investors": [
+        "Y Combinator"
+      ],
+      "founders": [
+        "Ryan Chow",
+        "Andrew Nedea"
+      ],
       "customers": [],
-      "coverage": "Public product relevance verified; funding and ownership enrichment pending where unknown."
+      "coverage": "Profile enrichment · 2026-12-17. Direct UAS use case documented by vendor; named drone customers and deployments unverified. Missing or unverified fields left blank.",
+      "tags": [
+        "Company",
+        "Profile audited",
+        "Documented UAS relevance"
+      ]
     },
     {
       "id": "iqua-robotics",
@@ -16766,21 +16824,48 @@
       "id": "guardtime",
       "name": "Guardtime",
       "country": "EE",
-      "origin": "Estonia",
+      "origin": "Estonia · 2007",
       "category": "UAS Cybersecurity",
-      "ownership": "Unknown",
-      "summary": "Defense cybersecurity; UAS-specific relevance pending audit",
-      "website": "",
+      "ownership": "Private company; current legal structure not independently verified",
+      "summary": "Estonian-founded cryptography and data-integrity technology company operating in government, critical infrastructure, space and other sectors. Estonia's current defence directory reports Abu Dhabi headquarters.",
+      "website": "https://guardtime.com/",
       "logo": "",
-      "offices": [],
-      "products": [],
+      "offices": [
+        [
+          "Reported group HQ",
+          "AE",
+          "Abu Dhabi, UAE"
+        ],
+        [
+          "R&D locations",
+          "EE",
+          "Tallinn and Tartu, Estonia"
+        ]
+      ],
+      "products": [
+        [
+          "KSI Blockchain",
+          "Cryptographic data integrity and authentication platform",
+          "Cybersecurity",
+          "Software",
+          "https://cyberseas.eu/wp-content/uploads/2025/01/CyberSEAS-D6.4_Secure-and-privacy-preserving-data-exchange-among-operators-v2.pdf"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "coverage": "Profile enrichment · 2026-12-17. Adjacent cryptographic/data integrity provider; no specific drone product or deployment verified. Estonian origin retained; reported UAE group HQ is separate. Missing or unverified fields left blank.",
       "sources": [
+        [
+          "Official Estonia defence directory",
+          "https://estonia.ee/defence/companies/guardtime"
+        ],
+        [
+          "EU project technical partner profile",
+          "https://cyberseas.eu/wp-content/uploads/2025/01/CyberSEAS-D6.4_Secure-and-privacy-preserving-data-exchange-among-operators-v2.pdf"
+        ],
         [
           "Ecosystem discovery resource",
           "https://defence.ee/cluster-and-members/"
@@ -16793,29 +16878,63 @@
       "tags": [
         "Company",
         "Tier 2",
-        "Provisional",
-        "Post-600 audit"
+        "Profile audited",
+        "UAS relevance not independently verified"
       ]
     },
     {
       "id": "cybexer-technologies",
       "name": "CybExer Technologies",
       "country": "EE",
-      "origin": "Estonia",
+      "origin": "Estonia · 2016",
       "category": "UAS Cybersecurity",
-      "ownership": "Unknown",
-      "summary": "Cyber defense; UAS-specific relevance pending audit",
-      "website": "",
+      "ownership": "Private",
+      "summary": "Cyber resilience company providing simulated environments for security testing, training and readiness across commercial, government, defence and space sectors.",
+      "website": "https://cybexer.com/",
       "logo": "",
-      "offices": [],
-      "products": [],
-      "funding": null,
+      "offices": [
+        [
+          "HQ",
+          "EE",
+          "Tallinn, Estonia"
+        ]
+      ],
+      "products": [
+        [
+          "CybExer Cyber Range",
+          "Virtual security training and testing environments",
+          "Cybersecurity",
+          "Software",
+          "https://cybexer.com/company/about-cybexer"
+        ],
+        [
+          "Cyber Range as a Service",
+          "Hosted cyber range access and training environments",
+          "Cybersecurity",
+          "Service",
+          "https://cybexer.com/company/about-cybexer"
+        ]
+      ],
+      "funding": "€5M funding round (2022; company disclosure)",
       "employees": null,
-      "investors": [],
-      "founders": [],
+      "investors": [
+        "Karma Ventures"
+      ],
+      "founders": [
+        "Andrus Kivisaar",
+        "Lauri Almann"
+      ],
       "customers": [],
-      "coverage": "Provisional research candidate · 2026-11-30 · Tier 2 discovery wave. Identity, country, corporate relationships, products and direct defense relevance subject to post-600 audit. Discovery resources are leads, not confirmation of individual membership.",
+      "coverage": "Profile enrichment · 2026-12-17. Adjacent cyber training provider; no product dedicated to UAS or specific drone client verified. Missing or unverified fields left blank.",
       "sources": [
+        [
+          "Company history and financing",
+          "https://cybexer.com/company/about-cybexer"
+        ],
+        [
+          "Company and founders",
+          "https://www.crunchbase.com/organization/cybexer-technologies"
+        ],
         [
           "Ecosystem discovery resource",
           "https://defence.ee/cluster-and-members/"
@@ -16828,8 +16947,8 @@
       "tags": [
         "Company",
         "Tier 2",
-        "Provisional",
-        "Post-600 audit"
+        "Profile audited",
+        "UAS relevance not independently verified"
       ]
     },
     {
@@ -19759,21 +19878,57 @@
       "id": "resquant",
       "name": "ResQuant",
       "country": "PL",
-      "origin": "Poland",
+      "origin": "Poland · 2020",
       "category": "UAS Cybersecurity",
-      "ownership": "Unknown",
-      "summary": "Cybersecurity or cryptography; UAS-specific relevance pending audit",
-      "website": "",
+      "ownership": "Private",
+      "summary": "Polish semiconductor IP developer focused on hardware implementations of post-quantum cryptography for electronic devices and secure data handling.",
+      "website": "https://www.resquant.com/",
       "logo": "",
-      "offices": [],
-      "products": [],
+      "offices": [
+        [
+          "HQ",
+          "PL",
+          "Łódź, Poland",
+          "Narutowicza 40/1"
+        ]
+      ],
+      "products": [
+        [
+          "Post-quantum cryptographic IP cores",
+          "Licensed hardware security building blocks for semiconductor integration",
+          "Cybersecurity",
+          "Hardware",
+          "https://www.resquant.com/"
+        ],
+        [
+          "Cryptographic coprocessors",
+          "Secure device cryptography modules",
+          "Cybersecurity",
+          "Hardware",
+          "https://www.paih.gov.pl/en/wp-content/uploads/sites/2/2025/09/Semiconductors-industry-in-Poland-2025.pdf"
+        ]
+      ],
       "funding": null,
-      "employees": null,
+      "employees": "11–50 · LinkedIn company profile",
       "investors": [],
-      "founders": [],
+      "founders": [
+        "Michał Andrzejczak (co-founder)"
+      ],
       "customers": [],
-      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "coverage": "Profile enrichment · 2026-12-17. Embedded security adjacency; space-related ESA development reported by PAIH, but no confirmed UAS deployment. Missing or unverified fields left blank.",
       "sources": [
+        [
+          "Company website",
+          "https://www.resquant.com/"
+        ],
+        [
+          "Polish trade agency semiconductor report",
+          "https://www.paih.gov.pl/en/wp-content/uploads/sites/2/2025/09/Semiconductors-industry-in-Poland-2025.pdf"
+        ],
+        [
+          "Company location and size",
+          "https://www.linkedin.com/company/resquant/"
+        ],
         [
           "Ecosystem discovery resource",
           "https://polishdefenceindustry.gov.pl/en/"
@@ -19781,31 +19936,60 @@
       ],
       "tags": [
         "Company",
-        "Provisional",
-        "Post-600 audit",
         "Tier 2",
-        "Poland ecosystem"
+        "Poland ecosystem",
+        "Profile audited",
+        "UAS relevance not independently verified"
       ]
     },
     {
       "id": "vidoc-security-lab",
       "name": "Vidoc Security Lab",
       "country": "PL",
-      "origin": "Poland",
+      "origin": "Polish-founded · US startup · 2024",
       "category": "UAS Cybersecurity",
-      "ownership": "Unknown",
-      "summary": "Cybersecurity or cryptography; UAS-specific relevance pending audit",
-      "website": "",
+      "ownership": "Private",
+      "summary": "AI security research and application-security company founded by Polish researchers. Focuses on identifying and remediating software vulnerabilities, including in AI-generated code.",
+      "website": "https://www.vidocsecurity.com/",
       "logo": "",
-      "offices": [],
-      "products": [],
-      "funding": null,
+      "offices": [
+        [
+          "Reported US operations",
+          "US",
+          "Silicon Valley, California, US"
+        ]
+      ],
+      "products": [
+        [
+          "VIDOC AI Code Security",
+          "Automated application security review for AI-generated and human-written code",
+          "Cybersecurity",
+          "Software",
+          "https://www.vidocsecurity.com/about"
+        ]
+      ],
+      "funding": "US$6M raised as reported August 2026 (Puls Biznesu)",
       "employees": null,
       "investors": [],
-      "founders": [],
+      "founders": [
+        "Klaudia Kloc",
+        "Dawid Moczadło"
+      ],
       "customers": [],
-      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "coverage": "Profile enrichment · 2026-12-17. Drone software identified as an prospective application in a Polish industry report; no named UAS deployment confirmed. Missing or unverified fields left blank.",
       "sources": [
+        [
+          "Company profile",
+          "https://www.vidocsecurity.com/about"
+        ],
+        [
+          "Polish industry report",
+          "https://en.parp.gov.pl/storage/publications/pdf/FINAL_IT-czesc-I_04_11_WCAG_25112025.pdf"
+        ],
+        [
+          "Financing and US launch",
+          "https://www.pb.pl/polacy-z-doliny-krzemowej-robia-biznes-na-cyberbezpieczenstwie-wchodza-w-branze-defence-1265268"
+        ],
         [
           "Ecosystem discovery resource",
           "https://polishdefenceindustry.gov.pl/en/"
@@ -19813,10 +19997,10 @@
       ],
       "tags": [
         "Company",
-        "Provisional",
-        "Post-600 audit",
         "Tier 2",
-        "Poland ecosystem"
+        "Poland ecosystem",
+        "Profile audited",
+        "UAS relevance not independently verified"
       ]
     },
     {
@@ -19825,19 +20009,53 @@
       "country": "PL",
       "origin": "Poland",
       "category": "UAS Cybersecurity",
-      "ownership": "Unknown",
-      "summary": "Cybersecurity or cryptography; UAS-specific relevance pending audit",
-      "website": "",
+      "ownership": "Private limited company",
+      "summary": "Polish provider of security-cleared cybersecurity and ICT professionals for international institutional projects; originally developed CDeX, now described as a separate technology company.",
+      "website": "https://www.vectorsynergy.com/",
       "logo": "",
-      "offices": [],
-      "products": [],
+      "offices": [
+        [
+          "HQ",
+          "PL",
+          "Poznań, Poland",
+          "ul. Marcelińska 90"
+        ]
+      ],
+      "products": [
+        [
+          "Cybersecurity consulting",
+          "Security-cleared personnel and cybersecurity project support",
+          "Cybersecurity",
+          "Service",
+          "https://polishdefenceindustry.gov.pl/en/company/vector-synergy-sp-z-o-o-2/"
+        ],
+        [
+          "ICT specialist services",
+          "Technology consulting and resourcing for institutional projects",
+          "Cybersecurity",
+          "Service",
+          "https://www.vectorsynergy.com/about-us"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
-      "customers": [],
-      "coverage": "Provisional discovery candidate · 2026-11-30. Individual sources, legal identity, founding country, ownership and defense relevance subject to post-600 audit. Ecosystem links are discovery leads, not proof of individual membership.",
+      "customers": [
+        "NATO agencies",
+        "EU institutions",
+        "UN institutions"
+      ],
+      "coverage": "Profile enrichment · 2026-12-17. General cyber and ICT services; UAS-specific contracts unverified. CDeX is not represented as an owned product. Missing or unverified fields left blank.",
       "sources": [
+        [
+          "Official Polish defence directory",
+          "https://polishdefenceindustry.gov.pl/en/company/vector-synergy-sp-z-o-o-2/"
+        ],
+        [
+          "Company and CDeX history",
+          "https://www.vectorsynergy.com/about-us"
+        ],
         [
           "Ecosystem discovery resource",
           "https://polishdefenceindustry.gov.pl/en/"
@@ -19845,10 +20063,17 @@
       ],
       "tags": [
         "Company",
-        "Provisional",
-        "Post-600 audit",
         "Tier 2",
-        "Poland ecosystem"
+        "Poland ecosystem",
+        "Profile audited",
+        "UAS relevance not independently verified"
+      ],
+      "affiliations": [
+        {
+          "name": "CDeX",
+          "type": "Originated as a Vector Synergy project in 2016; now independent",
+          "url": "https://www.vectorsynergy.com/about-us"
+        }
       ]
     },
     {
@@ -37032,21 +37257,54 @@
       "id": "digitalplatforms",
       "name": "DigitalPlatforms",
       "country": "IT",
-      "origin": "Italy",
+      "origin": "Italy · 2018",
       "category": "UAS Cybersecurity",
-      "ownership": "Unknown",
-      "summary": "Italian ecosystem candidate for uas cybersecurity; individual product and defense relevance subject to audit.",
-      "website": "",
+      "ownership": "Italian S.p.A.",
+      "summary": "Italian technology group delivering IoT, digital infrastructure, cybersecurity and integration services to critical infrastructure, public administration and defence customers.",
+      "website": "https://www.dplatforms.it/",
       "logo": "",
-      "offices": [],
-      "products": [],
+      "offices": [
+        [
+          "Cyber business locations",
+          "IT",
+          "Rome and Tortoreto, Italy"
+        ]
+      ],
+      "products": [
+        [
+          "DP Cyber & AI",
+          "Cybersecurity services including IT/OT integration, security design and managed services",
+          "Cybersecurity",
+          "Service",
+          "https://www.dplatforms.it/cybersecurity/"
+        ],
+        [
+          "Smart infrastructure integration",
+          "Industrial automation and enterprise networking services",
+          "Cybersecurity",
+          "Service",
+          "https://www.dplatforms.it/chi-siamo/"
+        ]
+      ],
       "funding": null,
-      "employees": null,
+      "employees": "Approximately 400 · company profile",
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "coverage": "Profile enrichment · 2026-12-17. Adjacent critical-infrastructure and defence cyber supplier; no direct UAS offering verified. Missing or unverified fields left blank.",
       "sources": [
+        [
+          "Group profile",
+          "https://www.dplatforms.it/chi-siamo/"
+        ],
+        [
+          "Group annual report",
+          "https://www.dplatforms.it/wp-content/uploads/2025/10/DigitalPlatforms-Relazione-finanziaria-annuale-2024.pdf"
+        ],
+        [
+          "Cybersecurity services",
+          "https://www.dplatforms.it/cybersecurity/"
+        ],
         [
           "Italian ecosystem discovery resource",
           "https://aiad.it/"
@@ -37054,31 +37312,63 @@
       ],
       "tags": [
         "Company",
-        "Provisional",
-        "Post-600 audit",
         "Tier 1",
-        "Italy ecosystem"
+        "Italy ecosystem",
+        "Profile audited",
+        "UAS relevance not independently verified"
+      ],
+      "affiliations": [
+        {
+          "name": "Gibiesse",
+          "type": "Subsidiary per company profile",
+          "url": "https://www.dplatforms.it/chi-siamo/"
+        }
       ]
     },
     {
       "id": "gyala",
       "name": "Gyala",
       "country": "IT",
-      "origin": "Italy",
+      "origin": "Italy · 2016–2017 (company sources differ)",
       "category": "UAS Cybersecurity",
-      "ownership": "Unknown",
-      "summary": "Italian ecosystem candidate for uas cybersecurity; individual product and defense relevance subject to audit.",
-      "website": "",
+      "ownership": "Italian-owned S.r.l.",
+      "summary": "Italian cybersecurity software developer whose Agger platform supports incident detection and response across IT, OT and IoT. Developed with initial military research co-funding.",
+      "website": "https://www.gyala.com/",
       "logo": "",
-      "offices": [],
-      "products": [],
+      "offices": [
+        [
+          "HQ",
+          "IT",
+          "Rome, Italy",
+          "Via Adriano Olivetti 24"
+        ]
+      ],
+      "products": [
+        [
+          "Agger",
+          "Modular cybersecurity monitoring and incident response platform for IT/OT/IoT",
+          "Cybersecurity",
+          "Software",
+          "https://www.gyala.com/en/who-we-are/"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
-      "customers": [],
-      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "customers": [
+        "Italian Army and Navy (reported platform trials; not confirmed sales)"
+      ],
+      "coverage": "Profile enrichment · 2026-12-17. Adjacent IT/OT security provider; founding year differs between company pages, and direct drone deployments remain unverified. Missing or unverified fields left blank.",
       "sources": [
+        [
+          "Company profile",
+          "https://www.gyala.com/en/who-we-are/"
+        ],
+        [
+          "Quality and information security policy",
+          "https://www.gyala.com/wp-content/uploads/2025/05/POL_PQU_rev3_ENG22372303.pdf"
+        ],
         [
           "Italian ecosystem discovery resource",
           "https://aiad.it/"
@@ -37086,10 +37376,10 @@
       ],
       "tags": [
         "Company",
-        "Provisional",
-        "Post-600 audit",
         "Tier 1",
-        "Italy ecosystem"
+        "Italy ecosystem",
+        "Profile audited",
+        "UAS relevance not independently verified"
       ]
     },
     {
@@ -37098,19 +37388,44 @@
       "country": "IT",
       "origin": "Italy",
       "category": "UAS Cybersecurity",
-      "ownership": "Unknown",
-      "summary": "Italian ecosystem candidate for uas cybersecurity; individual product and defense relevance subject to audit.",
-      "website": "",
+      "ownership": "Italian company; ownership not independently verified",
+      "summary": "Italian cybersecurity and critical infrastructure resilience specialist serving institutional and commercial partners, with advisory, security technology and workforce development activities.",
+      "website": "https://www.deas.it/",
       "logo": "",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "Critical infrastructure cybersecurity",
+          "Cybersecurity and resilience advisory and implementation services",
+          "Cybersecurity",
+          "Service",
+          "https://deas.it/en"
+        ],
+        [
+          "Cybersecurity training",
+          "Professional development and mentoring for security specialists",
+          "Cybersecurity",
+          "Service",
+          "https://deas.it/en"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
-      "founders": [],
+      "founders": [
+        "Stefania Ranzato"
+      ],
       "customers": [],
-      "coverage": "Provisional discovery candidate · 2026-11-30. Verify individual legal identity, ownership, origin, website and relevance using Italian-language sources. Ecosystem links are discovery leads, not evidence of individual membership.",
+      "coverage": "Profile enrichment · 2026-12-17. General cybersecurity services; dedicated UAS solutions or deployments not independently verified. Missing or unverified fields left blank.",
       "sources": [
+        [
+          "Official corporate profile",
+          "https://www.deas.it/"
+        ],
+        [
+          "English company profile",
+          "https://deas.it/en"
+        ],
         [
           "Italian ecosystem discovery resource",
           "https://aiad.it/"
@@ -37118,10 +37433,10 @@
       ],
       "tags": [
         "Company",
-        "Provisional",
-        "Post-600 audit",
         "Tier 1",
-        "Italy ecosystem"
+        "Italy ecosystem",
+        "Profile audited",
+        "UAS relevance not independently verified"
       ]
     },
     {
@@ -49985,21 +50300,59 @@
       "id": "assured-information-security",
       "name": "Assured Information Security",
       "country": "US",
-      "origin": "United States",
+      "origin": "United States · 2001",
       "category": "UAS Cybersecurity",
-      "ownership": "Unknown",
-      "summary": "Defense cybersecurity; UAS relevance to verify",
-      "website": "",
+      "ownership": "US company; legal ownership not independently verified",
+      "summary": "US cybersecurity R&D and product developer supporting federal customers. Portfolio includes defensive endpoint protection, secure collaboration, incident response, and cross-domain access.",
+      "website": "https://www.ainfosec.com/",
       "logo": "",
-      "offices": [],
-      "products": [],
+      "offices": [
+        [
+          "HQ",
+          "US",
+          "Rome, New York, US"
+        ]
+      ],
+      "products": [
+        [
+          "Beam",
+          "Secure collaboration platform",
+          "Cybersecurity",
+          "Software",
+          "https://www.ainfosec.com/"
+        ],
+        [
+          "MetaSponse",
+          "Automated incident response software",
+          "Cybersecurity",
+          "Software",
+          "https://www.ainfosec.com/"
+        ],
+        [
+          "Endpoint ransomware protection",
+          "Endpoint and server security solution",
+          "Cybersecurity",
+          "Software",
+          "https://www.ainfosec.com/"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
-      "customers": [],
-      "coverage": "Provisional discovery candidate · 2026-11-30. Regional affiliation may be an office, accelerator participation or other connection rather than headquarters. Individual identity, legal structure, products and defense relevance require audit. Ecosystem sources are discovery leads, not proof of individual membership.",
+      "customers": [
+        "US Department of Defense and federal intelligence agencies (company-stated customer sectors)"
+      ],
+      "coverage": "Profile enrichment · 2026-12-17. General defence cybersecurity provider; verified direct UAS-specific product not established. Missing or unverified fields left blank.",
       "sources": [
+        [
+          "Company product portfolio",
+          "https://www.ainfosec.com/"
+        ],
+        [
+          "Public IARPA capabilities statement",
+          "https://www.iarpa.gov/images/PropsersDayPDFs/ReSCIND/Capabilities_Statement_-_AIS.pdf"
+        ],
         [
           "Regional discovery resource",
           "https://geniusny.com/portfolio/"
@@ -50012,9 +50365,9 @@
       "tags": [
         "Company",
         "Tier 1",
-        "Provisional",
-        "Post-600 audit",
-        "New York ecosystem"
+        "New York ecosystem",
+        "Profile audited",
+        "UAS relevance not independently verified"
       ]
     },
     {
@@ -51415,21 +51768,57 @@
       "id": "method-security",
       "name": "Method Security",
       "country": "US",
-      "origin": "United States",
+      "origin": "United States · 2023",
       "category": "UAS Cybersecurity",
-      "ownership": "Unknown",
-      "summary": "Cybersecurity automation; UAS relevance to verify",
-      "website": "",
+      "ownership": "Privately held",
+      "summary": "US enterprise cybersecurity software company building AI-assisted security operations and risk validation tools for critical institutions and government customers.",
+      "website": "https://www.method.security/",
       "logo": "",
-      "offices": [],
-      "products": [],
-      "funding": null,
+      "offices": [
+        [
+          "Office",
+          "US",
+          "New York City, US"
+        ],
+        [
+          "Office",
+          "US",
+          "Washington, D.C., US"
+        ]
+      ],
+      "products": [
+        [
+          "Method security intelligence platform",
+          "Security validation, risk analysis and security operations support",
+          "Cybersecurity",
+          "Software",
+          "https://www.method.security/about"
+        ]
+      ],
+      "funding": "US$140M Series B · December 2026 (not lifetime total)",
       "employees": null,
-      "investors": [],
-      "founders": [],
+      "investors": [
+        "Elad Gil",
+        "Thrive Capital",
+        "General Catalyst",
+        "Andreessen Horowitz"
+      ],
+      "founders": [
+        "Sam Jones",
+        "Dan Kelly",
+        "Sean Hacker"
+      ],
       "customers": [],
-      "coverage": "Provisional discovery candidate · 2026-11-30. Regional affiliation may be an office, accelerator participation or other connection rather than headquarters. Individual identity, legal structure, products and defense relevance require audit. Ecosystem sources are discovery leads, not proof of individual membership.",
+      "coverage": "Profile enrichment · 2026-12-17. General enterprise and government cybersecurity; no confirmed UAS-specific product or customer deployment. Missing or unverified fields left blank.",
       "sources": [
+        [
+          "Company, founders, investors and offices",
+          "https://www.method.security/about"
+        ],
+        [
+          "Series B announcement (Dec 2026)",
+          "https://www.method.security/blog/series-b"
+        ],
         [
           "Regional discovery resource",
           "https://geniusny.com/portfolio/"
@@ -51442,9 +51831,9 @@
       "tags": [
         "Company",
         "Tier 1",
-        "Provisional",
-        "Post-600 audit",
-        "New York ecosystem"
+        "New York ecosystem",
+        "Profile audited",
+        "UAS relevance not independently verified"
       ]
     },
     {
@@ -58429,21 +58818,48 @@
       "id": "oryxlabs",
       "name": "ORYXLABS",
       "country": "AE",
-      "origin": "United Arab Emirates",
+      "origin": "United Arab Emirates · 2020",
       "category": "UAS Cybersecurity",
-      "ownership": "Reported EDGE entity · legal structure to verify",
-      "summary": "Cybersecurity or security technology; UAS relevance to verify",
-      "website": "",
+      "ownership": "EDGE Group entity",
+      "summary": "UAE cybersecurity technology provider within EDGE focused on enterprise cyber-risk assessment, digital exposure monitoring and threat intelligence.",
+      "website": "https://edgegroup.ae/oryxlabs",
       "logo": "",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "Dark Eye",
+          "Digital risk monitoring, threat intelligence and brand protection",
+          "Cybersecurity",
+          "Software",
+          "https://mediacenter-webfiles.edgegroup.ae/s3fs-public/2026-03/20260301-edge-product-brochure.pdf"
+        ],
+        [
+          "DNS monitoring and protection",
+          "Enterprise-level DNS security and risk visibility",
+          "Cybersecurity",
+          "Software",
+          "https://edgegroup.ae/oryxlabs"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "Provisional UAE research wave · 2026-11-30. Individual source, entity identity, domicile, legal ownership and commercial relevance pending audit. Ecosystem links are discovery leads, not evidence of membership.",
+      "coverage": "Profile enrichment · 2026-12-17. EDGE subsidiary relationship verified at group level. Enterprise cyber adjacency; no direct UAS product established. Missing or unverified fields left blank.",
       "sources": [
+        [
+          "EDGE company profile",
+          "https://edgegroup.ae/oryxlabs"
+        ],
+        [
+          "EDGE 2026 product brochure",
+          "https://mediacenter-webfiles.edgegroup.ae/s3fs-public/2026-03/20260301-edge-product-brochure.pdf"
+        ],
+        [
+          "Corporate founding year",
+          "https://www.linkedin.com/company/oryxlabs"
+        ],
         [
           "Corporate directory",
           "https://edgegroup.ae/entities"
@@ -58453,9 +58869,9 @@
         "Company",
         "UAE ecosystem",
         "Tier 1",
-        "Provisional",
-        "Post-600 audit",
-        "Corporate relationship review"
+        "Corporate relationship review",
+        "Profile audited",
+        "UAS relevance not independently verified"
       ],
       "parentCompanyId": "edge"
     },
@@ -58465,31 +58881,50 @@
       "country": "AE",
       "origin": "United Arab Emirates",
       "category": "UAS Cybersecurity",
-      "ownership": "Reported EDGE entity · legal structure to verify",
-      "summary": "Cybersecurity or security technology; UAS relevance to verify",
-      "website": "",
+      "ownership": "EDGE Group entity",
+      "summary": "UAE EDGE Group security training and integration business providing portable cyber training environments, testing services and digital security expertise.",
+      "website": "https://edgegroup.ae/beacon-red",
       "logo": "",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "Range on Wheels",
+          "Portable cybersecurity training and simulation environment",
+          "Cybersecurity",
+          "Service",
+          "https://mediacenter-webfiles.edgegroup.ae/s3fs-public/2026-03/20260301-edge-product-brochure.pdf"
+        ],
+        [
+          "Labs on Wheels",
+          "Portable testing and validation environment",
+          "Cybersecurity",
+          "Service",
+          "https://mediacenter-webfiles.edgegroup.ae/s3fs-public/2026-03/20260301-edge-product-brochure.pdf"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "Provisional UAE research wave · 2026-11-30. Individual source, entity identity, domicile, legal ownership and commercial relevance pending audit. Ecosystem links are discovery leads, not evidence of membership.",
+      "coverage": "Profile enrichment · 2026-12-17. Adjacent cybersecurity training and testing provider; no documented drone-specific product or contract. Missing or unverified fields left blank.",
       "sources": [
         [
-          "Corporate directory",
+          "EDGE corporate directory",
           "https://edgegroup.ae/entities"
+        ],
+        [
+          "EDGE 2026 training and services catalogue",
+          "https://mediacenter-webfiles.edgegroup.ae/s3fs-public/2026-03/20260301-edge-product-brochure.pdf"
         ]
       ],
       "tags": [
         "Company",
         "UAE ecosystem",
         "Tier 1",
-        "Provisional",
-        "Post-600 audit",
-        "Corporate relationship review"
+        "Corporate relationship review",
+        "Profile audited",
+        "UAS relevance not independently verified"
       ],
       "parentCompanyId": "edge"
     },
@@ -58497,21 +58932,58 @@
       "id": "cpx",
       "name": "CPX",
       "country": "AE",
-      "origin": "United Arab Emirates",
+      "origin": "United Arab Emirates · 2022",
       "category": "UAS Cybersecurity",
-      "ownership": "Unknown",
-      "summary": "Cybersecurity or security technology; UAS relevance to verify",
-      "website": "",
+      "ownership": "G42 group company",
+      "summary": "UAE cyber and physical security provider for enterprise, government and critical infrastructure, including managed operations, AI security and industrial cybersecurity.",
+      "website": "https://www.cpx.net/",
       "logo": "",
-      "offices": [],
-      "products": [],
+      "offices": [
+        [
+          "HQ",
+          "AE",
+          "Abu Dhabi, UAE",
+          "4th floor, Z23, Mohamed Bin Zayed City"
+        ]
+      ],
+      "products": [
+        [
+          "OT Cybersecurity",
+          "Industrial operational technology security services",
+          "Cybersecurity",
+          "Service",
+          "https://www.cpx.net/"
+        ],
+        [
+          "Cyber Cloud",
+          "Cloud security services",
+          "Cybersecurity",
+          "Service",
+          "https://www.cpx.net/"
+        ],
+        [
+          "Securing AI",
+          "AI security advisory and protection",
+          "Cybersecurity",
+          "Service",
+          "https://www.cpx.net/"
+        ]
+      ],
       "funding": null,
-      "employees": null,
+      "employees": "600+ professionals · company website",
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "Provisional UAE research wave · 2026-11-30. Individual source, entity identity, domicile, legal ownership and commercial relevance pending audit. Ecosystem links are discovery leads, not evidence of membership.",
+      "coverage": "Profile enrichment · 2026-12-17. Adjacent security provider; G42 relationship verified. Direct drone-specific deployment not verified. Missing or unverified fields left blank.",
       "sources": [
+        [
+          "Company and ownership",
+          "https://www.cpx.net/"
+        ],
+        [
+          "Mastercard partner profile",
+          "https://www.mastercard.com/mea/en/business/services/mastercard-partner-advantage-program/find-a-partner/cpx.html"
+        ],
         [
           "Ecosystem discovery resource",
           "https://www.umexabudhabi.ae/"
@@ -58521,9 +58993,10 @@
         "Company",
         "UAE ecosystem",
         "Tier 1",
-        "Provisional",
-        "Post-600 audit"
-      ]
+        "Profile audited",
+        "Documented UAS relevance"
+      ],
+      "parentCompanyId": "g42"
     },
     {
       "id": "marix",
@@ -65115,21 +65588,55 @@
       "id": "beyon-cyber",
       "name": "Beyon Cyber",
       "country": "BH",
-      "origin": "Bahrain",
+      "origin": "Bahrain · launched 2022; roots in 2008",
       "category": "UAS Cybersecurity",
-      "ownership": "Reported group relationship · exact legal status to verify",
-      "summary": "Cybersecurity and security R&D; UAS-specific relevance to verify",
+      "ownership": "Beyon group company",
+      "summary": "Bahraini provider of managed security operations, advisory and assurance; grew from Batelco's cybersecurity unit and serves organizations in Bahrain and internationally.",
       "website": "https://www.beyoncyber.com/",
       "logo": "",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "Managed SOC and SIEM operations",
+          "Managed monitoring and incident detection services",
+          "Cybersecurity",
+          "Service",
+          "https://www.beyoncyber.com/services-and-solutions/cyber-defense"
+        ],
+        [
+          "Cyber Assurance",
+          "Security assessment and assurance services",
+          "Cybersecurity",
+          "Service",
+          "https://beyon.com/beyon-cyber/"
+        ],
+        [
+          "OT Security",
+          "Operational technology security services",
+          "Cybersecurity",
+          "Service",
+          "https://beyon.com/beyon-cyber/"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "Provisional Bahrain discovery wave · 2026-11-30. Individual sources, entity identity, legal ownership, founding country, local operations and actual defense relevance pending audit. Ecosystem links are discovery leads, not proof of membership.",
+      "coverage": "Profile enrichment · 2026-12-17. Bahraini group relationship and services verified; no dedicated UAS product or deployment documented. Missing or unverified fields left blank.",
       "sources": [
+        [
+          "Beyon Group business profile",
+          "https://beyon.com/beyon-cyber/"
+        ],
+        [
+          "Corporate history",
+          "https://www.beyoncyber.com/about-us"
+        ],
+        [
+          "Managed defense services",
+          "https://www.beyoncyber.com/services-and-solutions/cyber-defense"
+        ],
         [
           "Company or institution website",
           "https://www.beyoncyber.com/"
@@ -65147,9 +65654,9 @@
         "Company",
         "Bahrain ecosystem",
         "Tier 2",
-        "Provisional",
-        "Post-600 audit",
-        "Corporate relationship review"
+        "Corporate relationship review",
+        "Profile audited",
+        "UAS relevance not independently verified"
       ],
       "parentCompanyId": "beyon-group"
     },
@@ -76613,27 +77120,59 @@
       "country": "IL",
       "origin": "Israel",
       "category": "UAS Cybersecurity",
-      "ownership": "Not independently verified",
-      "summary": "Aviation cybersecurity technology company; publishes drone software security research.",
+      "ownership": "Aviation cybersecurity company; ownership not independently verified",
+      "summary": "Aviation-focused cybersecurity specialist assessing aircraft and fleet cyber risk. Publishes responsible drone software security research and provides visibility and compliance tools for aviation operators.",
       "website": "https://cyviation.aero/",
       "logo": "",
       "offices": [],
-      "products": [],
+      "products": [
+        [
+          "SkyRay",
+          "Aviation cybersecurity risk visibility and compliance platform",
+          "Cybersecurity",
+          "Software",
+          "https://cyviation.aero/about-us/"
+        ],
+        [
+          "Aviation cybersecurity research",
+          "Responsible security research and risk assessment",
+          "Cybersecurity",
+          "Service",
+          "https://cyviation.aero/"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "Research reconciliation 2026-12-13; public source supports identity and general activity; other fields remain unverified.",
+      "coverage": "Profile enrichment · 2026-12-17. Direct drone security research verified; SkyRay is a broader aviation platform. No dedicated drone customer deployment verified. Missing or unverified fields left blank.",
       "sources": [
         [
-          "Research source",
+          "Company and SkyRay",
+          "https://cyviation.aero/about-us/"
+        ],
+        [
+          "Drone research disclosure",
           "https://cyviation.aero/press-release-critical-security-flaw/"
+        ],
+        [
+          "Boeing collaboration and milestones",
+          "https://cyviation.aero/"
         ]
       ],
       "tags": [
         "Company",
-        "Research reconciliation"
+        "Research reconciliation",
+        "Profile audited",
+        "Documented UAS relevance"
+      ],
+      "affiliations": [
+        {
+          "name": "Boeing Aviation Business Solutions",
+          "type": "SkyGuard cybersecurity offering collaboration",
+          "url": "https://cyviation.aero/"
+        }
       ]
     },
     {
@@ -77424,27 +77963,78 @@
       "country": "CH",
       "origin": "Switzerland",
       "category": "UAS Cybersecurity",
-      "ownership": "Not independently verified",
-      "summary": "Semiconductor and cryptographic security technology company with an announced drone-sector partnership.",
+      "ownership": "Public company · Nasdaq: LAES",
+      "summary": "Swiss-headquartered semiconductor and digital trust company selling secure hardware and cryptographic technology; its published collaborations include professional drone manufacturers.",
       "website": "https://www.sealsq.com/",
       "logo": "",
-      "offices": [],
-      "products": [],
+      "offices": [
+        [
+          "Group HQ",
+          "CH",
+          "Geneva, Switzerland"
+        ]
+      ],
+      "products": [
+        [
+          "Secure elements and microcontrollers",
+          "Security hardware for device identity and data protection",
+          "Cybersecurity",
+          "Hardware",
+          "https://www.sealsq.com/"
+        ],
+        [
+          "Post-quantum cryptography solutions",
+          "Cryptographic hardware and software portfolio; announced collaboration with Parrot",
+          "Cybersecurity",
+          "Hardware",
+          "https://www.sealsq.com/investors/news-releases/sealsq-and-parrot-expand-their-strategic-partnership-parrot-to-integrate-sealsq-post-quantum-cryptography-into-its-next-generation-of-secure-drones"
+        ],
+        [
+          "PKI and trusted identity",
+          "Digital certificate and identity technology",
+          "Cybersecurity",
+          "Software",
+          "https://www.sealsq.com/"
+        ]
+      ],
       "funding": null,
       "employees": null,
       "investors": [],
       "founders": [],
       "customers": [],
-      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "coverage": "Profile enrichment · 2026-12-17. Drone manufacturer collaborations confirmed by company disclosures; future PQC integration is announced, not assumed completed. Missing or unverified fields left blank.",
       "sources": [
         [
-          "Research source",
+          "Annual report",
+          "https://www.sealsq.com/hubfs/ANNUAL%20REPORT%20SEALSQ%202024.pdf"
+        ],
+        [
+          "2026 Parrot partnership",
           "https://www.sealsq.com/investors/news-releases/sealsq-and-parrot-expand-their-strategic-partnership-parrot-to-integrate-sealsq-post-quantum-cryptography-into-its-next-generation-of-secure-drones"
+        ],
+        [
+          "2024 drone market announcement",
+          "https://www.sealsq.com/investors/news-releases/sealsq-brings-quantum-technology-to-drone-and-uav-markets"
         ]
       ],
       "tags": [
         "Company",
-        "Research reconciliation"
+        "Research reconciliation",
+        "Profile audited",
+        "Documented UAS relevance"
+      ],
+      "affiliations": [
+        {
+          "name": "Parrot SA",
+          "companyId": "parrot",
+          "type": "Commercial and strategic partnership announced March 2026",
+          "url": "https://www.sealsq.com/investors/news-releases/sealsq-and-parrot-expand-their-strategic-partnership-parrot-to-integrate-sealsq-post-quantum-cryptography-into-its-next-generation-of-secure-drones"
+        },
+        {
+          "name": "AgEagle",
+          "type": "Announced commercial drone-sector integration",
+          "url": "https://www.sealsq.com/investors/news-releases/sealsq-brings-quantum-technology-to-drone-and-uav-markets"
+        }
       ]
     },
     {
@@ -77453,27 +78043,68 @@
       "country": "US",
       "origin": "United States",
       "category": "UAS Cybersecurity",
-      "ownership": "Not independently verified",
-      "summary": "Cybersecurity assessment firm identified in a publicly disclosed drone security evaluation.",
-      "website": "",
+      "ownership": "Private company; specific ownership not independently verified",
+      "summary": "US cybersecurity assessment and validation firm providing security testing across software, hardware, cloud and connected devices. DJI publicly disclosed a commissioned independent drone security evaluation conducted by OnDefend.",
+      "website": "https://ondefend.com/",
       "logo": "",
-      "offices": [],
-      "products": [],
+      "offices": [
+        [
+          "HQ",
+          "US",
+          "Jacksonville, Florida, US"
+        ]
+      ],
+      "products": [
+        [
+          "Advanced cybersecurity testing",
+          "Security assessment across applications, devices and infrastructure",
+          "Cybersecurity",
+          "Service",
+          "https://ondefend.com/company/"
+        ],
+        [
+          "Hardware and firmware security validation",
+          "Independent assessment of embedded systems and supply-chain integrity",
+          "Cybersecurity",
+          "Service",
+          "https://www.dji.com/media-center/announcements/dji-drone-independent-security-assessment"
+        ]
+      ],
       "funding": null,
-      "employees": null,
+      "employees": "51–200 · LinkedIn company profile",
       "investors": [],
       "founders": [],
-      "customers": [],
-      "coverage": "2026-12-13 active draft/research reconciliation; source supports named entity and broad relevance; missing fields remain unverified.",
+      "customers": [
+        "DJI (publicly disclosed independent security assessment)"
+      ],
+      "coverage": "Profile enrichment · 2026-12-17. Direct UAS security assessment documented; not described as an exclusive drone cybersecurity vendor. Missing or unverified fields left blank.",
       "sources": [
         [
-          "Research source",
+          "OnDefend company profile",
+          "https://ondefend.com/company/"
+        ],
+        [
+          "DJI assessment announcement",
           "https://www.dji.com/media-center/announcements/dji-drone-independent-security-assessment"
+        ],
+        [
+          "Location and employee range",
+          "https://www.linkedin.com/company/ondefend"
         ]
       ],
       "tags": [
         "Company",
-        "Research reconciliation"
+        "Research reconciliation",
+        "Profile audited",
+        "Documented UAS relevance"
+      ],
+      "affiliations": [
+        {
+          "name": "DJI",
+          "companyId": "dji",
+          "type": "Independent security assessment engagement",
+          "url": "https://www.dji.com/media-center/announcements/dji-drone-independent-security-assessment"
+        }
       ]
     },
     {
