@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 63,
+  "revision": 64,
   "companies": [
     {
       "id": "d-fend",
@@ -2549,8 +2549,8 @@
       "country": "IL",
       "origin": "Israel · 2011",
       "category": "Weapons & Fire Control",
-      "ownership": "Ownership unverified",
-      "summary": "Develops electro-optical fire-control products for ground and aerial targets.",
+      "ownership": "Public company · Tel Aviv Stock Exchange (SMSH; security 1237742)",
+      "summary": "Israeli developer and manufacturer of electro-optical fire-control systems, including counter-drone technology. Founded in 2011. On December 17, 2026, Smart Shooter reported a ₪8.5 Million agreement with the Israeli Ministry of Defense; the company reported two 2026 MOD contracts totaling ₪12.5 Million. Contract consideration is subject to an offset against an existing MOD obligation related to its IPO.",
       "website": "https://www.smart-shooter.com/",
       "offices": [
         [
@@ -2570,9 +2570,12 @@
       "funding": null,
       "employees": null,
       "investors": [],
-      "founders": [],
+      "founders": [
+        "Michal Mor",
+        "Avshalom Ehrlich"
+      ],
       "customers": [],
-      "coverage": "Public company and investment sources reviewed for the tracker",
+      "coverage": "December 18, 2026 — The Payload: company profile and December 17 contract announcement",
       "sources": [
         [
           "Company and product family",
@@ -2581,6 +2584,14 @@
         [
           "Founding year and company profile",
           "https://www.linkedin.com/company/smart-shooter"
+        ],
+        [
+          "Tel Aviv Stock Exchange — security 1237742",
+          "https://market.tase.co.il/he/market_data/security/01237742/major_data"
+        ],
+        [
+          "December 17, 2026 Ministry of Defense contract (Hebrew reporting)",
+          "https://gemel.funder.co.il/article/218178"
         ]
       ]
     },
